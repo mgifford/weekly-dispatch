@@ -33,6 +33,12 @@ function setStatus(message, kind = "info") {
   }
 }
 
+function shortDate(iso) {
+  if (!iso) return "—";
+  const date = new Date(`${iso}T00:00:00`);
+  return date.toLocaleDateString(undefined, { day: "numeric", month: "short" });
+}
+
 function formatSeconds(value) {
   const seconds = Number(value || 0);
   const m = Math.floor(seconds / 60);
@@ -72,7 +78,7 @@ function renderSummary() {
   const coverage = evidence.coverage || {};
   const claims = episode.claims || {};
   container.append(
-    card("Reporting window", `${evidence.period.start} → ${evidence.period.end}`,
+    card("Reporting window", `${shortDate(evidence.period.start)} → ${shortDate(evidence.period.end)}`,
       `${evidence.period.available_days} of ${evidence.period.requested_days} days available`),
     card("Pages measured", `${coverage.urls_succeeded} / ${coverage.urls_processed}`,
       `${coverage.urls_failed} failed · ${coverage.report_status}`),
