@@ -1,0 +1,2303 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-11-28T05:13:09Z",
+  "adapter": {
+    "id": "daily-dap",
+    "project_url": "https://github.com/mgifford/daily-dap",
+    "published_url": "https://mgifford.github.io/daily-dap/docs/reports/",
+    "base_url": "https://mgifford.github.io/daily-dap/docs/reports",
+    "read_only": true
+  },
+  "period": {
+    "start": "2026-11-20",
+    "end": "2026-11-26",
+    "requested_days": 7,
+    "available_days": 7,
+    "missing_dates": [],
+    "coverage_ratio": 1.0,
+    "latest_date": "2026-11-26"
+  },
+  "baseline_period": {
+    "start": "2026-11-13",
+    "end": "2026-11-19",
+    "available_days": 6
+  },
+  "coverage": {
+    "requested_days": 7,
+    "available_days": 7,
+    "dates": [
+      "2026-11-20",
+      "2026-11-21",
+      "2026-11-22",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26"
+    ],
+    "missing_dates": [],
+    "partial_dates": [
+      "2026-11-20",
+      "2026-11-21",
+      "2026-11-22",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26"
+    ],
+    "non_complete_dates": [
+      {
+        "date": "2026-11-20",
+        "report_status": "partial"
+      },
+      {
+        "date": "2026-11-21",
+        "report_status": "partial"
+      },
+      {
+        "date": "2026-11-22",
+        "report_status": "partial"
+      },
+      {
+        "date": "2026-11-23",
+        "report_status": "partial"
+      },
+      {
+        "date": "2026-11-24",
+        "report_status": "partial"
+      },
+      {
+        "date": "2026-11-25",
+        "report_status": "partial"
+      },
+      {
+        "date": "2026-11-26",
+        "report_status": "partial"
+      }
+    ],
+    "coverage_ratio": 1.0,
+    "latest_date": "2026-11-26",
+    "latest_run_id": "run-2026-11-26-e04dfe4100",
+    "report_status": "partial",
+    "scan_mode": "live",
+    "url_limit": 100,
+    "urls_processed": 99,
+    "urls_succeeded": 91,
+    "urls_failed": 8,
+    "urls_excluded": 0,
+    "source_data_date": "2026-11-24",
+    "failed_scans": [
+      {
+        "url": "https://tools.usps.com",
+        "page_load_count": 11096890,
+        "failure_reason": "all_scores_zero",
+        "evidence_id": "dap-2026-11-26-url-21e69926b3"
+      },
+      {
+        "url": "https://earthquake.usgs.gov",
+        "page_load_count": 1272174,
+        "failure_reason": "all_scores_zero",
+        "evidence_id": "dap-2026-11-26-url-d956a845c7"
+      },
+      {
+        "url": "https://justice.gov",
+        "page_load_count": 877585,
+        "failure_reason": "timeout",
+        "evidence_id": "dap-2026-11-26-url-dc149b4cea"
+      },
+      {
+        "url": "https://army.mil",
+        "page_load_count": 389769,
+        "failure_reason": "all_scores_zero",
+        "evidence_id": "dap-2026-11-26-url-838ddfa1fa"
+      },
+      {
+        "url": "https://accessdata.fda.gov",
+        "page_load_count": 143459,
+        "failure_reason": "all_scores_zero",
+        "evidence_id": "dap-2026-11-26-url-fb7ec770e1"
+      },
+      {
+        "url": "https://af.mil",
+        "page_load_count": 126661,
+        "failure_reason": "all_scores_zero",
+        "evidence_id": "dap-2026-11-26-url-b6781c8726"
+      },
+      {
+        "url": "https://fsis.usda.gov",
+        "page_load_count": 124110,
+        "failure_reason": "all_scores_zero",
+        "evidence_id": "dap-2026-11-26-url-1b064ebbdc"
+      },
+      {
+        "url": "https://usgs.gov",
+        "page_load_count": 120672,
+        "failure_reason": "all_scores_zero",
+        "evidence_id": "dap-2026-11-26-url-114ff54189"
+      }
+    ],
+    "page_loads_all_listed": 66140990,
+    "page_loads_successful_scans": 51989670,
+    "page_loads_unmeasured": 14151320,
+    "unmeasured_share_of_listed_loads_percent": 21.4,
+    "published_total_page_loads": 51989670,
+    "page_load_denominator_note": "The source's published total counts page loads on successfully scanned URLs. The share above uses the sum of page_load_count across all listed URLs as its denominator.",
+    "limitations": [
+      "A failed scan means the page could not be measured, not that it is inaccessible.",
+      "Page-load counts are DAP traffic measurements, not counts of people.",
+      "Not every page on the web is scanned: the report targets a limited set of high-traffic URLs."
+    ]
+  },
+  "scores": {
+    "series": [
+      {
+        "date": "2026-11-20",
+        "performance": 50.68,
+        "accessibility": 92.98,
+        "best_practices": 87.94,
+        "seo": 89.3,
+        "urls_succeeded": 90
+      },
+      {
+        "date": "2026-11-21",
+        "performance": 51.86,
+        "accessibility": 92.76,
+        "best_practices": 87.6,
+        "seo": 89.17,
+        "urls_succeeded": 94
+      },
+      {
+        "date": "2026-11-22",
+        "performance": 49.09,
+        "accessibility": 92.97,
+        "best_practices": 87.98,
+        "seo": 89.26,
+        "urls_succeeded": 91
+      },
+      {
+        "date": "2026-11-23",
+        "performance": 48.73,
+        "accessibility": 92.95,
+        "best_practices": 87.18,
+        "seo": 88.45,
+        "urls_succeeded": 91
+      },
+      {
+        "date": "2026-11-24",
+        "performance": 52.31,
+        "accessibility": 92.91,
+        "best_practices": 88.37,
+        "seo": 89.39,
+        "urls_succeeded": 94
+      },
+      {
+        "date": "2026-11-25",
+        "performance": 50.63,
+        "accessibility": 92.72,
+        "best_practices": 87.18,
+        "seo": 88.7,
+        "urls_succeeded": 88
+      },
+      {
+        "date": "2026-11-26",
+        "performance": 49.69,
+        "accessibility": 92.52,
+        "best_practices": 87.56,
+        "seo": 87.77,
+        "urls_succeeded": 91
+      }
+    ],
+    "baseline_series": [
+      {
+        "date": "2026-11-13",
+        "performance": 44.9,
+        "accessibility": 92.77,
+        "best_practices": 85.67,
+        "seo": 89.17,
+        "urls_succeeded": 93
+      },
+      {
+        "date": "2026-11-14",
+        "performance": 47.32,
+        "accessibility": 92.81,
+        "best_practices": 85.96,
+        "seo": 88.98,
+        "urls_succeeded": 93
+      },
+      {
+        "date": "2026-11-15",
+        "performance": 51.97,
+        "accessibility": 93.55,
+        "best_practices": 86.55,
+        "seo": 89.46,
+        "urls_succeeded": 92
+      },
+      {
+        "date": "2026-11-17",
+        "performance": 48.88,
+        "accessibility": 92.47,
+        "best_practices": 85.68,
+        "seo": 87.87,
+        "urls_succeeded": 92
+      },
+      {
+        "date": "2026-11-18",
+        "performance": 48.72,
+        "accessibility": 92.92,
+        "best_practices": 87.61,
+        "seo": 87.88,
+        "urls_succeeded": 92
+      },
+      {
+        "date": "2026-11-19",
+        "performance": 49.22,
+        "accessibility": 92.78,
+        "best_practices": 87.54,
+        "seo": 88.81,
+        "urls_succeeded": 93
+      }
+    ],
+    "latest": {
+      "date": "2026-11-26",
+      "performance": 49.69,
+      "accessibility": 92.52,
+      "best_practices": 87.56,
+      "seo": 87.77,
+      "urls_succeeded": 91
+    },
+    "baseline": {
+      "date": "2026-11-19",
+      "performance": 49.22,
+      "accessibility": 92.78,
+      "best_practices": 87.54,
+      "seo": 88.81,
+      "urls_succeeded": 93
+    },
+    "deltas": {
+      "performance": 0.47,
+      "accessibility": -0.26,
+      "best_practices": 0.02,
+      "seo": -1.04
+    },
+    "comparison_baseline": {
+      "start": "2026-11-13",
+      "end": "2026-11-19",
+      "available_days": 6
+    },
+    "caveats": [
+      "Aggregate scores are means over successfully scanned pages only.",
+      "If the set of successful pages changes, a score change can reflect coverage, not real-world change.",
+      "Lighthouse accessibility is an automated proxy. It is not a WCAG conformance result."
+    ]
+  },
+  "findings": {
+    "latest_total": 197,
+    "by_impact": {
+      "critical": 32,
+      "moderate": 47,
+      "serious": 118
+    },
+    "rules": [
+      {
+        "rule": "target-size",
+        "title": "Touch targets do not have sufficient size or spacing.",
+        "impact": "serious",
+        "pages": 29,
+        "instances": 320,
+        "days_present": 7,
+        "page_urls": [
+          "https://blast.ncbi.nlm.nih.gov",
+          "https://catalog.archives.gov",
+          "https://cns.usps.com",
+          "https://dea.gov",
+          "https://eric.ed.gov",
+          "https://faq.usps.com",
+          "https://fbi.gov",
+          "https://federalregister.gov",
+          "https://forecast.weather.gov",
+          "https://fs.usda.gov",
+          "https://fws.gov",
+          "https://home.treasury.gov",
+          "https://informeddelivery.usps.com",
+          "https://ipps-a.army.mil",
+          "https://medlineplus.gov",
+          "https://motus.dot.gov",
+          "https://ncbi.nlm.nih.gov",
+          "https://nhc.noaa.gov",
+          "https://nhtsa.gov",
+          "https://openi.nlm.nih.gov",
+          "https://origin-east-www-wpc.woc.noaa.gov",
+          "https://reg.usps.com",
+          "https://reporter.nih.gov",
+          "https://store.usps.com",
+          "https://usajobs.gov",
+          "https://uscourts.gov",
+          "https://usps.com",
+          "https://weather.gov",
+          "https://www.usajobs.gov"
+        ],
+        "evidence_id": "dap-2026-11-26-rule-target-size"
+      },
+      {
+        "rule": "landmark-one-main",
+        "title": "Document does not have a main landmark.",
+        "impact": "moderate",
+        "pages": 21,
+        "instances": 21,
+        "days_present": 7,
+        "page_urls": [
+          "https://archives.gov",
+          "https://blast.ncbi.nlm.nih.gov",
+          "https://eric.ed.gov",
+          "https://faq.usps.com",
+          "https://forecast.weather.gov",
+          "https://globe.gov",
+          "https://hero.epa.gov",
+          "https://i94.cbp.dhs.gov",
+          "https://id.nlm.nih.gov",
+          "https://informeddelivery.usps.com",
+          "https://medlineplus.gov",
+          "https://ncei.noaa.gov",
+          "https://ntrs.nasa.gov",
+          "https://openi.nlm.nih.gov",
+          "https://origin-east-www-wpc.woc.noaa.gov",
+          "https://reporter.nih.gov",
+          "https://store.usps.com",
+          "https://urs.earthdata.nasa.gov",
+          "https://usps.com",
+          "https://weather.gov",
+          "https://www.nist.gov"
+        ],
+        "evidence_id": "dap-2026-11-26-rule-landmark-one-main"
+      },
+      {
+        "rule": "color-contrast",
+        "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+        "impact": "serious",
+        "pages": 20,
+        "instances": 44,
+        "days_present": 7,
+        "page_urls": [
+          "https://aviationweather.gov",
+          "https://blast.ncbi.nlm.nih.gov",
+          "https://clinicaltrials.gov",
+          "https://eric.ed.gov",
+          "https://faa.gov",
+          "https://fbi.gov",
+          "https://fdic.gov",
+          "https://federalregister.gov",
+          "https://forecast.weather.gov",
+          "https://id.nlm.nih.gov",
+          "https://nhc.noaa.gov",
+          "https://nhtsa.gov",
+          "https://origin-east-www-wpc.woc.noaa.gov",
+          "https://science.nasa.gov",
+          "https://secure.ssa.gov",
+          "https://ssa.gov",
+          "https://urs.earthdata.nasa.gov",
+          "https://usps.com",
+          "https://weather.gov",
+          "https://www.nist.gov"
+        ],
+        "evidence_id": "dap-2026-11-26-rule-color-contrast"
+      },
+      {
+        "rule": "heading-order",
+        "title": "Heading elements are not in a sequentially-descending order",
+        "impact": "moderate",
+        "pages": 20,
+        "instances": 38,
+        "days_present": 7,
+        "page_urls": [
+          "https://aviationweather.gov",
+          "https://dea.gov",
+          "https://ecfr.gov",
+          "https://fbi.gov",
+          "https://fda.gov",
+          "https://federalregister.gov",
+          "https://i94.cbp.dhs.gov",
+          "https://id.nlm.nih.gov",
+          "https://informeddelivery.usps.com",
+          "https://ipps-a.army.mil",
+          "https://nhtsa.gov",
+          "https://nsopw.gov",
+          "https://sec.gov",
+          "https://secure.ssa.gov",
+          "https://ssa.gov",
+          "https://store.usps.com",
+          "https://studentaid.gov",
+          "https://tsp.gov",
+          "https://ttp.cbp.dhs.gov",
+          "https://usa.gov"
+        ],
+        "evidence_id": "dap-2026-11-26-rule-heading-order"
+      },
+      {
+        "rule": "label-content-name-mismatch",
+        "title": "Elements with visible text labels do not have matching accessible names.",
+        "impact": "serious",
+        "pages": 15,
+        "instances": 34,
+        "days_present": 7,
+        "page_urls": [
+          "https://catalog.archives.gov",
+          "https://clinicaltrials.gov",
+          "https://fws.gov",
+          "https://i94.cbp.dhs.gov",
+          "https://medicare.gov",
+          "https://motus.dot.gov",
+          "https://ncei.noaa.gov",
+          "https://nhtsa.gov",
+          "https://nps.gov",
+          "https://secure.ssa.gov",
+          "https://ssa.gov",
+          "https://tsp.gov",
+          "https://uscourts.gov",
+          "https://uspto.gov",
+          "https://www.medicare.gov"
+        ],
+        "evidence_id": "dap-2026-11-26-rule-label-content-name-mismatch"
+      },
+      {
+        "rule": "link-name",
+        "title": "Links do not have a discernible name",
+        "impact": "serious",
+        "pages": 12,
+        "instances": 22,
+        "days_present": 7,
+        "page_urls": [
+          "https://ahrq.gov",
+          "https://aviationweather.gov",
+          "https://cdc.gov",
+          "https://faq.usps.com",
+          "https://informeddelivery.usps.com",
+          "https://ipps-a.army.mil",
+          "https://nhtsa.gov",
+          "https://opm.gov",
+          "https://reporter.nih.gov",
+          "https://science.nasa.gov",
+          "https://store.usps.com",
+          "https://usps.com"
+        ],
+        "evidence_id": "dap-2026-11-26-rule-link-name"
+      },
+      {
+        "rule": "link-in-text-block",
+        "title": "Links rely on color to be distinguishable.",
+        "impact": "serious",
+        "pages": 7,
+        "instances": 23,
+        "days_present": 7,
+        "page_urls": [
+          "https://dea.gov",
+          "https://esta.cbp.dhs.gov",
+          "https://federalregister.gov",
+          "https://hero.epa.gov",
+          "https://id.nlm.nih.gov",
+          "https://ncbi.nlm.nih.gov",
+          "https://studentaid.gov"
+        ],
+        "evidence_id": "dap-2026-11-26-rule-link-in-text-block"
+      },
+      {
+        "rule": "image-alt",
+        "title": "Image elements do not have `[alt]` attributes",
+        "impact": "critical",
+        "pages": 7,
+        "instances": 20,
+        "days_present": 7,
+        "page_urls": [
+          "https://esta.cbp.dhs.gov",
+          "https://forecast.weather.gov",
+          "https://openi.nlm.nih.gov",
+          "https://origin-east-www-wpc.woc.noaa.gov",
+          "https://store.usps.com",
+          "https://usps.com",
+          "https://weather.gov"
+        ],
+        "evidence_id": "dap-2026-11-26-rule-image-alt"
+      },
+      {
+        "rule": "listitem",
+        "title": "List items (`<li>`) are not contained within `<ul>`, `<ol>` or `<menu>` parent elements.",
+        "impact": "serious",
+        "pages": 6,
+        "instances": 42,
+        "days_present": 7,
+        "page_urls": [
+          "https://esta.cbp.dhs.gov",
+          "https://faq.usps.com",
+          "https://id.nlm.nih.gov",
+          "https://informeddelivery.usps.com",
+          "https://store.usps.com",
+          "https://usps.com"
+        ],
+        "evidence_id": "dap-2026-11-26-rule-listitem"
+      },
+      {
+        "rule": "tabindex",
+        "title": "Some elements have a `[tabindex]` value greater than 0",
+        "impact": "serious",
+        "pages": 6,
+        "instances": 15,
+        "days_present": 7,
+        "page_urls": [
+          "https://cdc.gov",
+          "https://faa.gov",
+          "https://fda.gov",
+          "https://fdic.gov",
+          "https://i94.cbp.dhs.gov",
+          "https://ipps-a.army.mil"
+        ],
+        "evidence_id": "dap-2026-11-26-rule-tabindex"
+      },
+      {
+        "rule": "aria-required-parent",
+        "title": "`[role]`s are not contained by their required parent element",
+        "impact": "critical",
+        "pages": 5,
+        "instances": 39,
+        "days_present": 7,
+        "page_urls": [
+          "https://faq.usps.com",
+          "https://informeddelivery.usps.com",
+          "https://store.usps.com",
+          "https://tsp.gov",
+          "https://usps.com"
+        ],
+        "evidence_id": "dap-2026-11-26-rule-aria-required-parent"
+      },
+      {
+        "rule": "aria-allowed-attr",
+        "title": "`[aria-*]` attributes do not match their roles",
+        "impact": "critical",
+        "pages": 5,
+        "instances": 8,
+        "days_present": 7,
+        "page_urls": [
+          "https://federalregister.gov",
+          "https://my.uscis.gov",
+          "https://openi.nlm.nih.gov",
+          "https://ttp.cbp.dhs.gov",
+          "https://usps.com"
+        ],
+        "evidence_id": "dap-2026-11-26-rule-aria-allowed-attr"
+      },
+      {
+        "rule": "aria-required-children",
+        "title": "Elements with an ARIA `[role]` that require children to contain a specific `[role]` are missing some or all of those required children.",
+        "impact": "critical",
+        "pages": 5,
+        "instances": 5,
+        "days_present": 7,
+        "page_urls": [
+          "https://faq.usps.com",
+          "https://informeddelivery.usps.com",
+          "https://store.usps.com",
+          "https://uscis.gov",
+          "https://usps.com"
+        ],
+        "evidence_id": "dap-2026-11-26-rule-aria-required-children"
+      },
+      {
+        "rule": "html-has-lang",
+        "title": "`<html>` element does not have a `[lang]` attribute",
+        "impact": "serious",
+        "pages": 5,
+        "instances": 5,
+        "days_present": 7,
+        "page_urls": [
+          "https://eric.ed.gov",
+          "https://forecast.weather.gov",
+          "https://informeddelivery.usps.com",
+          "https://radar.weather.gov",
+          "https://weather.gov"
+        ],
+        "evidence_id": "dap-2026-11-26-rule-html-has-lang"
+      },
+      {
+        "rule": "aria-valid-attr-value",
+        "title": "`[aria-*]` attributes do not have valid values",
+        "impact": "critical",
+        "pages": 4,
+        "instances": 4,
+        "days_present": 7,
+        "page_urls": [
+          "https://clinicaltrials.gov",
+          "https://ncbi.nlm.nih.gov",
+          "https://pmc.ncbi.nlm.nih.gov",
+          "https://pubmed.ncbi.nlm.nih.gov"
+        ],
+        "evidence_id": "dap-2026-11-26-rule-aria-valid-attr-value"
+      },
+      {
+        "rule": "list",
+        "title": "Lists do not contain only `<li>` elements and script supporting elements (`<script>` and `<template>`).",
+        "impact": "serious",
+        "pages": 4,
+        "instances": 4,
+        "days_present": 7,
+        "page_urls": [
+          "https://esta.cbp.dhs.gov",
+          "https://id.nlm.nih.gov",
+          "https://ipps-a.army.mil",
+          "https://openi.nlm.nih.gov"
+        ],
+        "evidence_id": "dap-2026-11-26-rule-list"
+      },
+      {
+        "rule": "meta-viewport",
+        "title": "`[user-scalable=\"no\"]` is used in the `<meta name=\"viewport\">` element or the `[maximum-scale]` attribute is less than 5.",
+        "impact": "moderate",
+        "pages": 4,
+        "instances": 4,
+        "days_present": 7,
+        "page_urls": [
+          "https://my.uscis.gov",
+          "https://radar.weather.gov",
+          "https://tsp.gov",
+          "https://usps.com"
+        ],
+        "evidence_id": "dap-2026-11-26-rule-meta-viewport"
+      },
+      {
+        "rule": "button-name",
+        "title": "Buttons do not have an accessible name",
+        "impact": "critical",
+        "pages": 3,
+        "instances": 9,
+        "days_present": 7,
+        "page_urls": [
+          "https://nasa.gov",
+          "https://reporter.nih.gov",
+          "https://science.nasa.gov"
+        ],
+        "evidence_id": "dap-2026-11-26-rule-button-name"
+      },
+      {
+        "rule": "document-title",
+        "title": "Document doesn't have a `<title>` element",
+        "impact": "serious",
+        "pages": 3,
+        "instances": 3,
+        "days_present": 7,
+        "page_urls": [
+          "https://globe.gov",
+          "https://nhc.noaa.gov",
+          "https://openi.nlm.nih.gov"
+        ],
+        "evidence_id": "dap-2026-11-26-rule-document-title"
+      },
+      {
+        "rule": "frame-title",
+        "title": "`<frame>` or `<iframe>` elements do not have a title",
+        "impact": "serious",
+        "pages": 3,
+        "instances": 3,
+        "days_present": 7,
+        "page_urls": [
+          "https://dea.gov",
+          "https://medicare.gov",
+          "https://www.medicare.gov"
+        ],
+        "evidence_id": "dap-2026-11-26-rule-frame-title"
+      },
+      {
+        "rule": "svg-img-alt",
+        "title": "SVG elements with an `img` role do not have an accessible text alternative",
+        "impact": "serious",
+        "pages": 2,
+        "instances": 5,
+        "days_present": 7,
+        "page_urls": [
+          "https://clinicaltrials.gov",
+          "https://ncei.noaa.gov"
+        ],
+        "evidence_id": "dap-2026-11-26-rule-svg-img-alt"
+      },
+      {
+        "rule": "meta-refresh",
+        "title": "The document uses `<meta http-equiv=\"refresh\">`",
+        "impact": "critical",
+        "pages": 2,
+        "instances": 2,
+        "days_present": 7,
+        "page_urls": [
+          "https://egov.uscis.gov",
+          "https://travel.state.gov"
+        ],
+        "evidence_id": "dap-2026-11-26-rule-meta-refresh"
+      },
+      {
+        "rule": "skip-link",
+        "title": "Skip links are not focusable.",
+        "impact": "moderate",
+        "pages": 2,
+        "instances": 2,
+        "days_present": 7,
+        "page_urls": [
+          "https://blast.ncbi.nlm.nih.gov",
+          "https://cdc.gov"
+        ],
+        "evidence_id": "dap-2026-11-26-rule-skip-link"
+      },
+      {
+        "rule": "table-fake-caption",
+        "title": "Tables do not use `<caption>` instead of cells with the `[colspan]` attribute to indicate a caption.",
+        "impact": "serious",
+        "pages": 1,
+        "instances": 2,
+        "days_present": 6,
+        "page_urls": [
+          "https://federalregister.gov"
+        ],
+        "evidence_id": "dap-2026-11-26-rule-table-fake-caption"
+      },
+      {
+        "rule": "aria-command-name",
+        "title": "`button`, `link`, and `menuitem` elements do not have accessible names.",
+        "impact": "serious",
+        "pages": 1,
+        "instances": 1,
+        "days_present": 4,
+        "page_urls": [
+          "https://ipps-a.army.mil"
+        ],
+        "evidence_id": "dap-2026-11-26-rule-aria-command-name"
+      },
+      {
+        "rule": "aria-dialog-name",
+        "title": "Elements with `role=\"dialog\"` or `role=\"alertdialog\"` do not have accessible names.",
+        "impact": "serious",
+        "pages": 1,
+        "instances": 1,
+        "days_present": 7,
+        "page_urls": [
+          "https://cpsc.gov"
+        ],
+        "evidence_id": "dap-2026-11-26-rule-aria-dialog-name"
+      },
+      {
+        "rule": "aria-hidden-focus",
+        "title": "`[aria-hidden=\"true\"]` elements contain focusable descendents",
+        "impact": "serious",
+        "pages": 1,
+        "instances": 1,
+        "days_present": 6,
+        "page_urls": [
+          "https://uscis.gov"
+        ],
+        "evidence_id": "dap-2026-11-26-rule-aria-hidden-focus"
+      },
+      {
+        "rule": "aria-prohibited-attr",
+        "title": "Elements use prohibited ARIA attributes",
+        "impact": "serious",
+        "pages": 1,
+        "instances": 1,
+        "days_present": 7,
+        "page_urls": [
+          "https://sam.gov"
+        ],
+        "evidence_id": "dap-2026-11-26-rule-aria-prohibited-attr"
+      },
+      {
+        "rule": "label",
+        "title": "Form elements do not have associated labels",
+        "impact": "critical",
+        "pages": 1,
+        "instances": 1,
+        "days_present": 7,
+        "page_urls": [
+          "https://nhc.noaa.gov"
+        ],
+        "evidence_id": "dap-2026-11-26-rule-label"
+      },
+      {
+        "rule": "td-headers-attr",
+        "title": "Cells in a `<table>` element that use the `[headers]` attribute refer to an element `id` not found within the same table.",
+        "impact": "serious",
+        "pages": 1,
+        "instances": 1,
+        "days_present": 2,
+        "page_urls": [
+          "https://origin-east-www-wpc.woc.noaa.gov"
+        ],
+        "evidence_id": "dap-2026-11-26-rule-td-headers-attr"
+      }
+    ],
+    "new_rules": [
+      "td-headers-attr"
+    ],
+    "resolved_rules": [],
+    "persistent_rules": [
+      "aria-valid-attr-value",
+      "aria-allowed-attr",
+      "aria-required-children",
+      "aria-required-parent",
+      "color-contrast",
+      "image-alt",
+      "link-name",
+      "listitem",
+      "meta-viewport",
+      "target-size",
+      "landmark-one-main",
+      "html-has-lang",
+      "document-title",
+      "list",
+      "svg-img-alt",
+      "label-content-name-mismatch",
+      "heading-order",
+      "link-in-text-block",
+      "skip-link",
+      "tabindex",
+      "button-name",
+      "frame-title",
+      "meta-refresh",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "table-fake-caption",
+      "label",
+      "aria-dialog-name"
+    ],
+    "methodology": "Counts are per (page, axe rule) in the published report for the latest date. Rule counts are automated observations, not conformance results.",
+    "caveats": [
+      "A rule change can reflect scanning coverage or extractor changes, not a change in accessibility.",
+      "Multiple pages sharing a rule does not prove a shared component or a shared cause.",
+      "axe rules under-cover WCAG; passing automated checks is not conformance."
+    ]
+  },
+  "content_density": {
+    "threshold_words_per_mb": 200,
+    "pages_with_metrics": 61,
+    "pages_below_threshold": 55,
+    "median_words_per_mb": 63.0,
+    "mean_words_per_mb": 97.3,
+    "published_summary": {
+      "url_count_with_metrics": 61,
+      "url_count_low_density": 55,
+      "mean_word_count": 200,
+      "mean_words_per_mb": 97,
+      "low_density_urls": [
+        "https://pmc.ncbi.nlm.nih.gov",
+        "https://ecfr.gov",
+        "https://usps.com",
+        "https://forecast.weather.gov",
+        "https://irs.gov",
+        "https://va.gov",
+        "https://fws.gov",
+        "https://medicare.gov",
+        "https://clinicaltrials.gov",
+        "https://ncbi.nlm.nih.gov",
+        "https://weather.gov",
+        "https://id.nlm.nih.gov",
+        "https://studentaid.gov",
+        "https://usajobs.gov",
+        "https://uscis.gov",
+        "https://science.nasa.gov",
+        "https://medlineplus.gov",
+        "https://nps.gov",
+        "https://www.va.gov",
+        "https://ais.usvisa-info.com",
+        "https://origin-east-www-wpc.woc.noaa.gov",
+        "https://nasa.gov",
+        "https://ofac.treasury.gov",
+        "https://radar.weather.gov",
+        "https://home.treasury.gov",
+        "https://sam.gov",
+        "https://nhtsa.gov",
+        "https://consumerfinance.gov",
+        "https://my.uscis.gov",
+        "https://healthcare.gov",
+        "https://fs.usda.gov",
+        "https://ncei.noaa.gov",
+        "https://federalregister.gov",
+        "https://opm.gov",
+        "https://www.usajobs.gov",
+        "https://login.gov",
+        "https://cms.gov",
+        "https://tsa.gov",
+        "https://uscourts.gov",
+        "https://epa.gov",
+        "https://faq.usps.com",
+        "https://portal.cms.gov",
+        "https://nsopw.gov",
+        "https://nhc.noaa.gov",
+        "https://cbp.gov",
+        "https://www.medicare.gov",
+        "https://fdic.gov",
+        "https://ttp.cbp.dhs.gov",
+        "https://archives.gov",
+        "https://cpsc.gov",
+        "https://blast.ncbi.nlm.nih.gov",
+        "https://aviationweather.gov",
+        "https://usa.gov",
+        "https://www.nist.gov",
+        "https://urs.earthdata.nasa.gov"
+      ]
+    },
+    "lowest_examples": [
+      {
+        "url": "https://nasa.gov",
+        "word_count": 90,
+        "words_per_mb": 2,
+        "page_load_count": 330933
+      },
+      {
+        "url": "https://origin-east-www-wpc.woc.noaa.gov",
+        "word_count": 75,
+        "words_per_mb": 3,
+        "page_load_count": 380921
+      },
+      {
+        "url": "https://fws.gov",
+        "word_count": 90,
+        "words_per_mb": 10,
+        "page_load_count": 1106765
+      },
+      {
+        "url": "https://healthcare.gov",
+        "word_count": 86,
+        "words_per_mb": 13,
+        "page_load_count": 226650
+      },
+      {
+        "url": "https://home.treasury.gov",
+        "word_count": 70,
+        "words_per_mb": 15,
+        "page_load_count": 300722
+      }
+    ],
+    "evidence_id": "dap-2026-11-26-summary-content-density",
+    "caveats": [
+      "Words per megabyte is experimental; it is not a usability or sustainability score.",
+      "Interactive pages, login screens and media pages can have few words by design.",
+      "Only pages with readability metrics are included; this is not all government pages."
+    ]
+  },
+  "required_links": {
+    "domains_checked": 91,
+    "fully_compliant_domains": 52,
+    "fully_compliant_rate_percent": 57,
+    "by_type": {
+      "privacy": {
+        "domains_with_link": 56,
+        "rate_percent": 62,
+        "missing_domains": [
+          "acis.eoir.justice.gov",
+          "ais.usvisa-info.com",
+          "aviationweather.gov",
+          "blast.ncbi.nlm.nih.gov",
+          "cdc.gov",
+          "cpsc.gov",
+          "dea.gov",
+          "dol.gov",
+          "egov.uscis.gov",
+          "eric.ed.gov",
+          "faq.usps.com",
+          "forecast.weather.gov",
+          "hero.epa.gov",
+          "home.treasury.gov",
+          "i94.cbp.dhs.gov",
+          "id.nlm.nih.gov",
+          "informeddelivery.usps.com",
+          "ipps-a.army.mil",
+          "motus.dot.gov",
+          "my.uscis.gov",
+          "myaccount.uscis.gov",
+          "ofac.treasury.gov",
+          "origin-east-www-wpc.woc.noaa.gov",
+          "portal.cms.gov",
+          "pubchem.ncbi.nlm.nih.gov",
+          "pubmed.ncbi.nlm.nih.gov",
+          "radar.weather.gov",
+          "reg.usps.com",
+          "sam.gov",
+          "sec.gov",
+          "secure.login.gov",
+          "ssa.gov",
+          "store.usps.com",
+          "travel.state.gov",
+          "www.usajobs.gov"
+        ],
+        "link_urls": [
+          "https://ahrq.gov/privacy",
+          "https://archives.gov/privacy",
+          "https://bls.gov/privacy",
+          "https://catalog.archives.gov/privacy",
+          "https://cbp.gov/privacy",
+          "https://clinicaltrials.gov/privacy",
+          "https://cms.gov/privacy",
+          "https://cns.usps.com/privacy",
+          "https://consumerfinance.gov/privacy",
+          "https://ecfr.gov/privacy",
+          "https://epa.gov/privacy",
+          "https://esta.cbp.dhs.gov/privacy",
+          "https://faa.gov/privacy",
+          "https://fbi.gov/privacy",
+          "https://fda.gov/privacy",
+          "https://fdic.gov/privacy",
+          "https://federalregister.gov/privacy",
+          "https://fs.usda.gov/privacy",
+          "https://fws.gov/privacy",
+          "https://globe.gov/privacy",
+          "https://healthcare.gov/privacy",
+          "https://irs.gov/privacy",
+          "https://login.gov/privacy",
+          "https://medicare.gov/privacy",
+          "https://medlineplus.gov/privacy",
+          "https://nasa.gov/privacy",
+          "https://ncbi.nlm.nih.gov/about/privacy",
+          "https://ncei.noaa.gov/privacy",
+          "https://nhc.noaa.gov/privacy",
+          "https://nhtsa.gov/privacy",
+          "https://nps.gov/privacy",
+          "https://nsopw.gov/privacy",
+          "https://ntrs.nasa.gov/privacy",
+          "https://openi.nlm.nih.gov/privacy.html",
+          "https://opm.gov/privacy",
+          "https://pmc.ncbi.nlm.nih.gov/about/privacy",
+          "https://reporter.nih.gov/privacy",
+          "https://science.nasa.gov/privacy",
+          "https://secure.ssa.gov/privacy",
+          "https://studentaid.gov/privacy",
+          "https://tsa.gov/privacy",
+          "https://tsp.gov/privacy",
+          "https://ttp.cbp.dhs.gov/privacy",
+          "https://urs.earthdata.nasa.gov/privacy",
+          "https://usa.gov/privacy",
+          "https://usajobs.gov/privacy",
+          "https://uscis.gov/privacy",
+          "https://uscourts.gov/privacy",
+          "https://usps.com/privacy",
+          "https://uspto.gov/privacy",
+          "https://ustraveldocs.com/privacy",
+          "https://va.gov/privacy",
+          "https://weather.gov/privacy",
+          "https://www.medicare.gov/privacy-policy",
+          "https://www.nist.gov/privacy",
+          "https://www.va.gov/privacy"
+        ]
+      },
+      "contact": {
+        "domains_with_link": 56,
+        "rate_percent": 62,
+        "missing_domains": [
+          "acis.eoir.justice.gov",
+          "ais.usvisa-info.com",
+          "aviationweather.gov",
+          "blast.ncbi.nlm.nih.gov",
+          "cdc.gov",
+          "cpsc.gov",
+          "dea.gov",
+          "dol.gov",
+          "egov.uscis.gov",
+          "eric.ed.gov",
+          "faq.usps.com",
+          "forecast.weather.gov",
+          "hero.epa.gov",
+          "i94.cbp.dhs.gov",
+          "id.nlm.nih.gov",
+          "informeddelivery.usps.com",
+          "ipps-a.army.mil",
+          "motus.dot.gov",
+          "my.uscis.gov",
+          "myaccount.uscis.gov",
+          "ofac.treasury.gov",
+          "origin-east-www-wpc.woc.noaa.gov",
+          "portal.cms.gov",
+          "pubchem.ncbi.nlm.nih.gov",
+          "pubmed.ncbi.nlm.nih.gov",
+          "radar.weather.gov",
+          "reg.usps.com",
+          "science.nasa.gov",
+          "sec.gov",
+          "secure.login.gov",
+          "ssa.gov",
+          "store.usps.com",
+          "travel.state.gov",
+          "www.medicare.gov",
+          "www.usajobs.gov"
+        ],
+        "link_urls": [
+          "https://ahrq.gov/contact",
+          "https://archives.gov/contact",
+          "https://bls.gov/contact",
+          "https://catalog.archives.gov/contact",
+          "https://cbp.gov/contact",
+          "https://clinicaltrials.gov/contact",
+          "https://cms.gov/contact",
+          "https://cns.usps.com/contact",
+          "https://consumerfinance.gov/contact",
+          "https://ecfr.gov/contact",
+          "https://epa.gov/contact",
+          "https://esta.cbp.dhs.gov/contact",
+          "https://faa.gov/contact",
+          "https://fbi.gov/contact",
+          "https://fda.gov/contact",
+          "https://fdic.gov/contact",
+          "https://federalregister.gov/contact",
+          "https://fs.usda.gov/contact",
+          "https://fws.gov/contact",
+          "https://globe.gov/contact",
+          "https://healthcare.gov/contact",
+          "https://home.treasury.gov/contact-us",
+          "https://irs.gov/contact",
+          "https://login.gov/contact",
+          "https://medicare.gov/contact",
+          "https://medlineplus.gov/contact",
+          "https://nasa.gov/contact",
+          "https://ncbi.nlm.nih.gov/about/contact",
+          "https://ncei.noaa.gov/contact",
+          "https://nhc.noaa.gov/contact",
+          "https://nhtsa.gov/contact",
+          "https://nps.gov/contact",
+          "https://nsopw.gov/contact",
+          "https://ntrs.nasa.gov/contact",
+          "https://openi.nlm.nih.gov/contact-us.html",
+          "https://opm.gov/contact",
+          "https://pmc.ncbi.nlm.nih.gov/about/contact",
+          "https://reporter.nih.gov/contact",
+          "https://sam.gov/contact",
+          "https://secure.ssa.gov/contact",
+          "https://studentaid.gov/contact",
+          "https://tsa.gov/contact",
+          "https://tsp.gov/contact",
+          "https://ttp.cbp.dhs.gov/contact",
+          "https://urs.earthdata.nasa.gov/contact",
+          "https://usa.gov/contact",
+          "https://usajobs.gov/contact",
+          "https://uscis.gov/contact",
+          "https://uscourts.gov/contact",
+          "https://usps.com/contact",
+          "https://uspto.gov/contact",
+          "https://ustraveldocs.com/contact",
+          "https://va.gov/contact",
+          "https://weather.gov/contact",
+          "https://www.nist.gov/contact",
+          "https://www.va.gov/contact-us"
+        ]
+      },
+      "foia": {
+        "domains_with_link": 52,
+        "rate_percent": 57,
+        "missing_domains": [
+          "acis.eoir.justice.gov",
+          "ais.usvisa-info.com",
+          "aviationweather.gov",
+          "blast.ncbi.nlm.nih.gov",
+          "cdc.gov",
+          "cpsc.gov",
+          "dea.gov",
+          "dol.gov",
+          "egov.uscis.gov",
+          "eric.ed.gov",
+          "faq.usps.com",
+          "forecast.weather.gov",
+          "hero.epa.gov",
+          "home.treasury.gov",
+          "i94.cbp.dhs.gov",
+          "id.nlm.nih.gov",
+          "informeddelivery.usps.com",
+          "ipps-a.army.mil",
+          "motus.dot.gov",
+          "my.uscis.gov",
+          "myaccount.uscis.gov",
+          "ncbi.nlm.nih.gov",
+          "ofac.treasury.gov",
+          "origin-east-www-wpc.woc.noaa.gov",
+          "pmc.ncbi.nlm.nih.gov",
+          "portal.cms.gov",
+          "pubchem.ncbi.nlm.nih.gov",
+          "pubmed.ncbi.nlm.nih.gov",
+          "radar.weather.gov",
+          "reg.usps.com",
+          "sam.gov",
+          "science.nasa.gov",
+          "sec.gov",
+          "secure.login.gov",
+          "ssa.gov",
+          "store.usps.com",
+          "travel.state.gov",
+          "www.medicare.gov",
+          "www.usajobs.gov"
+        ],
+        "link_urls": [
+          "https://ahrq.gov/foia",
+          "https://archives.gov/foia",
+          "https://bls.gov/foia",
+          "https://catalog.archives.gov/foia",
+          "https://cbp.gov/foia",
+          "https://clinicaltrials.gov/foia",
+          "https://cms.gov/foia",
+          "https://cns.usps.com/foia",
+          "https://consumerfinance.gov/foia",
+          "https://ecfr.gov/foia",
+          "https://epa.gov/foia",
+          "https://esta.cbp.dhs.gov/foia",
+          "https://faa.gov/foia",
+          "https://fbi.gov/foia",
+          "https://fda.gov/foia",
+          "https://fdic.gov/foia",
+          "https://federalregister.gov/foia",
+          "https://fs.usda.gov/foia",
+          "https://fws.gov/foia",
+          "https://globe.gov/foia",
+          "https://healthcare.gov/foia",
+          "https://irs.gov/foia",
+          "https://login.gov/foia",
+          "https://medicare.gov/foia",
+          "https://medlineplus.gov/foia",
+          "https://nasa.gov/foia",
+          "https://ncei.noaa.gov/foia",
+          "https://nhc.noaa.gov/foia",
+          "https://nhtsa.gov/foia",
+          "https://nps.gov/foia",
+          "https://nsopw.gov/foia",
+          "https://ntrs.nasa.gov/foia",
+          "https://openi.nlm.nih.gov/freedom-of-information",
+          "https://opm.gov/foia",
+          "https://reporter.nih.gov/foia",
+          "https://secure.ssa.gov/foia",
+          "https://studentaid.gov/foia",
+          "https://tsa.gov/foia",
+          "https://tsp.gov/foia",
+          "https://ttp.cbp.dhs.gov/foia",
+          "https://urs.earthdata.nasa.gov/foia",
+          "https://usa.gov/foia",
+          "https://usajobs.gov/foia",
+          "https://uscis.gov/foia",
+          "https://uscourts.gov/foia",
+          "https://usps.com/foia",
+          "https://uspto.gov/foia",
+          "https://ustraveldocs.com/foia",
+          "https://va.gov/foia",
+          "https://weather.gov/foia",
+          "https://www.nist.gov/foia",
+          "https://www.va.gov/foia"
+        ]
+      }
+    },
+    "evidence_id": "dap-2026-11-26-summary-required-links",
+    "caveats": [
+      "A required link being present does not mean the linked page is accessible.",
+      "Presence checks cover only the link types the monitor tests."
+    ]
+  },
+  "accessibility_statements": {
+    "domains_checked": 91,
+    "domains_with_statement": 37,
+    "statement_rate_percent": 41,
+    "evidence_id": "dap-2026-11-26-summary-accessibility-statements",
+    "caveats": [
+      "A published statement is not evidence that the statement is accurate or complete."
+    ]
+  },
+  "technology": {
+    "uswds_count": 34,
+    "total_scanned": 91,
+    "cms_counts": {
+      "Drupal": 26,
+      "WordPress": 2,
+      "ASP.NET": 1
+    }
+  },
+  "page_weight": {
+    "available_per_url": false,
+    "reason": "The published report exposes aggregate performance_impact but per-URL webpagetest_metrics.total_bytes is null on every record checked. The system will not invent a per-page weight.",
+    "benchmark_page_weight_bytes": 1600000,
+    "published_aggregate": {
+      "url_count_with_weight": 91,
+      "total_extra_gigabytes": 88033.97,
+      "total_extra_bytes": 88033970040733,
+      "benchmark_lcp_ms": 2500,
+      "url_count_with_timing": 91
+    },
+    "evidence_id": "dap-2026-11-26-summary-page-weight",
+    "caveats": [
+      "Aggregate only; not independently verifiable from published per-page records.",
+      "Depends on traffic normalisation and a 1.6 MB benchmark that may not fit every page."
+    ]
+  },
+  "top_pages": [
+    {
+      "url": "https://tools.usps.com",
+      "page_load_count": 11096890,
+      "scan_status": "failed",
+      "failure_reason": "all_scores_zero",
+      "findings_count": 0,
+      "severe_findings_count": 0,
+      "accessibility_score": null,
+      "performance_score": null,
+      "words_per_mb": null,
+      "rule_ids": [],
+      "evidence_id": "dap-2026-11-26-url-21e69926b3"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov",
+      "page_load_count": 4493571,
+      "scan_status": "success",
+      "failure_reason": null,
+      "findings_count": 1,
+      "severe_findings_count": 1,
+      "accessibility_score": 95,
+      "performance_score": 55,
+      "words_per_mb": 150,
+      "rule_ids": [
+        "aria-valid-attr-value"
+      ],
+      "evidence_id": "dap-2026-11-26-url-feafeada14"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov",
+      "page_load_count": 3710285,
+      "scan_status": "success",
+      "failure_reason": null,
+      "findings_count": 1,
+      "severe_findings_count": 1,
+      "accessibility_score": 95,
+      "performance_score": 76,
+      "words_per_mb": 500,
+      "rule_ids": [
+        "aria-valid-attr-value"
+      ],
+      "evidence_id": "dap-2026-11-26-url-4e4f8731fa"
+    },
+    {
+      "url": "https://ecfr.gov",
+      "page_load_count": 2908697,
+      "scan_status": "success",
+      "failure_reason": null,
+      "findings_count": 1,
+      "severe_findings_count": 0,
+      "accessibility_score": 99,
+      "performance_score": 81,
+      "words_per_mb": 124,
+      "rule_ids": [
+        "heading-order"
+      ],
+      "evidence_id": "dap-2026-11-26-url-e2af835769"
+    },
+    {
+      "url": "https://secure.login.gov",
+      "page_load_count": 2752035,
+      "scan_status": "success",
+      "failure_reason": null,
+      "findings_count": 0,
+      "severe_findings_count": 0,
+      "accessibility_score": 100,
+      "performance_score": 83,
+      "words_per_mb": 274,
+      "rule_ids": [],
+      "evidence_id": "dap-2026-11-26-url-62580976ba"
+    },
+    {
+      "url": "https://usps.com",
+      "page_load_count": 2013064,
+      "scan_status": "success",
+      "failure_reason": null,
+      "findings_count": 10,
+      "severe_findings_count": 8,
+      "accessibility_score": 65,
+      "performance_score": 38,
+      "words_per_mb": 52,
+      "rule_ids": [
+        "aria-allowed-attr",
+        "aria-required-children",
+        "aria-required-parent",
+        "color-contrast",
+        "image-alt",
+        "landmark-one-main",
+        "link-name",
+        "listitem",
+        "meta-viewport",
+        "target-size"
+      ],
+      "evidence_id": "dap-2026-11-26-url-01175b61c3"
+    },
+    {
+      "url": "https://forecast.weather.gov",
+      "page_load_count": 1712916,
+      "scan_status": "success",
+      "failure_reason": null,
+      "findings_count": 5,
+      "severe_findings_count": 4,
+      "accessibility_score": 67,
+      "performance_score": 55,
+      "words_per_mb": 57,
+      "rule_ids": [
+        "color-contrast",
+        "html-has-lang",
+        "image-alt",
+        "landmark-one-main",
+        "target-size"
+      ],
+      "evidence_id": "dap-2026-11-26-url-0b5b2997c5"
+    },
+    {
+      "url": "https://irs.gov",
+      "page_load_count": 1690838,
+      "scan_status": "success",
+      "failure_reason": null,
+      "findings_count": 0,
+      "severe_findings_count": 0,
+      "accessibility_score": 100,
+      "performance_score": 48,
+      "words_per_mb": 134,
+      "rule_ids": [],
+      "evidence_id": "dap-2026-11-26-url-a6f617931e"
+    },
+    {
+      "url": "https://informeddelivery.usps.com",
+      "page_load_count": 1601411,
+      "scan_status": "success",
+      "failure_reason": null,
+      "findings_count": 8,
+      "severe_findings_count": 6,
+      "accessibility_score": 75,
+      "performance_score": 28,
+      "words_per_mb": null,
+      "rule_ids": [
+        "aria-required-children",
+        "aria-required-parent",
+        "heading-order",
+        "html-has-lang",
+        "landmark-one-main",
+        "link-name",
+        "listitem",
+        "target-size"
+      ],
+      "evidence_id": "dap-2026-11-26-url-4aae1838a1"
+    },
+    {
+      "url": "https://secure.ssa.gov",
+      "page_load_count": 1512692,
+      "scan_status": "success",
+      "failure_reason": null,
+      "findings_count": 3,
+      "severe_findings_count": 2,
+      "accessibility_score": 95,
+      "performance_score": 51,
+      "words_per_mb": null,
+      "rule_ids": [
+        "color-contrast",
+        "heading-order",
+        "label-content-name-mismatch"
+      ],
+      "evidence_id": "dap-2026-11-26-url-8f471eb826"
+    },
+    {
+      "url": "https://ssa.gov",
+      "page_load_count": 1426726,
+      "scan_status": "success",
+      "failure_reason": null,
+      "findings_count": 3,
+      "severe_findings_count": 2,
+      "accessibility_score": 95,
+      "performance_score": 54,
+      "words_per_mb": null,
+      "rule_ids": [
+        "color-contrast",
+        "heading-order",
+        "label-content-name-mismatch"
+      ],
+      "evidence_id": "dap-2026-11-26-url-ca63aa2cf2"
+    },
+    {
+      "url": "https://earthquake.usgs.gov",
+      "page_load_count": 1272174,
+      "scan_status": "failed",
+      "failure_reason": "all_scores_zero",
+      "findings_count": 0,
+      "severe_findings_count": 0,
+      "accessibility_score": null,
+      "performance_score": null,
+      "words_per_mb": null,
+      "rule_ids": [],
+      "evidence_id": "dap-2026-11-26-url-d956a845c7"
+    },
+    {
+      "url": "https://va.gov",
+      "page_load_count": 1164190,
+      "scan_status": "success",
+      "failure_reason": null,
+      "findings_count": 0,
+      "severe_findings_count": 0,
+      "accessibility_score": 100,
+      "performance_score": 31,
+      "words_per_mb": 68,
+      "rule_ids": [],
+      "evidence_id": "dap-2026-11-26-url-e853531595"
+    },
+    {
+      "url": "https://fws.gov",
+      "page_load_count": 1106765,
+      "scan_status": "success",
+      "failure_reason": null,
+      "findings_count": 2,
+      "severe_findings_count": 2,
+      "accessibility_score": 97,
+      "performance_score": 45,
+      "words_per_mb": 10,
+      "rule_ids": [
+        "label-content-name-mismatch",
+        "target-size"
+      ],
+      "evidence_id": "dap-2026-11-26-url-7a17107885"
+    },
+    {
+      "url": "https://eric.ed.gov",
+      "page_load_count": 1067310,
+      "scan_status": "success",
+      "failure_reason": null,
+      "findings_count": 4,
+      "severe_findings_count": 3,
+      "accessibility_score": 69,
+      "performance_score": 57,
+      "words_per_mb": null,
+      "rule_ids": [
+        "color-contrast",
+        "html-has-lang",
+        "landmark-one-main",
+        "target-size"
+      ],
+      "evidence_id": "dap-2026-11-26-url-3304f14302"
+    }
+  ],
+  "persistent_unverified_pages": [
+    {
+      "url": "https://tools.usps.com",
+      "failed_days": 7,
+      "available_days": 7,
+      "dates": [
+        "2026-11-20",
+        "2026-11-21",
+        "2026-11-22",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26"
+      ],
+      "page_load_count": 11096890,
+      "evidence_id": "dap-2026-11-26-url-21e69926b3"
+    },
+    {
+      "url": "https://earthquake.usgs.gov",
+      "failed_days": 7,
+      "available_days": 7,
+      "dates": [
+        "2026-11-20",
+        "2026-11-21",
+        "2026-11-22",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26"
+      ],
+      "page_load_count": 1272174,
+      "evidence_id": "dap-2026-11-26-url-d956a845c7"
+    },
+    {
+      "url": "https://army.mil",
+      "failed_days": 7,
+      "available_days": 7,
+      "dates": [
+        "2026-11-20",
+        "2026-11-21",
+        "2026-11-22",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26"
+      ],
+      "page_load_count": 389769,
+      "evidence_id": "dap-2026-11-26-url-838ddfa1fa"
+    },
+    {
+      "url": "https://af.mil",
+      "failed_days": 7,
+      "available_days": 7,
+      "dates": [
+        "2026-11-20",
+        "2026-11-21",
+        "2026-11-22",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26"
+      ],
+      "page_load_count": 126661,
+      "evidence_id": "dap-2026-11-26-url-b6781c8726"
+    },
+    {
+      "url": "https://usgs.gov",
+      "failed_days": 7,
+      "available_days": 7,
+      "dates": [
+        "2026-11-20",
+        "2026-11-21",
+        "2026-11-22",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26"
+      ],
+      "page_load_count": 120672,
+      "evidence_id": "dap-2026-11-26-url-114ff54189"
+    },
+    {
+      "url": "https://accessdata.fda.gov",
+      "failed_days": 6,
+      "available_days": 7,
+      "dates": [
+        "2026-11-20",
+        "2026-11-21",
+        "2026-11-22",
+        "2026-11-23",
+        "2026-11-25",
+        "2026-11-26"
+      ],
+      "page_load_count": 143459,
+      "evidence_id": "dap-2026-11-26-url-fb7ec770e1"
+    },
+    {
+      "url": "https://fsis.usda.gov",
+      "failed_days": 5,
+      "available_days": 7,
+      "dates": [
+        "2026-11-22",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26"
+      ],
+      "page_load_count": 124110,
+      "evidence_id": "dap-2026-11-26-url-1b064ebbdc"
+    }
+  ],
+  "limitations": [
+    "7 of 7 available days are marked partial by the source.",
+    "Automated scans cannot establish WCAG, Section 508, or any legal conformance.",
+    "A failed scan is missing data, not a failure of the page or a pass.",
+    "Page-load counts are not counts of people and do not measure who was blocked.",
+    "Rule-count changes may reflect scan coverage, extractor versions or page changes.",
+    "The monitored URL set is a limited, high-traffic sample, not all government pages.",
+    "Words per megabyte is an experimental indicator and can mislead on interactive pages.",
+    "Per-URL page weight is not published; only an aggregate performance-impact figure is available."
+  ],
+  "evidence_index": [
+    {
+      "evidence_id": "dap-2026-11-20-report",
+      "kind": "report",
+      "date": "2026-11-20",
+      "source_url": "https://mgifford.github.io/daily-dap/docs/reports/daily/2026-11-20/report.json",
+      "sha256": "23b308bb0748f40140cef3f3909f63a00ab85b63baaf3a676c56032663a24c0c",
+      "run_id": "run-2026-11-20-6d8642419c",
+      "report_status": "partial",
+      "summary": "Daily DAP report for 2026-11-20 ({'processed': 99, 'succeeded': 90, 'failed': 9, 'excluded': 0})"
+    },
+    {
+      "evidence_id": "dap-2026-11-21-report",
+      "kind": "report",
+      "date": "2026-11-21",
+      "source_url": "https://mgifford.github.io/daily-dap/docs/reports/daily/2026-11-21/report.json",
+      "sha256": "2cd4c48d69b27a00fc5b83674d981bf5bd3cf04894d3698f143d39a4ee85557b",
+      "run_id": "run-2026-11-21-2fd04ba914",
+      "report_status": "partial",
+      "summary": "Daily DAP report for 2026-11-21 ({'processed': 100, 'succeeded': 94, 'failed': 6, 'excluded': 0})"
+    },
+    {
+      "evidence_id": "dap-2026-11-22-report",
+      "kind": "report",
+      "date": "2026-11-22",
+      "source_url": "https://mgifford.github.io/daily-dap/docs/reports/daily/2026-11-22/report.json",
+      "sha256": "8a8ffd4cb0d397ca524943dcff464b19f250a762a8a70477ac9777f906499534",
+      "run_id": "run-2026-11-22-9e98c12cbc",
+      "report_status": "partial",
+      "summary": "Daily DAP report for 2026-11-22 ({'processed': 100, 'succeeded': 91, 'failed': 9, 'excluded': 0})"
+    },
+    {
+      "evidence_id": "dap-2026-11-23-report",
+      "kind": "report",
+      "date": "2026-11-23",
+      "source_url": "https://mgifford.github.io/daily-dap/docs/reports/daily/2026-11-23/report.json",
+      "sha256": "8f94a1abb3e20e86d85b4f63ce2938ccb21bf1e2c529e94a8d6762d176bfc0f7",
+      "run_id": "run-2026-11-23-3bd52fc81f",
+      "report_status": "partial",
+      "summary": "Daily DAP report for 2026-11-23 ({'processed': 100, 'succeeded': 91, 'failed': 9, 'excluded': 0})"
+    },
+    {
+      "evidence_id": "dap-2026-11-24-report",
+      "kind": "report",
+      "date": "2026-11-24",
+      "source_url": "https://mgifford.github.io/daily-dap/docs/reports/daily/2026-11-24/report.json",
+      "sha256": "87eb714f9b24aa0fe467d3928e9bc10ec0c5f1335406d7fbb239cade4691bf7d",
+      "run_id": "run-2026-11-24-8a0e31b617",
+      "report_status": "partial",
+      "summary": "Daily DAP report for 2026-11-24 ({'processed': 100, 'succeeded': 94, 'failed': 6, 'excluded': 0})"
+    },
+    {
+      "evidence_id": "dap-2026-11-25-report",
+      "kind": "report",
+      "date": "2026-11-25",
+      "source_url": "https://mgifford.github.io/daily-dap/docs/reports/daily/2026-11-25/report.json",
+      "sha256": "714db834b7a59542573121acca83211280655ca7cf68d2a4728fcda44af6c2ab",
+      "run_id": "run-2026-11-25-d5558e7761",
+      "report_status": "partial",
+      "summary": "Daily DAP report for 2026-11-25 ({'processed': 99, 'succeeded': 88, 'failed': 11, 'excluded': 0})"
+    },
+    {
+      "evidence_id": "dap-2026-11-26-report",
+      "kind": "report",
+      "date": "2026-11-26",
+      "source_url": "https://mgifford.github.io/daily-dap/docs/reports/daily/2026-11-26/report.json",
+      "sha256": "ee95da1ed47ea6fa6c0a6dc01b7edb5ce5d17521057a5bf8c5bcd4424945305f",
+      "run_id": "run-2026-11-26-e04dfe4100",
+      "report_status": "partial",
+      "summary": "Daily DAP report for 2026-11-26 ({'processed': 99, 'succeeded': 91, 'failed': 8, 'excluded': 0})"
+    },
+    {
+      "evidence_id": "dap-2026-11-26-rule-aria-allowed-attr",
+      "kind": "rule",
+      "date": "2026-11-26",
+      "rule": "aria-allowed-attr",
+      "pages": 5,
+      "instances": 8,
+      "impact": "critical",
+      "page_urls": [
+        "https://federalregister.gov",
+        "https://my.uscis.gov",
+        "https://openi.nlm.nih.gov",
+        "https://ttp.cbp.dhs.gov",
+        "https://usps.com"
+      ],
+      "summary": "aria-allowed-attr observed on 5 page(s) on 2026-11-26"
+    },
+    {
+      "evidence_id": "dap-2026-11-26-rule-aria-required-children",
+      "kind": "rule",
+      "date": "2026-11-26",
+      "rule": "aria-required-children",
+      "pages": 5,
+      "instances": 5,
+      "impact": "critical",
+      "page_urls": [
+        "https://faq.usps.com",
+        "https://informeddelivery.usps.com",
+        "https://store.usps.com",
+        "https://uscis.gov",
+        "https://usps.com"
+      ],
+      "summary": "aria-required-children observed on 5 page(s) on 2026-11-26"
+    },
+    {
+      "evidence_id": "dap-2026-11-26-rule-aria-required-parent",
+      "kind": "rule",
+      "date": "2026-11-26",
+      "rule": "aria-required-parent",
+      "pages": 5,
+      "instances": 39,
+      "impact": "critical",
+      "page_urls": [
+        "https://faq.usps.com",
+        "https://informeddelivery.usps.com",
+        "https://store.usps.com",
+        "https://tsp.gov",
+        "https://usps.com"
+      ],
+      "summary": "aria-required-parent observed on 5 page(s) on 2026-11-26"
+    },
+    {
+      "evidence_id": "dap-2026-11-26-rule-aria-valid-attr-value",
+      "kind": "rule",
+      "date": "2026-11-26",
+      "rule": "aria-valid-attr-value",
+      "pages": 4,
+      "instances": 4,
+      "impact": "critical",
+      "page_urls": [
+        "https://clinicaltrials.gov",
+        "https://ncbi.nlm.nih.gov",
+        "https://pmc.ncbi.nlm.nih.gov",
+        "https://pubmed.ncbi.nlm.nih.gov"
+      ],
+      "summary": "aria-valid-attr-value observed on 4 page(s) on 2026-11-26"
+    },
+    {
+      "evidence_id": "dap-2026-11-26-rule-button-name",
+      "kind": "rule",
+      "date": "2026-11-26",
+      "rule": "button-name",
+      "pages": 3,
+      "instances": 9,
+      "impact": "critical",
+      "page_urls": [
+        "https://nasa.gov",
+        "https://reporter.nih.gov",
+        "https://science.nasa.gov"
+      ],
+      "summary": "button-name observed on 3 page(s) on 2026-11-26"
+    },
+    {
+      "evidence_id": "dap-2026-11-26-rule-color-contrast",
+      "kind": "rule",
+      "date": "2026-11-26",
+      "rule": "color-contrast",
+      "pages": 20,
+      "instances": 44,
+      "impact": "serious",
+      "page_urls": [
+        "https://aviationweather.gov",
+        "https://blast.ncbi.nlm.nih.gov",
+        "https://clinicaltrials.gov",
+        "https://eric.ed.gov",
+        "https://faa.gov",
+        "https://fbi.gov",
+        "https://fdic.gov",
+        "https://federalregister.gov",
+        "https://forecast.weather.gov",
+        "https://id.nlm.nih.gov",
+        "https://nhc.noaa.gov",
+        "https://nhtsa.gov"
+      ],
+      "summary": "color-contrast observed on 20 page(s) on 2026-11-26"
+    },
+    {
+      "evidence_id": "dap-2026-11-26-rule-document-title",
+      "kind": "rule",
+      "date": "2026-11-26",
+      "rule": "document-title",
+      "pages": 3,
+      "instances": 3,
+      "impact": "serious",
+      "page_urls": [
+        "https://globe.gov",
+        "https://nhc.noaa.gov",
+        "https://openi.nlm.nih.gov"
+      ],
+      "summary": "document-title observed on 3 page(s) on 2026-11-26"
+    },
+    {
+      "evidence_id": "dap-2026-11-26-rule-frame-title",
+      "kind": "rule",
+      "date": "2026-11-26",
+      "rule": "frame-title",
+      "pages": 3,
+      "instances": 3,
+      "impact": "serious",
+      "page_urls": [
+        "https://dea.gov",
+        "https://medicare.gov",
+        "https://www.medicare.gov"
+      ],
+      "summary": "frame-title observed on 3 page(s) on 2026-11-26"
+    },
+    {
+      "evidence_id": "dap-2026-11-26-rule-heading-order",
+      "kind": "rule",
+      "date": "2026-11-26",
+      "rule": "heading-order",
+      "pages": 20,
+      "instances": 38,
+      "impact": "moderate",
+      "page_urls": [
+        "https://aviationweather.gov",
+        "https://dea.gov",
+        "https://ecfr.gov",
+        "https://fbi.gov",
+        "https://fda.gov",
+        "https://federalregister.gov",
+        "https://i94.cbp.dhs.gov",
+        "https://id.nlm.nih.gov",
+        "https://informeddelivery.usps.com",
+        "https://ipps-a.army.mil",
+        "https://nhtsa.gov",
+        "https://nsopw.gov"
+      ],
+      "summary": "heading-order observed on 20 page(s) on 2026-11-26"
+    },
+    {
+      "evidence_id": "dap-2026-11-26-rule-html-has-lang",
+      "kind": "rule",
+      "date": "2026-11-26",
+      "rule": "html-has-lang",
+      "pages": 5,
+      "instances": 5,
+      "impact": "serious",
+      "page_urls": [
+        "https://eric.ed.gov",
+        "https://forecast.weather.gov",
+        "https://informeddelivery.usps.com",
+        "https://radar.weather.gov",
+        "https://weather.gov"
+      ],
+      "summary": "html-has-lang observed on 5 page(s) on 2026-11-26"
+    },
+    {
+      "evidence_id": "dap-2026-11-26-rule-image-alt",
+      "kind": "rule",
+      "date": "2026-11-26",
+      "rule": "image-alt",
+      "pages": 7,
+      "instances": 20,
+      "impact": "critical",
+      "page_urls": [
+        "https://esta.cbp.dhs.gov",
+        "https://forecast.weather.gov",
+        "https://openi.nlm.nih.gov",
+        "https://origin-east-www-wpc.woc.noaa.gov",
+        "https://store.usps.com",
+        "https://usps.com",
+        "https://weather.gov"
+      ],
+      "summary": "image-alt observed on 7 page(s) on 2026-11-26"
+    },
+    {
+      "evidence_id": "dap-2026-11-26-rule-label-content-name-mismatch",
+      "kind": "rule",
+      "date": "2026-11-26",
+      "rule": "label-content-name-mismatch",
+      "pages": 15,
+      "instances": 34,
+      "impact": "serious",
+      "page_urls": [
+        "https://catalog.archives.gov",
+        "https://clinicaltrials.gov",
+        "https://fws.gov",
+        "https://i94.cbp.dhs.gov",
+        "https://medicare.gov",
+        "https://motus.dot.gov",
+        "https://ncei.noaa.gov",
+        "https://nhtsa.gov",
+        "https://nps.gov",
+        "https://secure.ssa.gov",
+        "https://ssa.gov",
+        "https://tsp.gov"
+      ],
+      "summary": "label-content-name-mismatch observed on 15 page(s) on 2026-11-26"
+    },
+    {
+      "evidence_id": "dap-2026-11-26-rule-landmark-one-main",
+      "kind": "rule",
+      "date": "2026-11-26",
+      "rule": "landmark-one-main",
+      "pages": 21,
+      "instances": 21,
+      "impact": "moderate",
+      "page_urls": [
+        "https://archives.gov",
+        "https://blast.ncbi.nlm.nih.gov",
+        "https://eric.ed.gov",
+        "https://faq.usps.com",
+        "https://forecast.weather.gov",
+        "https://globe.gov",
+        "https://hero.epa.gov",
+        "https://i94.cbp.dhs.gov",
+        "https://id.nlm.nih.gov",
+        "https://informeddelivery.usps.com",
+        "https://medlineplus.gov",
+        "https://ncei.noaa.gov"
+      ],
+      "summary": "landmark-one-main observed on 21 page(s) on 2026-11-26"
+    },
+    {
+      "evidence_id": "dap-2026-11-26-rule-link-in-text-block",
+      "kind": "rule",
+      "date": "2026-11-26",
+      "rule": "link-in-text-block",
+      "pages": 7,
+      "instances": 23,
+      "impact": "serious",
+      "page_urls": [
+        "https://dea.gov",
+        "https://esta.cbp.dhs.gov",
+        "https://federalregister.gov",
+        "https://hero.epa.gov",
+        "https://id.nlm.nih.gov",
+        "https://ncbi.nlm.nih.gov",
+        "https://studentaid.gov"
+      ],
+      "summary": "link-in-text-block observed on 7 page(s) on 2026-11-26"
+    },
+    {
+      "evidence_id": "dap-2026-11-26-rule-link-name",
+      "kind": "rule",
+      "date": "2026-11-26",
+      "rule": "link-name",
+      "pages": 12,
+      "instances": 22,
+      "impact": "serious",
+      "page_urls": [
+        "https://ahrq.gov",
+        "https://aviationweather.gov",
+        "https://cdc.gov",
+        "https://faq.usps.com",
+        "https://informeddelivery.usps.com",
+        "https://ipps-a.army.mil",
+        "https://nhtsa.gov",
+        "https://opm.gov",
+        "https://reporter.nih.gov",
+        "https://science.nasa.gov",
+        "https://store.usps.com",
+        "https://usps.com"
+      ],
+      "summary": "link-name observed on 12 page(s) on 2026-11-26"
+    },
+    {
+      "evidence_id": "dap-2026-11-26-rule-list",
+      "kind": "rule",
+      "date": "2026-11-26",
+      "rule": "list",
+      "pages": 4,
+      "instances": 4,
+      "impact": "serious",
+      "page_urls": [
+        "https://esta.cbp.dhs.gov",
+        "https://id.nlm.nih.gov",
+        "https://ipps-a.army.mil",
+        "https://openi.nlm.nih.gov"
+      ],
+      "summary": "list observed on 4 page(s) on 2026-11-26"
+    },
+    {
+      "evidence_id": "dap-2026-11-26-rule-listitem",
+      "kind": "rule",
+      "date": "2026-11-26",
+      "rule": "listitem",
+      "pages": 6,
+      "instances": 42,
+      "impact": "serious",
+      "page_urls": [
+        "https://esta.cbp.dhs.gov",
+        "https://faq.usps.com",
+        "https://id.nlm.nih.gov",
+        "https://informeddelivery.usps.com",
+        "https://store.usps.com",
+        "https://usps.com"
+      ],
+      "summary": "listitem observed on 6 page(s) on 2026-11-26"
+    },
+    {
+      "evidence_id": "dap-2026-11-26-rule-meta-viewport",
+      "kind": "rule",
+      "date": "2026-11-26",
+      "rule": "meta-viewport",
+      "pages": 4,
+      "instances": 4,
+      "impact": "moderate",
+      "page_urls": [
+        "https://my.uscis.gov",
+        "https://radar.weather.gov",
+        "https://tsp.gov",
+        "https://usps.com"
+      ],
+      "summary": "meta-viewport observed on 4 page(s) on 2026-11-26"
+    },
+    {
+      "evidence_id": "dap-2026-11-26-rule-tabindex",
+      "kind": "rule",
+      "date": "2026-11-26",
+      "rule": "tabindex",
+      "pages": 6,
+      "instances": 15,
+      "impact": "serious",
+      "page_urls": [
+        "https://cdc.gov",
+        "https://faa.gov",
+        "https://fda.gov",
+        "https://fdic.gov",
+        "https://i94.cbp.dhs.gov",
+        "https://ipps-a.army.mil"
+      ],
+      "summary": "tabindex observed on 6 page(s) on 2026-11-26"
+    },
+    {
+      "evidence_id": "dap-2026-11-26-rule-target-size",
+      "kind": "rule",
+      "date": "2026-11-26",
+      "rule": "target-size",
+      "pages": 29,
+      "instances": 320,
+      "impact": "serious",
+      "page_urls": [
+        "https://blast.ncbi.nlm.nih.gov",
+        "https://catalog.archives.gov",
+        "https://cns.usps.com",
+        "https://dea.gov",
+        "https://eric.ed.gov",
+        "https://faq.usps.com",
+        "https://fbi.gov",
+        "https://federalregister.gov",
+        "https://forecast.weather.gov",
+        "https://fs.usda.gov",
+        "https://fws.gov",
+        "https://home.treasury.gov"
+      ],
+      "summary": "target-size observed on 29 page(s) on 2026-11-26"
+    },
+    {
+      "evidence_id": "dap-2026-11-26-summary-accessibility-statements",
+      "kind": "summary",
+      "date": "2026-11-26",
+      "summary": "37 of 91 domains published an accessibility statement (41%)",
+      "source_url": "https://mgifford.github.io/daily-dap/docs/reports/daily/2026-11-26/report.json"
+    },
+    {
+      "evidence_id": "dap-2026-11-26-summary-content-density",
+      "kind": "summary",
+      "date": "2026-11-26",
+      "summary": "55 of 61 measured pages are below 200 words/MB (median 63.0)",
+      "methodology": "Per-URL readability_metrics from the published report; median recomputed.",
+      "source_url": "https://mgifford.github.io/daily-dap/docs/reports/daily/2026-11-26/report.json"
+    },
+    {
+      "evidence_id": "dap-2026-11-26-summary-coverage",
+      "kind": "summary",
+      "date": "2026-11-26",
+      "summary": "8 of 99 pages failed to scan; 21.4% of listed page loads were on pages that failed to scan",
+      "methodology": "url_counts and per-URL scan_status from the published report.",
+      "source_url": "https://mgifford.github.io/daily-dap/docs/reports/daily/2026-11-26/report.json"
+    },
+    {
+      "evidence_id": "dap-2026-11-26-summary-page-weight",
+      "kind": "summary",
+      "date": "2026-11-26",
+      "summary": "Published aggregate page-weight impact only; per-URL weights are not published. Do not use as a per-page claim.",
+      "source_url": "https://mgifford.github.io/daily-dap/docs/reports/daily/2026-11-26/report.json"
+    },
+    {
+      "evidence_id": "dap-2026-11-26-summary-required-links",
+      "kind": "summary",
+      "date": "2026-11-26",
+      "summary": "52 of 91 domains had every required link checked (57%)",
+      "source_url": "https://mgifford.github.io/daily-dap/docs/reports/daily/2026-11-26/report.json"
+    },
+    {
+      "evidence_id": "dap-2026-11-26-url-114ff54189",
+      "kind": "url",
+      "date": "2026-11-26",
+      "url": "https://usgs.gov",
+      "scan_status": "failed",
+      "failure_reason": "all_scores_zero",
+      "page_load_count": 120672,
+      "summary": "Failed scan (all_scores_zero) on https://usgs.gov"
+    },
+    {
+      "evidence_id": "dap-2026-11-26-url-1b064ebbdc",
+      "kind": "url",
+      "date": "2026-11-26",
+      "url": "https://fsis.usda.gov",
+      "scan_status": "failed",
+      "failure_reason": "all_scores_zero",
+      "page_load_count": 124110,
+      "summary": "Failed scan (all_scores_zero) on https://fsis.usda.gov"
+    },
+    {
+      "evidence_id": "dap-2026-11-26-url-21e69926b3",
+      "kind": "url",
+      "date": "2026-11-26",
+      "url": "https://tools.usps.com",
+      "scan_status": "failed",
+      "failure_reason": "all_scores_zero",
+      "page_load_count": 11096890,
+      "summary": "Failed scan (all_scores_zero) on https://tools.usps.com"
+    },
+    {
+      "evidence_id": "dap-2026-11-26-url-838ddfa1fa",
+      "kind": "url",
+      "date": "2026-11-26",
+      "url": "https://army.mil",
+      "scan_status": "failed",
+      "failure_reason": "all_scores_zero",
+      "page_load_count": 389769,
+      "summary": "Failed scan (all_scores_zero) on https://army.mil"
+    },
+    {
+      "evidence_id": "dap-2026-11-26-url-b6781c8726",
+      "kind": "url",
+      "date": "2026-11-26",
+      "url": "https://af.mil",
+      "scan_status": "failed",
+      "failure_reason": "all_scores_zero",
+      "page_load_count": 126661,
+      "summary": "Failed scan (all_scores_zero) on https://af.mil"
+    },
+    {
+      "evidence_id": "dap-2026-11-26-url-d956a845c7",
+      "kind": "url",
+      "date": "2026-11-26",
+      "url": "https://earthquake.usgs.gov",
+      "scan_status": "failed",
+      "failure_reason": "all_scores_zero",
+      "page_load_count": 1272174,
+      "summary": "Failed scan (all_scores_zero) on https://earthquake.usgs.gov"
+    },
+    {
+      "evidence_id": "dap-2026-11-26-url-dc149b4cea",
+      "kind": "url",
+      "date": "2026-11-26",
+      "url": "https://justice.gov",
+      "scan_status": "failed",
+      "failure_reason": "timeout",
+      "page_load_count": 877585,
+      "summary": "Failed scan (timeout) on https://justice.gov"
+    },
+    {
+      "evidence_id": "dap-2026-11-26-url-fb7ec770e1",
+      "kind": "url",
+      "date": "2026-11-26",
+      "url": "https://accessdata.fda.gov",
+      "scan_status": "failed",
+      "failure_reason": "all_scores_zero",
+      "page_load_count": 143459,
+      "summary": "Failed scan (all_scores_zero) on https://accessdata.fda.gov"
+    }
+  ],
+  "verifiable_metrics": {
+    "coverage.urls_processed": 99,
+    "coverage.urls_succeeded": 91,
+    "coverage.urls_failed": 8,
+    "coverage.partial_days": 7,
+    "coverage.available_days": 7,
+    "coverage.unmeasured_share_percent": 21.4,
+    "coverage.latest_page_loads_unmeasured": 14151320,
+    "findings.total": 197,
+    "findings.serious": 118,
+    "findings.critical": 32,
+    "findings.moderate": 47,
+    "content_density.pages_measured": 61,
+    "content_density.pages_below": 55,
+    "content_density.median_words_per_mb": 63.0,
+    "required_links.compliant": 52,
+    "required_links.checked": 91,
+    "required_links.rate": 57,
+    "statements.with_statement": 37,
+    "statements.checked": 91,
+    "statements.rate": 41,
+    "scores.accessibility": 92.52,
+    "scores.performance": 49.69,
+    "persistent_unverified.count": 7,
+    "persistent_unverified.top_failed_days": 7,
+    "persistent_unverified.top_page_loads": 11096890,
+    "rule.target-size.pages": 29,
+    "rule.target-size.instances": 320,
+    "rule.landmark-one-main.pages": 21,
+    "rule.landmark-one-main.instances": 21,
+    "rule.color-contrast.pages": 20,
+    "rule.color-contrast.instances": 44,
+    "rule.heading-order.pages": 20,
+    "rule.heading-order.instances": 38,
+    "rule.label-content-name-mismatch.pages": 15,
+    "rule.label-content-name-mismatch.instances": 34,
+    "rule.link-name.pages": 12,
+    "rule.link-name.instances": 22,
+    "rule.link-in-text-block.pages": 7,
+    "rule.link-in-text-block.instances": 23,
+    "rule.image-alt.pages": 7,
+    "rule.image-alt.instances": 20,
+    "rule.listitem.pages": 6,
+    "rule.listitem.instances": 42,
+    "rule.tabindex.pages": 6,
+    "rule.tabindex.instances": 15
+  },
+  "content_hash": "703398ac4dc6482dad1f2b3c8b75f03cc4ff2033cf42b960ec98fe768d0d6878"
+}

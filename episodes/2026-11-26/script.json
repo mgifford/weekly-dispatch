@@ -1,0 +1,179 @@
+{
+  "episode_id": "weekly-dispatch-2026-11-26",
+  "title": "The Weekly Dispatch — 2026-11-26",
+  "turns": [
+    {
+      "id": "t01",
+      "speaker": "devon",
+      "text": "8 of the 99 most-visited government pages produced no usable scan results this week.",
+      "beat": "opening",
+      "claim_ids": [
+        "c01",
+        "c02"
+      ],
+      "hypothetical": false
+    },
+    {
+      "id": "t02",
+      "speaker": "maya",
+      "text": "Blank, as in broken?",
+      "beat": "opening",
+      "claim_ids": [],
+      "hypothetical": false
+    },
+    {
+      "id": "t03",
+      "speaker": "devon",
+      "text": "Blank as in unmeasured. The scanner didn't get a result, so we don't get to call it a pass or a fail.",
+      "beat": "opening",
+      "claim_ids": [
+        "c08"
+      ],
+      "hypothetical": false
+    },
+    {
+      "id": "t04",
+      "speaker": "maya",
+      "text": "Fair. Which page?",
+      "beat": "opening",
+      "claim_ids": [],
+      "hypothetical": false
+    },
+    {
+      "id": "t05",
+      "speaker": "devon",
+      "text": "tools dot U S P S dot com. About 11 million page loads, and it failed all 7 days.",
+      "beat": "opening",
+      "claim_ids": [
+        "c03",
+        "c04"
+      ],
+      "hypothetical": false
+    },
+    {
+      "id": "t06",
+      "speaker": "maya",
+      "text": "Imagine you're at a bus stop, trying to find out when your benefits arrive, and the signal is barely there.",
+      "beat": "public_impact",
+      "claim_ids": [],
+      "hypothetical": true
+    },
+    {
+      "id": "t07",
+      "speaker": "devon",
+      "text": "And the public report has nothing for that page. Not a pass, not a fail. A blank.",
+      "beat": "public_impact",
+      "claim_ids": [],
+      "hypothetical": false
+    },
+    {
+      "id": "t08",
+      "speaker": "maya",
+      "text": "That's what bothers me. Silence looks a lot like good news if you're not reading closely.",
+      "beat": "public_impact",
+      "claim_ids": [
+        "c09"
+      ],
+      "hypothetical": false
+    },
+    {
+      "id": "t09",
+      "speaker": "devon",
+      "text": "About 21.4 percent of the page loads listed in the report were on pages that failed to scan.",
+      "beat": "public_impact",
+      "claim_ids": [
+        "c05"
+      ],
+      "hypothetical": false
+    },
+    {
+      "id": "t10",
+      "speaker": "maya",
+      "text": "Why would a scan fail?",
+      "beat": "technical",
+      "claim_ids": [],
+      "hypothetical": false
+    },
+    {
+      "id": "t11",
+      "speaker": "devon",
+      "text": "Blocking, a rendering timeout, or a scanner problem. The same empty result day after day usually points at blocking or the scanner itself.",
+      "beat": "technical",
+      "claim_ids": [],
+      "hypothetical": false
+    },
+    {
+      "id": "t12",
+      "speaker": "maya",
+      "text": "And from outside, you can't tell which.",
+      "beat": "technical",
+      "claim_ids": [],
+      "hypothetical": false
+    },
+    {
+      "id": "t13",
+      "speaker": "devon",
+      "text": "Not from this evidence. So the honest label is unverified, not failing.",
+      "beat": "technical",
+      "claim_ids": [
+        "c10"
+      ],
+      "hypothetical": false
+    },
+    {
+      "id": "t14",
+      "speaker": "maya",
+      "text": "So what now?",
+      "beat": "technical",
+      "claim_ids": [],
+      "hypothetical": false
+    },
+    {
+      "id": "t15",
+      "speaker": "devon",
+      "text": "Check it by hand. Fix the scanner before blaming the page.",
+      "beat": "technical",
+      "claim_ids": [
+        "c11"
+      ],
+      "hypothetical": false
+    },
+    {
+      "id": "t16",
+      "speaker": "maya",
+      "text": "Give me something that works.",
+      "beat": "bright_spot",
+      "claim_ids": [],
+      "hypothetical": false
+    },
+    {
+      "id": "t17",
+      "speaker": "devon",
+      "text": "52 of 91 domains had every required link we checked. Privacy, contact, and freedom of information.",
+      "beat": "bright_spot",
+      "claim_ids": [
+        "c06",
+        "c07"
+      ],
+      "hypothetical": false
+    },
+    {
+      "id": "t18",
+      "speaker": "maya",
+      "text": "The basics are achievable.",
+      "beat": "bright_spot",
+      "claim_ids": [],
+      "hypothetical": false
+    },
+    {
+      "id": "t19",
+      "speaker": "devon",
+      "text": "Full evidence is linked, including every page we couldn't measure.",
+      "beat": "bright_spot",
+      "claim_ids": [],
+      "hypothetical": false
+    }
+  ],
+  "word_count": 229,
+  "content_hash": "387b678b6cb867751e885f59560ee6869d77b40f3cb6ae61fafaf542af9f724f"
+}

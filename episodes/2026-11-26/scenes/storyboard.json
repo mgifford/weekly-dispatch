@@ -1,0 +1,276 @@
+{
+  "schema_version": 1,
+  "episode_id": "weekly-dispatch-2026-11-26",
+  "generated_at": "2026-11-28T05:20:15Z",
+  "duration_s": 87.729,
+  "aspect_ratio": "16:9",
+  "scenes": [
+    {
+      "id": "s01-title",
+      "type": "title",
+      "start_s": 0.0,
+      "end_s": 4.2,
+      "title": "Opening title",
+      "speaker_focus": null,
+      "graphic": {
+        "kind": "title",
+        "series": "THE WEEKLY DISPATCH",
+        "date": "2026-11-26"
+      },
+      "visual_description": "Opening title: The Weekly Dispatch, with the reporting week and the Daily DAP source named.",
+      "duration_s": 4.2
+    },
+    {
+      "id": "s02-wide",
+      "type": "wide",
+      "start_s": 4.2,
+      "end_s": 8.514,
+      "title": "Opening",
+      "speaker_focus": null,
+      "graphic": {
+        "kind": "stat",
+        "value": "8 of 99",
+        "caption": "pages produced no usable scan results this week. A failed scan is missing data, not proof of failure."
+      },
+      "visual_description": "Wide shot of the two-host desk, establishing Maya and Devon together.",
+      "turn_id": "t01",
+      "duration_s": 4.314
+    },
+    {
+      "id": "s03-devon_close",
+      "type": "devon_close",
+      "start_s": 8.986,
+      "end_s": 15.016,
+      "title": "Opening",
+      "speaker_focus": "devon",
+      "graphic": {
+        "kind": "none"
+      },
+      "visual_description": "Close-up of Devon, working through the measurement and its limits.",
+      "turn_id": "t03",
+      "duration_s": 6.03
+    },
+    {
+      "id": "s04-split",
+      "type": "split",
+      "start_s": 15.492,
+      "end_s": 16.892,
+      "title": "Opening",
+      "speaker_focus": null,
+      "graphic": {
+        "kind": "none"
+      },
+      "visual_description": "Split-screen exchange between Maya and Devon; the speaker is highlighted.",
+      "turn_id": "t04",
+      "duration_s": 1.4
+    },
+    {
+      "id": "s05-devon_close",
+      "type": "devon_close",
+      "start_s": 17.276,
+      "end_s": 23.516,
+      "title": "Opening",
+      "speaker_focus": "devon",
+      "graphic": {
+        "kind": "none"
+      },
+      "visual_description": "Close-up of Devon, working through the measurement and its limits.",
+      "turn_id": "t05",
+      "duration_s": 6.24
+    },
+    {
+      "id": "s06-maya_close",
+      "type": "maya_close",
+      "start_s": 23.979,
+      "end_s": 29.699,
+      "title": "Public impact",
+      "speaker_focus": "maya",
+      "graphic": {
+        "kind": "none"
+      },
+      "visual_description": "Close-up of Maya, asking the question from the resident's point of view.",
+      "turn_id": "t06",
+      "duration_s": 5.72
+    },
+    {
+      "id": "s07-devon_close",
+      "type": "devon_close",
+      "start_s": 30.09,
+      "end_s": 35.3,
+      "title": "Public impact",
+      "speaker_focus": "devon",
+      "graphic": {
+        "kind": "none"
+      },
+      "visual_description": "Close-up of Devon, working through the measurement and its limits.",
+      "turn_id": "t07",
+      "duration_s": 5.21
+    },
+    {
+      "id": "s08-maya_close",
+      "type": "maya_close",
+      "start_s": 35.748,
+      "end_s": 40.538,
+      "title": "Public impact",
+      "speaker_focus": "maya",
+      "graphic": {
+        "kind": "none"
+      },
+      "visual_description": "Close-up of Maya, asking the question from the resident's point of view.",
+      "turn_id": "t08",
+      "duration_s": 4.79
+    },
+    {
+      "id": "s09-coverage",
+      "type": "coverage",
+      "start_s": 40.931,
+      "end_s": 47.611,
+      "title": "Scan coverage",
+      "speaker_focus": null,
+      "graphic": {
+        "kind": "coverage_grid",
+        "total": 99,
+        "failed": 8,
+        "share_percent": 21.4,
+        "label": "8 of 99 pages failed to scan"
+      },
+      "visual_description": "Data graphic: a grid of 99 page markers, 8 outlined as failed scans. 21.4% of listed page loads were on pages that failed to scan.",
+      "turn_id": "t09",
+      "duration_s": 6.68
+    },
+    {
+      "id": "s10-split",
+      "type": "split",
+      "start_s": 47.994,
+      "end_s": 49.104,
+      "title": "Technical analysis",
+      "speaker_focus": null,
+      "graphic": {
+        "kind": "none"
+      },
+      "visual_description": "Split-screen exchange between Maya and Devon; the speaker is highlighted.",
+      "turn_id": "t10",
+      "duration_s": 1.11
+    },
+    {
+      "id": "s11-devon_close",
+      "type": "devon_close",
+      "start_s": 49.531,
+      "end_s": 58.681,
+      "title": "Technical analysis",
+      "speaker_focus": "devon",
+      "graphic": {
+        "kind": "none"
+      },
+      "visual_description": "Close-up of Devon, working through the measurement and its limits.",
+      "turn_id": "t11",
+      "duration_s": 9.15
+    },
+    {
+      "id": "s12-split",
+      "type": "split",
+      "start_s": 59.083,
+      "end_s": 61.073,
+      "title": "Technical analysis",
+      "speaker_focus": null,
+      "graphic": {
+        "kind": "none"
+      },
+      "visual_description": "Split-screen exchange between Maya and Devon; the speaker is highlighted.",
+      "turn_id": "t12",
+      "duration_s": 1.99
+    },
+    {
+      "id": "s13-devon_close",
+      "type": "devon_close",
+      "start_s": 61.488,
+      "end_s": 66.078,
+      "title": "Technical analysis",
+      "speaker_focus": "devon",
+      "graphic": {
+        "kind": "none"
+      },
+      "visual_description": "Close-up of Devon, working through the measurement and its limits.",
+      "turn_id": "t13",
+      "duration_s": 4.59
+    },
+    {
+      "id": "s14-split",
+      "type": "split",
+      "start_s": 66.536,
+      "end_s": 67.536,
+      "title": "Technical analysis",
+      "speaker_focus": null,
+      "graphic": {
+        "kind": "none"
+      },
+      "visual_description": "Split-screen exchange between Maya and Devon; the speaker is highlighted.",
+      "turn_id": "t14",
+      "duration_s": 1.0
+    },
+    {
+      "id": "s15-devon_close",
+      "type": "devon_close",
+      "start_s": 67.777,
+      "end_s": 71.407,
+      "title": "Technical analysis",
+      "speaker_focus": "devon",
+      "graphic": {
+        "kind": "none"
+      },
+      "visual_description": "Close-up of Devon, working through the measurement and its limits.",
+      "turn_id": "t15",
+      "duration_s": 3.63
+    },
+    {
+      "id": "s16-split",
+      "type": "split",
+      "start_s": 71.796,
+      "end_s": 73.176,
+      "title": "Bright spot",
+      "speaker_focus": null,
+      "graphic": {
+        "kind": "none"
+      },
+      "visual_description": "Split-screen exchange between Maya and Devon; the speaker is highlighted.",
+      "turn_id": "t16",
+      "duration_s": 1.38
+    },
+    {
+      "id": "s17-links",
+      "type": "links",
+      "start_s": 73.612,
+      "end_s": 81.302,
+      "title": "Required links",
+      "speaker_focus": null,
+      "graphic": {
+        "kind": "ratio",
+        "value": 52,
+        "total": 91,
+        "percent": 57,
+        "label": "domains with every required link checked"
+      },
+      "visual_description": "Data graphic: 52 of 91 domains (57%) had every required link checked. The bar shows the proportion; the remainder is labelled.",
+      "turn_id": "t17",
+      "duration_s": 7.69
+    },
+    {
+      "id": "s18-closing",
+      "type": "closing",
+      "start_s": 81.731,
+      "end_s": 87.479,
+      "title": "Evidence and next step",
+      "speaker_focus": null,
+      "graphic": {
+        "kind": "citation",
+        "source": "Daily DAP",
+        "url": "mgifford.github.io/daily-dap",
+        "note": "Automated scans do not establish WCAG or Section 508 conformance."
+      },
+      "visual_description": "Closing card with the Daily DAP source URL and a plain-language limit: automated scans do not establish WCAG or Section 508 conformance.",
+      "turn_id": "t18",
+      "duration_s": 5.748
+    }
+  ],
+  "note": "Scene boundaries follow conversational turns and data moments, not a fixed timer."
+}

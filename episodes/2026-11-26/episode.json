@@ -1,0 +1,768 @@
+{
+  "schema_version": 1,
+  "id": "weekly-dispatch-2026-11-26",
+  "series_id": "weekly-dispatch",
+  "created_at": "2026-11-28T05:13:09Z",
+  "reporting_period": {
+    "start": "2026-11-20",
+    "end": "2026-11-26",
+    "requested_days": 7,
+    "available_days": 7,
+    "missing_dates": [],
+    "latest_date": "2026-11-26"
+  },
+  "source": {
+    "adapter": "daily-dap",
+    "read_only": true,
+    "base_url": "https://mgifford.github.io/daily-dap/docs/reports",
+    "project_url": "https://github.com/mgifford/daily-dap",
+    "content_hash": "703398ac4dc6482dad1f2b3c8b75f03cc4ff2033cf42b960ec98fe768d0d6878"
+  },
+  "evidence": {
+    "path": "evidence.json",
+    "content_hash": "703398ac4dc6482dad1f2b3c8b75f03cc4ff2033cf42b960ec98fe768d0d6878",
+    "coverage_ratio": 1.0,
+    "report_status": "partial",
+    "sha256": "0183560b536f6f3c1a528e3fe4de59c8c6f2c5f4c9b056dded8e3b6f8bf59a0e"
+  },
+  "editorial": {
+    "theme": "coverage_gap",
+    "focus_story_id": "measurement-gap-2026-11-26",
+    "focus_title": "One in five listed page loads could not be measured",
+    "confidence": "high",
+    "limitations": [
+      "A failed scan does not establish that the page is inaccessible.",
+      "Page-load volume is not the number of people affected.",
+      "The monitored URL set is a limited, changing sample.",
+      "7 of 7 available days are marked partial by the source.",
+      "Automated scans cannot establish WCAG, Section 508, or any legal conformance.",
+      "A failed scan is missing data, not a failure of the page or a pass.",
+      "Page-load counts are not counts of people and do not measure who was blocked.",
+      "Rule-count changes may reflect scan coverage, extractor versions or page changes.",
+      "The monitored URL set is a limited, high-traffic sample, not all government pages.",
+      "Words per megabyte is an experimental indicator and can mislead on interactive pages.",
+      "Per-URL page weight is not published; only an aggregate performance-impact figure is available."
+    ],
+    "bright_spot": {
+      "id": "bright-measurement-gap-2026-11-26",
+      "title": "A verified positive note",
+      "text": "52 of 91 domains had every required link checked (57%).",
+      "evidence_ids": [
+        "dap-2026-11-26-summary-required-links"
+      ],
+      "strength": "consistent_positive",
+      "caveat": "A positive aggregate does not cancel the limitations above."
+    },
+    "selection_method": "weighted story score; see dispatch/data/stories.py",
+    "alternates": [
+      {
+        "id": "persistent-unverified-2026-11-26",
+        "title": "The busiest page has been unmeasurable all week",
+        "score": 78
+      },
+      {
+        "id": "widespread-rule-2026-11-26",
+        "title": "A small control causes a big share of automated findings",
+        "score": 75
+      },
+      {
+        "id": "accessibility-statements-2026-11-26",
+        "title": "Most scanned domains still do not publish an accessibility statement",
+        "score": 72
+      }
+    ],
+    "scenario_policy": "Hypothetical scenarios are marked in dialogue and never presented as observed user experience."
+  },
+  "hosts": [
+    {
+      "id": "devon",
+      "display_name": "Devon",
+      "role": "Technical and systems analysis",
+      "version": "1.0.0",
+      "voice_mappings": {
+        "kokoro": {
+          "voice": "am_michael",
+          "speed": 1.0,
+          "style": null,
+          "grade": "C+"
+        },
+        "edge": {
+          "voice": "en-US-AndrewNeural",
+          "speed": 1.0,
+          "style": null
+        },
+        "openai": {
+          "voice": "onyx",
+          "speed": 1.0,
+          "style": null
+        },
+        "elevenlabs": {
+          "voice": null,
+          "speed": 1.0,
+          "style": null
+        },
+        "azure": {
+          "voice": "en-US-AndrewMultilingualNeural",
+          "speed": 1.0,
+          "style": null
+        }
+      },
+      "visual": {
+        "rig": "assets/characters/devon/rig.svg",
+        "palette": {
+          "primary": "#1d4ed8",
+          "secondary": "#b45309",
+          "hair": "#3b2a20",
+          "skin": "#c68642"
+        },
+        "default_pose": "thinking",
+        "gestures": [
+          "count_on_fingers",
+          "frame_a_diagram",
+          "flat_hand_uncertain",
+          "small_nod"
+        ]
+      },
+      "licensing": {
+        "character": "Original artwork for The Weekly Dispatch, CC BY-SA 4.0",
+        "voice_mapping": "Provider-specific; verify each engine's voice licence before publication.",
+        "provenance": "Created for this project. Not modelled on any identifiable person."
+      }
+    },
+    {
+      "id": "maya",
+      "display_name": "Maya",
+      "role": "Public impact and storyline",
+      "version": "1.0.0",
+      "voice_mappings": {
+        "kokoro": {
+          "voice": "af_heart",
+          "speed": 1.0,
+          "style": null,
+          "grade": "A"
+        },
+        "edge": {
+          "voice": "en-US-AvaMultilingualNeural",
+          "speed": 1.0,
+          "style": null
+        },
+        "openai": {
+          "voice": "nova",
+          "speed": 1.0,
+          "style": null
+        },
+        "elevenlabs": {
+          "voice": null,
+          "speed": 1.0,
+          "style": null
+        },
+        "azure": {
+          "voice": "en-US-AvaMultilingualNeural",
+          "speed": 1.0,
+          "style": null
+        }
+      },
+      "visual": {
+        "rig": "assets/characters/maya/rig.svg",
+        "palette": {
+          "primary": "#c2410c",
+          "secondary": "#0f766e",
+          "hair": "#2b1b17",
+          "skin": "#8d5524"
+        },
+        "default_pose": "listening",
+        "gestures": [
+          "open_palm_explain",
+          "point_at_chart",
+          "hand_to_chest",
+          "small_shrug"
+        ]
+      },
+      "licensing": {
+        "character": "Original artwork for The Weekly Dispatch, CC BY-SA 4.0",
+        "voice_mapping": "Provider-specific; verify each engine's voice licence before publication.",
+        "provenance": "Created for this project. Not modelled on any identifiable person."
+      }
+    }
+  ],
+  "dialogue": {
+    "generator": "deterministic-v1",
+    "generator_note": "Template-based dialogue. Every numeric statement is linked to a claim and verified against the weekly evidence package.",
+    "seed": "2026-11-26:measurement-gap-2026-11-26",
+    "target_duration_s": 90,
+    "word_count": 229,
+    "content_hash": "387b678b6cb867751e885f59560ee6869d77b40f3cb6ae61fafaf542af9f724f",
+    "turns": [
+      {
+        "id": "t01",
+        "speaker": "devon",
+        "text": "8 of the 99 most-visited government pages produced no usable scan results this week.",
+        "beat": "opening",
+        "claim_ids": [
+          "c01",
+          "c02"
+        ],
+        "hypothetical": false
+      },
+      {
+        "id": "t02",
+        "speaker": "maya",
+        "text": "Blank, as in broken?",
+        "beat": "opening",
+        "claim_ids": [],
+        "hypothetical": false
+      },
+      {
+        "id": "t03",
+        "speaker": "devon",
+        "text": "Blank as in unmeasured. The scanner didn't get a result, so we don't get to call it a pass or a fail.",
+        "beat": "opening",
+        "claim_ids": [
+          "c08"
+        ],
+        "hypothetical": false
+      },
+      {
+        "id": "t04",
+        "speaker": "maya",
+        "text": "Fair. Which page?",
+        "beat": "opening",
+        "claim_ids": [],
+        "hypothetical": false
+      },
+      {
+        "id": "t05",
+        "speaker": "devon",
+        "text": "tools dot U S P S dot com. About 11 million page loads, and it failed all 7 days.",
+        "beat": "opening",
+        "claim_ids": [
+          "c03",
+          "c04"
+        ],
+        "hypothetical": false
+      },
+      {
+        "id": "t06",
+        "speaker": "maya",
+        "text": "Imagine you're at a bus stop, trying to find out when your benefits arrive, and the signal is barely there.",
+        "beat": "public_impact",
+        "claim_ids": [],
+        "hypothetical": true
+      },
+      {
+        "id": "t07",
+        "speaker": "devon",
+        "text": "And the public report has nothing for that page. Not a pass, not a fail. A blank.",
+        "beat": "public_impact",
+        "claim_ids": [],
+        "hypothetical": false
+      },
+      {
+        "id": "t08",
+        "speaker": "maya",
+        "text": "That's what bothers me. Silence looks a lot like good news if you're not reading closely.",
+        "beat": "public_impact",
+        "claim_ids": [
+          "c09"
+        ],
+        "hypothetical": false
+      },
+      {
+        "id": "t09",
+        "speaker": "devon",
+        "text": "About 21.4 percent of the page loads listed in the report were on pages that failed to scan.",
+        "beat": "public_impact",
+        "claim_ids": [
+          "c05"
+        ],
+        "hypothetical": false
+      },
+      {
+        "id": "t10",
+        "speaker": "maya",
+        "text": "Why would a scan fail?",
+        "beat": "technical",
+        "claim_ids": [],
+        "hypothetical": false
+      },
+      {
+        "id": "t11",
+        "speaker": "devon",
+        "text": "Blocking, a rendering timeout, or a scanner problem. The same empty result day after day usually points at blocking or the scanner itself.",
+        "beat": "technical",
+        "claim_ids": [],
+        "hypothetical": false
+      },
+      {
+        "id": "t12",
+        "speaker": "maya",
+        "text": "And from outside, you can't tell which.",
+        "beat": "technical",
+        "claim_ids": [],
+        "hypothetical": false
+      },
+      {
+        "id": "t13",
+        "speaker": "devon",
+        "text": "Not from this evidence. So the honest label is unverified, not failing.",
+        "beat": "technical",
+        "claim_ids": [
+          "c10"
+        ],
+        "hypothetical": false
+      },
+      {
+        "id": "t14",
+        "speaker": "maya",
+        "text": "So what now?",
+        "beat": "technical",
+        "claim_ids": [],
+        "hypothetical": false
+      },
+      {
+        "id": "t15",
+        "speaker": "devon",
+        "text": "Check it by hand. Fix the scanner before blaming the page.",
+        "beat": "technical",
+        "claim_ids": [
+          "c11"
+        ],
+        "hypothetical": false
+      },
+      {
+        "id": "t16",
+        "speaker": "maya",
+        "text": "Give me something that works.",
+        "beat": "bright_spot",
+        "claim_ids": [],
+        "hypothetical": false
+      },
+      {
+        "id": "t17",
+        "speaker": "devon",
+        "text": "52 of 91 domains had every required link we checked. Privacy, contact, and freedom of information.",
+        "beat": "bright_spot",
+        "claim_ids": [
+          "c06",
+          "c07"
+        ],
+        "hypothetical": false
+      },
+      {
+        "id": "t18",
+        "speaker": "maya",
+        "text": "The basics are achievable.",
+        "beat": "bright_spot",
+        "claim_ids": [],
+        "hypothetical": false
+      },
+      {
+        "id": "t19",
+        "speaker": "devon",
+        "text": "Full evidence is linked, including every page we couldn't measure.",
+        "beat": "bright_spot",
+        "claim_ids": [],
+        "hypothetical": false
+      }
+    ]
+  },
+  "claims": {
+    "path": "claims.json",
+    "count": 11,
+    "verified": 7,
+    "review_required": 4,
+    "failed": 0,
+    "sha256": "ccda8765d5c5260ee3055b4c4bb609b8f706e0d47fbebdf57b9153f8dc117edc",
+    "pending_review": 4,
+    "approved_interpretations": 0,
+    "rejected_interpretations": 0
+  },
+  "pronunciation": {
+    "entries": {
+      "508": "five oh eight",
+      "WCAG 2.2": "W C A G two point two",
+      "Section 508": "Section five oh eight",
+      "USWDS": "U S W D S",
+      "CSM": "C S M",
+      "DAP": "Dap",
+      "FOIA": "Foyuh"
+    },
+    "mode": "respell (provider-dependent; see provider capability registry)"
+  },
+  "audio": {
+    "status": "generated",
+    "provider": "kokoro",
+    "model": "mlx-community/Kokoro-82M-4bit",
+    "voices": {
+      "devon": "am_michael",
+      "maya": "af_heart"
+    },
+    "duration_s": 87.729,
+    "sample_rate": 48000,
+    "loudness": {
+      "integrated_lufs": -16.9,
+      "true_peak_dbtp": -4.5,
+      "lra_lu": 2.5,
+      "threshold_lufs": null,
+      "measured": true,
+      "method": "ffmpeg loudnorm/ebur128"
+    },
+    "clipping": {
+      "measured": true,
+      "clipped_samples": 0,
+      "fraction": 0.0,
+      "max_abs": 0.59559,
+      "method": "ffmpeg f32le decode; |sample| >= 0.9995"
+    },
+    "warnings": [
+      "Word timings are estimated from sentence boundaries, not aligned."
+    ],
+    "timing_source": "estimated",
+    "paths": {
+      "raw_wav": "audio/dialogue-raw.wav",
+      "master_wav": "audio/master.wav",
+      "mp3": "audio/dialogue.mp3",
+      "timings": "audio/timings.json",
+      "generation_metadata": "audio/generation-metadata.json",
+      "speaker_tracks": {
+        "devon": "audio/speakers/devon.wav",
+        "maya": "audio/speakers/maya.wav"
+      },
+      "vtt": "captions/episode.vtt",
+      "srt": "captions/episode.srt",
+      "transcript_txt": "transcript/transcript.txt",
+      "transcript_html": "transcript/index.html"
+    },
+    "hashes": {
+      "master_wav": "2ebc4a6ddca078e1284921a1294527392e1553c068765d3c2c5408d887dc9fbd",
+      "mp3": "035c83cdc45d20863fd941cde1edf756b832dae8768c19c804b367a8446fda12",
+      "timings": "74792677fabd41357f5ed975f893c1938d3b758bee2ea96d0e4dfd5951f77245"
+    },
+    "cache": {
+      "hits": 19,
+      "misses": 0
+    },
+    "cost_usd": 0.0
+  },
+  "scenes": [
+    {
+      "id": "s01-title",
+      "type": "title",
+      "start_s": 0.0,
+      "end_s": 4.2,
+      "visual_description": "Opening title: The Weekly Dispatch, with the reporting week and the Daily DAP source named."
+    },
+    {
+      "id": "s02-wide",
+      "type": "wide",
+      "start_s": 4.2,
+      "end_s": 8.514,
+      "visual_description": "Wide shot of the two-host desk, establishing Maya and Devon together."
+    },
+    {
+      "id": "s03-devon_close",
+      "type": "devon_close",
+      "start_s": 8.986,
+      "end_s": 15.016,
+      "visual_description": "Close-up of Devon, working through the measurement and its limits."
+    },
+    {
+      "id": "s04-split",
+      "type": "split",
+      "start_s": 15.492,
+      "end_s": 16.892,
+      "visual_description": "Split-screen exchange between Maya and Devon; the speaker is highlighted."
+    },
+    {
+      "id": "s05-devon_close",
+      "type": "devon_close",
+      "start_s": 17.276,
+      "end_s": 23.516,
+      "visual_description": "Close-up of Devon, working through the measurement and its limits."
+    },
+    {
+      "id": "s06-maya_close",
+      "type": "maya_close",
+      "start_s": 23.979,
+      "end_s": 29.699,
+      "visual_description": "Close-up of Maya, asking the question from the resident's point of view."
+    },
+    {
+      "id": "s07-devon_close",
+      "type": "devon_close",
+      "start_s": 30.09,
+      "end_s": 35.3,
+      "visual_description": "Close-up of Devon, working through the measurement and its limits."
+    },
+    {
+      "id": "s08-maya_close",
+      "type": "maya_close",
+      "start_s": 35.748,
+      "end_s": 40.538,
+      "visual_description": "Close-up of Maya, asking the question from the resident's point of view."
+    },
+    {
+      "id": "s09-coverage",
+      "type": "coverage",
+      "start_s": 40.931,
+      "end_s": 47.611,
+      "visual_description": "Data graphic: a grid of 99 page markers, 8 outlined as failed scans. 21.4% of listed page loads were on pages that failed to scan."
+    },
+    {
+      "id": "s10-split",
+      "type": "split",
+      "start_s": 47.994,
+      "end_s": 49.104,
+      "visual_description": "Split-screen exchange between Maya and Devon; the speaker is highlighted."
+    },
+    {
+      "id": "s11-devon_close",
+      "type": "devon_close",
+      "start_s": 49.531,
+      "end_s": 58.681,
+      "visual_description": "Close-up of Devon, working through the measurement and its limits."
+    },
+    {
+      "id": "s12-split",
+      "type": "split",
+      "start_s": 59.083,
+      "end_s": 61.073,
+      "visual_description": "Split-screen exchange between Maya and Devon; the speaker is highlighted."
+    },
+    {
+      "id": "s13-devon_close",
+      "type": "devon_close",
+      "start_s": 61.488,
+      "end_s": 66.078,
+      "visual_description": "Close-up of Devon, working through the measurement and its limits."
+    },
+    {
+      "id": "s14-split",
+      "type": "split",
+      "start_s": 66.536,
+      "end_s": 67.536,
+      "visual_description": "Split-screen exchange between Maya and Devon; the speaker is highlighted."
+    },
+    {
+      "id": "s15-devon_close",
+      "type": "devon_close",
+      "start_s": 67.777,
+      "end_s": 71.407,
+      "visual_description": "Close-up of Devon, working through the measurement and its limits."
+    },
+    {
+      "id": "s16-split",
+      "type": "split",
+      "start_s": 71.796,
+      "end_s": 73.176,
+      "visual_description": "Split-screen exchange between Maya and Devon; the speaker is highlighted."
+    },
+    {
+      "id": "s17-links",
+      "type": "links",
+      "start_s": 73.612,
+      "end_s": 81.302,
+      "visual_description": "Data graphic: 52 of 91 domains (57%) had every required link checked. The bar shows the proportion; the remainder is labelled."
+    },
+    {
+      "id": "s18-closing",
+      "type": "closing",
+      "start_s": 81.731,
+      "end_s": 87.479,
+      "visual_description": "Closing card with the Daily DAP source URL and a plain-language limit: automated scans do not establish WCAG or Section 508 conformance."
+    }
+  ],
+  "captions": {
+    "vtt": "captions/episode.vtt",
+    "srt": "captions/episode.srt",
+    "count": 22,
+    "timing_source": "estimated"
+  },
+  "lint": {
+    "schema_version": 1,
+    "ok": true,
+    "issues": [],
+    "counts": {
+      "error": 0,
+      "warning": 0,
+      "info": 0
+    },
+    "statistics": {
+      "words": 229,
+      "turns": 19,
+      "claims": 7,
+      "target_duration_s": 90,
+      "estimated_duration_s": 97.4,
+      "estimated_wps": 2.35,
+      "acronyms": [],
+      "agreements": 0
+    },
+    "readability": {
+      "flesch_reading_ease": 79.0
+    },
+    "note": "Lint flags are editorial prompts, not publication gates. Errors require an explicit override."
+  },
+  "review": {
+    "status": "preview_ready",
+    "approvals": [],
+    "overrides": [],
+    "notes": []
+  },
+  "resources": {},
+  "publication": {
+    "title": "The Weekly Dispatch — 2026-11-26",
+    "description": "This week's busiest page failed to scan. The honest story is not that it is broken, but that the public evidence cannot say whether it is.",
+    "disclosure": "The presenters are animated characters. Their voices are synthetic unless stated otherwise. This episode is generated from published monitoring data; it does not establish WCAG or Section 508 conformance.",
+    "license": "CC BY-SA 4.0 (editorial content and original characters); AGPL-3.0-or-later (code)",
+    "published": false
+  },
+  "provenance": {
+    "schema_version": 1,
+    "generated_at": "2026-11-28T05:13:09Z",
+    "episode_id": "weekly-dispatch-2026-11-26",
+    "source": {
+      "id": "daily-dap",
+      "project_url": "https://github.com/mgifford/daily-dap",
+      "published_url": "https://mgifford.github.io/daily-dap/docs/reports/",
+      "base_url": "https://mgifford.github.io/daily-dap/docs/reports",
+      "read_only": true
+    },
+    "reports": [
+      {
+        "date": "2026-11-20",
+        "source_url": "https://mgifford.github.io/daily-dap/docs/reports/daily/2026-11-20/report.json",
+        "sha256": "23b308bb0748f40140cef3f3909f63a00ab85b63baaf3a676c56032663a24c0c",
+        "run_id": "run-2026-11-20-6d8642419c",
+        "report_status": "partial"
+      },
+      {
+        "date": "2026-11-21",
+        "source_url": "https://mgifford.github.io/daily-dap/docs/reports/daily/2026-11-21/report.json",
+        "sha256": "2cd4c48d69b27a00fc5b83674d981bf5bd3cf04894d3698f143d39a4ee85557b",
+        "run_id": "run-2026-11-21-2fd04ba914",
+        "report_status": "partial"
+      },
+      {
+        "date": "2026-11-22",
+        "source_url": "https://mgifford.github.io/daily-dap/docs/reports/daily/2026-11-22/report.json",
+        "sha256": "8a8ffd4cb0d397ca524943dcff464b19f250a762a8a70477ac9777f906499534",
+        "run_id": "run-2026-11-22-9e98c12cbc",
+        "report_status": "partial"
+      },
+      {
+        "date": "2026-11-23",
+        "source_url": "https://mgifford.github.io/daily-dap/docs/reports/daily/2026-11-23/report.json",
+        "sha256": "8f94a1abb3e20e86d85b4f63ce2938ccb21bf1e2c529e94a8d6762d176bfc0f7",
+        "run_id": "run-2026-11-23-3bd52fc81f",
+        "report_status": "partial"
+      },
+      {
+        "date": "2026-11-24",
+        "source_url": "https://mgifford.github.io/daily-dap/docs/reports/daily/2026-11-24/report.json",
+        "sha256": "87eb714f9b24aa0fe467d3928e9bc10ec0c5f1335406d7fbb239cade4691bf7d",
+        "run_id": "run-2026-11-24-8a0e31b617",
+        "report_status": "partial"
+      },
+      {
+        "date": "2026-11-25",
+        "source_url": "https://mgifford.github.io/daily-dap/docs/reports/daily/2026-11-25/report.json",
+        "sha256": "714db834b7a59542573121acca83211280655ca7cf68d2a4728fcda44af6c2ab",
+        "run_id": "run-2026-11-25-d5558e7761",
+        "report_status": "partial"
+      },
+      {
+        "date": "2026-11-26",
+        "source_url": "https://mgifford.github.io/daily-dap/docs/reports/daily/2026-11-26/report.json",
+        "sha256": "ee95da1ed47ea6fa6c0a6dc01b7edb5ce5d17521057a5bf8c5bcd4424945305f",
+        "run_id": "run-2026-11-26-e04dfe4100",
+        "report_status": "partial"
+      }
+    ],
+    "script_sha256": "37d1a492fcfd0a81b1fe14bb96092355fd7cdf4dea32adea9d834b466992c0b1",
+    "claims_sha256": "ccda8765d5c5260ee3055b4c4bb609b8f706e0d47fbebdf57b9153f8dc117edc",
+    "hosts": [
+      {
+        "id": "devon",
+        "version": "1.0.0",
+        "licensing": {
+          "character": "Original artwork for The Weekly Dispatch, CC BY-SA 4.0",
+          "voice_mapping": "Provider-specific; verify each engine's voice licence before publication.",
+          "provenance": "Created for this project. Not modelled on any identifiable person."
+        }
+      },
+      {
+        "id": "maya",
+        "version": "1.0.0",
+        "licensing": {
+          "character": "Original artwork for The Weekly Dispatch, CC BY-SA 4.0",
+          "voice_mapping": "Provider-specific; verify each engine's voice licence before publication.",
+          "provenance": "Created for this project. Not modelled on any identifiable person."
+        }
+      }
+    ],
+    "licenses": {
+      "code": "AGPL-3.0-or-later",
+      "original_docs_and_characters": "CC BY-SA 4.0",
+      "data": "Daily DAP is published by its maintainers; see the source repository for terms.",
+      "voices": "Provider- and voice-specific; check every engine before publication."
+    },
+    "synthetic_media": {
+      "characters": "original illustrated characters",
+      "voices": "synthetic (Kokoro by default) unless replaced by consented recordings",
+      "music": "none by default"
+    },
+    "reproducibility": {
+      "deterministic_parts": [
+        "evidence aggregation",
+        "story ranking",
+        "script template",
+        "mastering chain"
+      ],
+      "nondeterministic_if_used": [
+        "remote speech providers",
+        "LLM editorial writer"
+      ]
+    },
+    "claims_count": 11,
+    "claims_verified": 7
+  },
+  "video": {
+    "preview.mp4": {
+      "path": "video/preview.mp4",
+      "sha256": "ba3f335d4112b1d542a059b8fa37abec961665809127663ff639e9bc880045c2",
+      "width": 1280,
+      "height": 720,
+      "fps": 24,
+      "duration_s": 87.729,
+      "captions": true
+    },
+    "preview": {
+      "path": "video/preview.mp4",
+      "sha256": "ba3f335d4112b1d542a059b8fa37abec961665809127663ff639e9bc880045c2",
+      "width": 1280,
+      "height": 720,
+      "fps": 24,
+      "duration_s": 87.729,
+      "captions": true
+    },
+    "episode-captioned.mp4": {
+      "path": "video/episode-captioned.mp4",
+      "sha256": "ed6f816b1a8336f8bf86c623c8d55d7050bf61149ec6fff769ef969c0e9b0693",
+      "width": 1920,
+      "height": 1080,
+      "fps": 24,
+      "duration_s": 87.729,
+      "captions": true
+    },
+    "poster": "video/episode-1080p-poster.jpg",
+    "episode-1080p.mp4": {
+      "path": "video/episode-1080p.mp4",
+      "sha256": "f1be224891fca383a1be0429c41c17740e451c2677154582820c785cddc16d92",
+      "width": 1920,
+      "height": 1080,
+      "fps": 24,
+      "duration_s": 87.729,
+      "captions": false
+    }
+  }
+}

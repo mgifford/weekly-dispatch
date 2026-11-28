@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "note": "Default respelling dictionary. These are text substitutions, not phoneme injection, and are marked as such in provider metadata. Test after every change: respelling can sound worse than the original.",
+  "updated": "2026-11-27",
+  "entries": {
+    "508": "five oh eight",
+    "WCAG 2.2": "W C A G two point two",
+    "Section 508": "Section five oh eight",
+    "USWDS": "U S W D S",
+    "CSM": "C S M",
+    "DAP": "Dap",
+    "FOIA": "Foyuh"
+  },
+  "do_not_override": {
+    "HTTP": "Misaki already spells the letters correctly.",
+    "WCAG": "Letter-by-letter is the common U.S. government usage and is clearer than a forced respelling.",
+    "JavaScript": "Pronounced correctly without help.",
+    "Lighthouse": "Pronounced correctly without help."
+  }
+}

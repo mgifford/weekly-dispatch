@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Episode dashboard — The Weekly Dispatch</title>
+  <meta name="description" content="Local production dashboard: evidence, claims, audio, video and human review for The Weekly Dispatch.">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/app.css">
+  <link rel="stylesheet" href="/static/dashboard.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <p class="eyebrow">The Weekly Dispatch</p>
+    <h1>Episode dashboard</h1>
+    <p class="lede">
+      One place to inspect the evidence, the claims, the audio and the rendered scenes —
+      and to record a human decision. A clean lint is not an approval.
+    </p>
+    <nav class="primary" aria-label="Sections">
+      <ul>
+        <li><a href="#episode-heading">Episode</a></li>
+        <li><a href="#claims-heading">Claims</a></li>
+        <li><a href="#evidence-heading">Evidence</a></li>
+        <li><a href="#resources-heading">Resources</a></li>
+        <li><a href="/">Audition lab</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="dashboard">
+    <p class="status" id="dash-status" role="status" aria-live="polite">Loading production state…</p>
+    <p id="dash-error" role="alert" hidden></p>
+
+    <section aria-labelledby="summary-heading">
+      <h2 id="summary-heading">This week</h2>
+      <div class="cards" id="summary"></div>
+    </section>
+
+    <section aria-labelledby="episode-heading" id="episode">
+      <h2 id="episode-heading">Episode</h2>
+      <div id="episode-detail" class="panel-stack"></div>
+    </section>
+
+    <section aria-labelledby="claims-heading" id="claims">
+      <h2 id="claims-heading">Claim registry</h2>
+      <p class="muted small">Every measured claim is machine-checked against the evidence. Interpretations need a human.</p>
+      <div id="claims-list"></div>
+    </section>
+
+    <section aria-labelledby="evidence-heading" id="evidence">
+      <h2 id="evidence-heading">Evidence and coverage</h2>
+      <div id="evidence-detail"></div>
+    </section>
+
+    <section aria-labelledby="resources-heading" id="resources">
+      <h2 id="resources-heading">Resources</h2>
+      <div id="resources-detail"></div>
+    </section>
+
+    <section aria-labelledby="windows-heading" id="windows">
+      <h2 id="windows-heading">Reporting windows</h2>
+      <p class="muted small">Missing dates are shown as gaps. They are not zeros.</p>
+      <div id="windows-list"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>The Weekly Dispatch · local dashboard · <a href="/api/dashboard">state JSON</a></p>
+    <p class="small">Approvals recorded here are attributed to the reviewer name you enter. They are not a substitute for listening.</p>
+  </footer>
+
+  <script src="/static/dashboard.js" defer></script>
+</body>
+</html>

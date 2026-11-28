@@ -1,0 +1,290 @@
+{
+  "schema_version": 1,
+  "episode_id": "weekly-dispatch-2026-11-26",
+  "generated_at": "2026-11-28T05:13:09Z",
+  "claims": [
+    {
+      "id": "c01",
+      "turn_id": "t01",
+      "spoken_text": "8 of the 99 most-visited government pages produced no usable scan results this week.",
+      "claim_text": "8 of 99 pages failed to scan",
+      "type": "measured",
+      "metric": "coverage.urls_failed",
+      "value": 8,
+      "unit": "pages",
+      "tolerance": 0.0,
+      "evidence_ids": [
+        "dap-2026-11-26-summary-coverage"
+      ],
+      "note": "",
+      "verification": {
+        "status": "verified",
+        "method": "metric_match",
+        "checked_at": "2026-11-28T05:13:09Z",
+        "detail": "Claim value 8 vs evidence 8 (tolerance 0%).",
+        "metric_value": 8
+      },
+      "metric_value": 8
+    },
+    {
+      "id": "c02",
+      "turn_id": "t01",
+      "spoken_text": "8 of the 99 most-visited government pages produced no usable scan results this week.",
+      "claim_text": "99 pages were listed",
+      "type": "measured",
+      "metric": "coverage.urls_processed",
+      "value": 99,
+      "unit": "pages",
+      "tolerance": 0.0,
+      "evidence_ids": [
+        "dap-2026-11-26-summary-coverage"
+      ],
+      "note": "",
+      "verification": {
+        "status": "verified",
+        "method": "metric_match",
+        "checked_at": "2026-11-28T05:13:09Z",
+        "detail": "Claim value 99 vs evidence 99 (tolerance 0%).",
+        "metric_value": 99
+      },
+      "metric_value": 99
+    },
+    {
+      "id": "c03",
+      "turn_id": "t05",
+      "spoken_text": "tools dot U S P S dot com. About 11 million page loads, and it failed all 7 days.",
+      "claim_text": "https://tools.usps.com had about 11 million page loads",
+      "type": "measured",
+      "metric": "persistent_unverified.top_page_loads",
+      "value": 11096890,
+      "unit": "page loads",
+      "tolerance": 0.05,
+      "evidence_ids": [
+        "dap-2026-11-26-url-21e69926b3",
+        "dap-2026-11-26-summary-coverage"
+      ],
+      "note": "",
+      "verification": {
+        "status": "verified",
+        "method": "metric_match",
+        "checked_at": "2026-11-28T05:13:09Z",
+        "detail": "Claim value 11096890 vs evidence 11096890 (tolerance 5%).",
+        "metric_value": 11096890
+      },
+      "metric_value": 11096890
+    },
+    {
+      "id": "c04",
+      "turn_id": "t05",
+      "spoken_text": "tools dot U S P S dot com. About 11 million page loads, and it failed all 7 days.",
+      "claim_text": "https://tools.usps.com failed on 7 of 7 days",
+      "type": "measured",
+      "metric": "persistent_unverified.top_failed_days",
+      "value": 7,
+      "unit": "days",
+      "tolerance": 0.0,
+      "evidence_ids": [
+        "dap-2026-11-26-url-21e69926b3",
+        "dap-2026-11-26-summary-coverage"
+      ],
+      "note": "",
+      "verification": {
+        "status": "verified",
+        "method": "metric_match",
+        "checked_at": "2026-11-28T05:13:09Z",
+        "detail": "Claim value 7 vs evidence 7 (tolerance 0%).",
+        "metric_value": 7
+      },
+      "metric_value": 7
+    },
+    {
+      "id": "c05",
+      "turn_id": "t09",
+      "spoken_text": "About 21.4 percent of the page loads listed in the report were on pages that failed to scan.",
+      "claim_text": "21.4 percent of listed page loads were on pages that failed to scan",
+      "type": "measured",
+      "metric": "coverage.unmeasured_share_percent",
+      "value": 21.4,
+      "unit": "percent",
+      "tolerance": 0.02,
+      "evidence_ids": [
+        "dap-2026-11-26-summary-coverage"
+      ],
+      "note": "",
+      "verification": {
+        "status": "verified",
+        "method": "metric_match",
+        "checked_at": "2026-11-28T05:13:09Z",
+        "detail": "Claim value 21.4 vs evidence 21.4 (tolerance 2%).",
+        "metric_value": 21.4
+      },
+      "metric_value": 21.4
+    },
+    {
+      "id": "c06",
+      "turn_id": "t17",
+      "spoken_text": "52 of 91 domains had every required link we checked. Privacy, contact, and freedom of information.",
+      "claim_text": "52 of 91 domains passed required-link checks",
+      "type": "measured",
+      "metric": "required_links.compliant",
+      "value": 52,
+      "unit": "domains",
+      "tolerance": 0.0,
+      "evidence_ids": [
+        "dap-2026-11-26-summary-required-links"
+      ],
+      "note": "",
+      "verification": {
+        "status": "verified",
+        "method": "metric_match",
+        "checked_at": "2026-11-28T05:13:09Z",
+        "detail": "Claim value 52 vs evidence 52 (tolerance 0%).",
+        "metric_value": 52
+      },
+      "metric_value": 52
+    },
+    {
+      "id": "c07",
+      "turn_id": "t17",
+      "spoken_text": "52 of 91 domains had every required link we checked. Privacy, contact, and freedom of information.",
+      "claim_text": "91 domains were checked for required links",
+      "type": "measured",
+      "metric": "required_links.checked",
+      "value": 91,
+      "unit": "domains",
+      "tolerance": 0.0,
+      "evidence_ids": [
+        "dap-2026-11-26-summary-required-links"
+      ],
+      "note": "",
+      "verification": {
+        "status": "verified",
+        "method": "metric_match",
+        "checked_at": "2026-11-28T05:13:09Z",
+        "detail": "Claim value 91 vs evidence 91 (tolerance 0%).",
+        "metric_value": 91
+      },
+      "metric_value": 91
+    },
+    {
+      "id": "c08",
+      "turn_id": "t03",
+      "spoken_text": "Blank as in unmeasured. The scanner didn't get a result, so we don't get to call it a pass or a fail.",
+      "claim_text": "A failed scan means the page was not measured; it is not evidence that the page failed.",
+      "type": "interpretation",
+      "metric": null,
+      "value": null,
+      "unit": null,
+      "tolerance": 0.0,
+      "evidence_ids": [
+        "dap-2026-11-26-url-21e69926b3",
+        "dap-2026-11-26-summary-coverage"
+      ],
+      "note": "Core editorial distinction. Must be reviewed before publication.",
+      "verification": {
+        "status": "review_required",
+        "method": "editorial_review",
+        "checked_at": "2026-11-28T05:29:44Z",
+        "detail": "Interpretation: a human must review the wording."
+      },
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "note": "",
+        "at": null
+      }
+    },
+    {
+      "id": "c09",
+      "turn_id": "t08",
+      "spoken_text": "That's what bothers me. Silence looks a lot like good news if you're not reading closely.",
+      "claim_text": "A missing result can be misread as a positive result by people reading a public dashboard.",
+      "type": "interpretation",
+      "metric": null,
+      "value": null,
+      "unit": null,
+      "tolerance": 0.0,
+      "evidence_ids": [
+        "dap-2026-11-26-summary-coverage"
+      ],
+      "note": "A claim about presentation, not about user behaviour.",
+      "verification": {
+        "status": "review_required",
+        "method": "editorial_review",
+        "checked_at": "2026-11-28T05:29:44Z",
+        "detail": "Interpretation: a human must review the wording."
+      },
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "note": "",
+        "at": null
+      }
+    },
+    {
+      "id": "c10",
+      "turn_id": "t13",
+      "spoken_text": "Not from this evidence. So the honest label is unverified, not failing.",
+      "claim_text": "The available evidence cannot distinguish blocking, a rendering timeout, or a scanner fault.",
+      "type": "interpretation",
+      "metric": null,
+      "value": null,
+      "unit": null,
+      "tolerance": 0.0,
+      "evidence_ids": [
+        "dap-2026-11-26-summary-coverage",
+        "dap-2026-11-26-url-21e69926b3"
+      ],
+      "note": "",
+      "verification": {
+        "status": "review_required",
+        "method": "editorial_review",
+        "checked_at": "2026-11-28T05:29:44Z",
+        "detail": "Interpretation: a human must review the wording."
+      },
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "note": "",
+        "at": null
+      }
+    },
+    {
+      "id": "c11",
+      "turn_id": "t15",
+      "spoken_text": "Check it by hand. Fix the scanner before blaming the page.",
+      "claim_text": "A manual check is a proportionate next step before blaming the page or changing the scanner.",
+      "type": "recommendation",
+      "metric": null,
+      "value": null,
+      "unit": null,
+      "tolerance": 0.0,
+      "evidence_ids": [
+        "dap-2026-11-26-summary-coverage",
+        "dap-2026-11-26-url-21e69926b3"
+      ],
+      "note": "Recommendation, not a measured finding.",
+      "verification": {
+        "status": "review_required",
+        "method": "editorial_review",
+        "checked_at": "2026-11-28T05:29:44Z",
+        "detail": "Interpretation: a human must review the wording."
+      },
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "note": "",
+        "at": null
+      }
+    }
+  ],
+  "summary": {
+    "verified": 7,
+    "review_required": 4,
+    "failed": 0,
+    "pending_review": 4,
+    "approved_interpretations": 0,
+    "rejected_interpretations": 0
+  },
+  "note": "Measured claims are machine-verified against evidence.verifiable_metrics. Interpretations and recommendations require human review."
+}

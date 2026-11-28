@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 620" class="rig rig-maya" role="img" aria-labelledby="maya-title maya-desc">
+  <title id="maya-title">Maya, co-host of The Weekly Dispatch</title>
+  <desc id="maya-desc">Stylised editorial illustration of Maya: a woman with dark curly hair, a terracotta blazer and teal earrings, seated at the newsroom desk.</desc>
+
+  <g class="character" data-character="maya">
+    <g class="shadow" aria-hidden="true">
+      <ellipse cx="210" cy="590" rx="150" ry="22" fill="#000000" opacity="0.18"/>
+    </g>
+
+    <g class="torso">
+      <path d="M150 276 C118 292 96 316 88 352 C82 384 76 470 72 620 L348 620 C344 470 338 384 332 352 C324 316 302 292 270 276 Z" fill="#c2410c"/>
+      <path d="M170 276 L210 360 L250 276 C236 268 184 268 170 276 Z" fill="#f5e9dc"/>
+      <path d="M170 276 C180 306 196 330 210 360 C224 330 240 306 250 276 L232 270 C224 300 216 316 210 324 C204 316 196 300 188 270 Z" fill="#8f2d0a"/>
+      <path d="M196 384 L196 620" stroke="#9a320c" stroke-width="3" opacity="0.5"/>
+      <circle cx="210" cy="410" r="4" fill="#f2b705"/>
+      <circle cx="210" cy="462" r="4" fill="#f2b705"/>
+      <path d="M96 372 C120 388 132 414 136 448" fill="none" stroke="#9a320c" stroke-width="4" opacity="0.5"/>
+      <path d="M324 372 C300 388 288 414 284 448" fill="none" stroke="#9a320c" stroke-width="4" opacity="0.5"/>
+    </g>
+
+    <g class="arms" aria-hidden="true">
+      <g class="arm-left">
+        <path d="M118 336 C84 352 72 414 78 470 L124 482 C118 430 126 382 150 356 Z" fill="#a63c1b"/>
+        <g class="forearm-left">
+          <path d="M78 468 C80 506 96 532 126 540 L148 512 C128 500 118 480 120 462 Z" fill="#b84a27"/>
+          <g class="hand-left">
+            <path d="M124 536 C118 552 130 566 148 568 C166 570 180 560 180 546 C180 532 166 524 150 524 C140 524 130 528 124 536 Z" fill="#8d5524"/>
+            <path d="M136 536 C142 530 154 530 160 536" fill="none" stroke="#6f4018" stroke-width="3" stroke-linecap="round"/>
+          </g>
+        </g>
+      </g>
+
+      <g class="arm-right">
+        <path d="M302 336 C336 352 348 414 342 470 L296 482 C302 430 294 382 270 356 Z" fill="#a63c1b"/>
+        <g class="forearm-right">
+          <path d="M342 468 C340 506 324 532 294 540 L272 512 C292 500 302 480 300 462 Z" fill="#b84a27"/>
+          <g class="hand-right">
+            <path d="M296 536 C302 552 290 566 272 568 C254 570 240 560 240 546 C240 532 254 524 270 524 C280 524 290 528 296 536 Z" fill="#8d5524"/>
+            <path d="M284 536 C278 530 266 530 260 536" fill="none" stroke="#6f4018" stroke-width="3" stroke-linecap="round"/>
+          </g>
+        </g>
+      </g>
+    </g>
+
+    <g class="head">
+      <g class="hair-back" aria-hidden="true">
+        <path d="M210 62 C138 62 96 116 98 184 C99 226 82 250 78 300 C74 344 94 366 112 352 C106 396 130 416 148 396 C150 424 176 430 190 406 C206 428 232 426 242 400 C260 420 284 414 286 386 C310 400 330 372 322 340 C340 350 352 320 342 292 C334 268 322 252 322 220 C324 132 282 62 210 62 Z" fill="#2b1b17"/>
+        <circle cx="112" cy="300" r="26" fill="#2b1b17"/>
+        <circle cx="320" cy="304" r="24" fill="#2b1b17"/>
+        <circle cx="126" cy="230" r="30" fill="#2b1b17"/>
+        <circle cx="300" cy="224" r="28" fill="#2b1b17"/>
+      </g>
+
+      <path class="neck" d="M186 246 L234 246 L238 292 C226 306 194 306 182 292 Z" fill="#7a471d"/>
+      <ellipse class="face" cx="210" cy="178" rx="76" ry="88" fill="#8d5524"/>
+      <ellipse class="face-shadow" cx="210" cy="214" rx="54" ry="48" fill="#7a471d" opacity="0.35"/>
+
+      <g class="ears" aria-hidden="true">
+        <ellipse cx="136" cy="190" rx="14" ry="22" fill="#8d5524"/>
+        <ellipse cx="284" cy="190" rx="14" ry="22" fill="#8d5524"/>
+      </g>
+
+      <g class="eyes">
+        <g class="eye-left">
+          <ellipse cx="180" cy="172" rx="19" ry="13" fill="#fffdf8"/>
+          <g class="pupil-left">
+            <circle cx="181" cy="173" r="8" fill="#241713"/>
+            <circle cx="184" cy="170" r="2.5" fill="#ffffff"/>
+          </g>
+          <path d="M162 166 C172 158 190 158 198 166" fill="none" stroke="#241713" stroke-width="3.5" stroke-linecap="round"/>
+        </g>
+        <g class="eye-right">
+          <ellipse cx="240" cy="172" rx="19" ry="13" fill="#fffdf8"/>
+          <g class="pupil-right">
+            <circle cx="239" cy="173" r="8" fill="#241713"/>
+            <circle cx="242" cy="170" r="2.5" fill="#ffffff"/>
+          </g>
+          <path d="M222 166 C230 158 248 158 258 166" fill="none" stroke="#241713" stroke-width="3.5" stroke-linecap="round"/>
+        </g>
+      </g>
+
+      <g class="brows">
+        <path class="brow-left" d="M158 143 C170 132 192 132 202 142" fill="none" stroke="#241713" stroke-width="6" stroke-linecap="round"/>
+        <path class="brow-right" d="M218 142 C228 132 250 132 262 143" fill="none" stroke="#241713" stroke-width="6" stroke-linecap="round"/>
+      </g>
+
+      <path class="nose" d="M208 186 C204 198 202 206 210 208 C216 209 220 204 220 200" fill="none" stroke="#6f4018" stroke-width="3" stroke-linecap="round"/>
+
+      <g class="mouth">
+        <path class="mouth-shape" d="M190 226 Q210 238 230 226 Q210 232 190 226 Z" fill="#5b2a1c"/>
+      </g>
+
+      <g class="hair-front" aria-hidden="true">
+        <path d="M136 150 C128 112 156 76 210 74 C264 76 292 112 284 150 C272 120 248 104 210 104 C172 104 148 120 136 150 Z" fill="#2b1b17"/>
+        <path d="M136 150 C128 172 130 196 140 208 C134 182 138 164 148 152 Z" fill="#2b1b17"/>
+        <path d="M284 150 C292 172 290 196 280 208 C286 182 282 164 272 152 Z" fill="#2b1b17"/>
+      </g>
+
+      <g class="accessory" aria-hidden="true">
+        <circle cx="136" cy="220" r="7" fill="#0f766e"/>
+        <circle cx="284" cy="220" r="7" fill="#0f766e"/>
+        <circle cx="136" cy="220" r="3" fill="#f2b705"/>
+        <circle cx="284" cy="220" r="3" fill="#f2b705"/>
+      </g>
+    </g>
+  </g>
+</svg>

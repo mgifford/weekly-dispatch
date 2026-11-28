@@ -1,0 +1,18 @@
+{
+  "id": "short",
+  "title": "The bus-stop question",
+  "description": "The canonical short audition: a natural two-host exchange about page weight and public services.",
+  "demo": false,
+  "target_duration_s": 30,
+  "tags": ["conversation", "page-weight", "public-impact"],
+  "turns": [
+    {"id": "t01", "speaker": "maya", "text": "Devon, how much should a government website weigh?"},
+    {"id": "t02", "speaker": "devon", "text": "Well, what are you trying to do?"},
+    {"id": "t03", "speaker": "maya", "text": "Find out when my benefits arrive."},
+    {"id": "t04", "speaker": "devon", "text": "Exactly. You need an answer. You shouldn't need to download half a software application to get it."},
+    {"id": "t05", "speaker": "maya", "text": "Especially if you're standing at a bus stop with a terrible connection."},
+    {"id": "t06", "speaker": "devon", "text": "Right. That's why we're measuring not just how fast government websites load, but how much they're asking people to download."},
+    {"id": "t07", "speaker": "maya", "text": "So, less baggage, better service?"},
+    {"id": "t08", "speaker": "devon", "text": "That's the idea."}
+  ]
+}

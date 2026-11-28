@@ -1,0 +1,19 @@
+{
+  "id": "numbers",
+  "title": "Numbers, percentages and dates",
+  "description": "Magnitudes, decimals, percentages and a date. Checks that engines say numbers the way a person would.",
+  "demo": true,
+  "target_duration_s": 35,
+  "tags": ["numbers", "pronunciation"],
+  "turns": [
+    {"id": "t01", "speaker": "devon", "text": "Ninety-one pages, one hundred and ninety-seven automated findings, and eight scans that failed completely."},
+    {"id": "t02", "speaker": "maya", "text": "So nearly one in ten pages didn't produce usable results."},
+    {"id": "t03", "speaker": "devon", "text": "Eight out of ninety-nine. That's about eight percent. The report calls that partial coverage."},
+    {"id": "t04", "speaker": "maya", "text": "And the average page weight?"},
+    {"id": "t05", "speaker": "devon", "text": "Somewhere around two point one megabytes. The benchmark in the report is one point six."},
+    {"id": "t06", "speaker": "maya", "text": "That's a twenty-five percent difference, not a disaster."},
+    {"id": "t07", "speaker": "devon", "text": "Right. But the report also estimates eighty-eight thousand gigabytes of extra transfer across a single day of page loads."},
+    {"id": "t08", "speaker": "maya", "text": "On November twenty-sixth, twenty twenty-six."},
+    {"id": "t09", "speaker": "devon", "text": "Yes. And the words-per-megabyte figure, ninety-seven, is experimental. Don't turn it into a sustainability score yet."}
+  ]
+}

@@ -1,0 +1,447 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-11-28T05:29:42Z",
+  "episode_id": "2026-11-26",
+  "measured": {
+    "wall_s": 483.75,
+    "audio_s": 691.87,
+    "cost_usd": 0
+  },
+  "by_stage": {
+    "editorial_generation": {
+      "count": 5,
+      "wall_s": 0.31,
+      "audio_s": 0.0,
+      "cost_usd": 0.0
+    },
+    "speech_synthesis": {
+      "count": 4,
+      "wall_s": 36.38,
+      "audio_s": 345.94,
+      "cost_usd": 0.0
+    },
+    "audio_mastering": {
+      "count": 4,
+      "wall_s": 22.13,
+      "audio_s": 345.94,
+      "cost_usd": 0.0
+    },
+    "video_render": {
+      "count": 7,
+      "wall_s": 424.93,
+      "audio_s": 0.0,
+      "cost_usd": 0.0
+    }
+  },
+  "energy": {
+    "wh": null,
+    "method": "not measured: CodeCarbon's Apple Silicon backend is a TDP model, and powermetrics requires root. Record wall time and cost instead; do not present modeled energy as measured."
+  },
+  "entries": [
+    {
+      "schema_version": 1,
+      "created_at": "2026-11-28T05:12:08Z",
+      "episode_id": "2026-11-26",
+      "stage": "editorial_generation",
+      "wall_s": 0.06,
+      "audio_s": null,
+      "video_s": null,
+      "provider": null,
+      "model": null,
+      "cost_usd": null,
+      "peak_memory_mb": null,
+      "energy_wh": null,
+      "energy_method": "not measured: CodeCarbon's Apple Silicon backend is a TDP model, and powermetrics requires root. Record wall time and cost instead; do not present modeled energy as measured.",
+      "measured": true,
+      "notes": "evidence + 5 candidates + deterministic script + claim verification",
+      "extra": {}
+    },
+    {
+      "schema_version": 1,
+      "created_at": "2026-11-28T05:12:11Z",
+      "episode_id": "2026-11-26",
+      "stage": "editorial_generation",
+      "wall_s": 0.067,
+      "audio_s": null,
+      "video_s": null,
+      "provider": null,
+      "model": null,
+      "cost_usd": null,
+      "peak_memory_mb": null,
+      "energy_wh": null,
+      "energy_method": "not measured: CodeCarbon's Apple Silicon backend is a TDP model, and powermetrics requires root. Record wall time and cost instead; do not present modeled energy as measured.",
+      "measured": true,
+      "notes": "evidence + 5 candidates + deterministic script + claim verification",
+      "extra": {}
+    },
+    {
+      "schema_version": 1,
+      "created_at": "2026-11-28T05:12:19Z",
+      "episode_id": "2026-11-26",
+      "stage": "editorial_generation",
+      "wall_s": 0.054,
+      "audio_s": null,
+      "video_s": null,
+      "provider": null,
+      "model": null,
+      "cost_usd": null,
+      "peak_memory_mb": null,
+      "energy_wh": null,
+      "energy_method": "not measured: CodeCarbon's Apple Silicon backend is a TDP model, and powermetrics requires root. Record wall time and cost instead; do not present modeled energy as measured.",
+      "measured": true,
+      "notes": "evidence + 5 candidates + deterministic script + claim verification",
+      "extra": {}
+    },
+    {
+      "schema_version": 1,
+      "created_at": "2026-11-28T05:12:24Z",
+      "episode_id": "2026-11-26",
+      "stage": "editorial_generation",
+      "wall_s": 0.066,
+      "audio_s": null,
+      "video_s": null,
+      "provider": null,
+      "model": null,
+      "cost_usd": null,
+      "peak_memory_mb": null,
+      "energy_wh": null,
+      "energy_method": "not measured: CodeCarbon's Apple Silicon backend is a TDP model, and powermetrics requires root. Record wall time and cost instead; do not present modeled energy as measured.",
+      "measured": true,
+      "notes": "evidence + 5 candidates + deterministic script + claim verification",
+      "extra": {}
+    },
+    {
+      "schema_version": 1,
+      "created_at": "2026-11-28T05:12:55Z",
+      "episode_id": "2026-11-26",
+      "stage": "speech_synthesis",
+      "wall_s": 23.968,
+      "audio_s": 82.749,
+      "video_s": null,
+      "provider": "kokoro",
+      "model": "mlx-community/Kokoro-82M-4bit",
+      "cost_usd": 0.0,
+      "peak_memory_mb": 2081.7,
+      "energy_wh": null,
+      "energy_method": "not measured: CodeCarbon's Apple Silicon backend is a TDP model, and powermetrics requires root. Record wall time and cost instead; do not present modeled energy as measured.",
+      "measured": true,
+      "notes": "0 cache hits, 17 misses",
+      "extra": {
+        "voices": {
+          "devon": "am_michael",
+          "maya": "af_heart"
+        },
+        "timing_source": "estimated"
+      }
+    },
+    {
+      "schema_version": 1,
+      "created_at": "2026-11-28T05:12:55Z",
+      "episode_id": "2026-11-26",
+      "stage": "audio_mastering",
+      "wall_s": 5.263,
+      "audio_s": 82.749,
+      "video_s": null,
+      "provider": null,
+      "model": null,
+      "cost_usd": null,
+      "peak_memory_mb": null,
+      "energy_wh": null,
+      "energy_method": "not measured: CodeCarbon's Apple Silicon backend is a TDP model, and powermetrics requires root. Record wall time and cost instead; do not present modeled energy as measured.",
+      "measured": true,
+      "notes": "loudnorm -17.0 LUFS",
+      "extra": {}
+    },
+    {
+      "schema_version": 1,
+      "created_at": "2026-11-28T05:13:09Z",
+      "episode_id": "2026-11-26",
+      "stage": "editorial_generation",
+      "wall_s": 0.059,
+      "audio_s": null,
+      "video_s": null,
+      "provider": null,
+      "model": null,
+      "cost_usd": null,
+      "peak_memory_mb": null,
+      "energy_wh": null,
+      "energy_method": "not measured: CodeCarbon's Apple Silicon backend is a TDP model, and powermetrics requires root. Record wall time and cost instead; do not present modeled energy as measured.",
+      "measured": true,
+      "notes": "evidence + 5 candidates + deterministic script + claim verification",
+      "extra": {}
+    },
+    {
+      "schema_version": 1,
+      "created_at": "2026-11-28T05:13:30Z",
+      "episode_id": "2026-11-26",
+      "stage": "speech_synthesis",
+      "wall_s": 12.273,
+      "audio_s": 87.729,
+      "video_s": null,
+      "provider": "kokoro",
+      "model": "mlx-community/Kokoro-82M-4bit",
+      "cost_usd": 0.0,
+      "peak_memory_mb": 1257.9,
+      "energy_wh": null,
+      "energy_method": "not measured: CodeCarbon's Apple Silicon backend is a TDP model, and powermetrics requires root. Record wall time and cost instead; do not present modeled energy as measured.",
+      "measured": true,
+      "notes": "17 cache hits, 2 misses",
+      "extra": {
+        "voices": {
+          "devon": "am_michael",
+          "maya": "af_heart"
+        },
+        "timing_source": "estimated"
+      }
+    },
+    {
+      "schema_version": 1,
+      "created_at": "2026-11-28T05:13:30Z",
+      "episode_id": "2026-11-26",
+      "stage": "audio_mastering",
+      "wall_s": 8.379,
+      "audio_s": 87.729,
+      "video_s": null,
+      "provider": null,
+      "model": null,
+      "cost_usd": null,
+      "peak_memory_mb": null,
+      "energy_wh": null,
+      "energy_method": "not measured: CodeCarbon's Apple Silicon backend is a TDP model, and powermetrics requires root. Record wall time and cost instead; do not present modeled energy as measured.",
+      "measured": true,
+      "notes": "loudnorm -16.9 LUFS",
+      "extra": {}
+    },
+    {
+      "schema_version": 1,
+      "created_at": "2026-11-28T05:16:28Z",
+      "episode_id": "2026-11-26",
+      "stage": "video_render",
+      "wall_s": 15.312,
+      "audio_s": null,
+      "video_s": 12.0,
+      "provider": null,
+      "model": null,
+      "cost_usd": null,
+      "peak_memory_mb": null,
+      "energy_wh": null,
+      "energy_method": "not measured: CodeCarbon's Apple Silicon backend is a TDP model, and powermetrics requires root. Record wall time and cost instead; do not present modeled energy as measured.",
+      "measured": true,
+      "notes": "288 frames at 1280x720, 24fps, captions=True",
+      "extra": {
+        "file": "preview.mp4",
+        "bytes": 765293
+      }
+    },
+    {
+      "schema_version": 1,
+      "created_at": "2026-11-28T05:17:12Z",
+      "episode_id": "2026-11-26",
+      "stage": "video_render",
+      "wall_s": 14.357,
+      "audio_s": null,
+      "video_s": 12.0,
+      "provider": null,
+      "model": null,
+      "cost_usd": null,
+      "peak_memory_mb": null,
+      "energy_wh": null,
+      "energy_method": "not measured: CodeCarbon's Apple Silicon backend is a TDP model, and powermetrics requires root. Record wall time and cost instead; do not present modeled energy as measured.",
+      "measured": true,
+      "notes": "288 frames at 1280x720, 24fps, captions=True",
+      "extra": {
+        "file": "preview.mp4",
+        "bytes": 715282
+      }
+    },
+    {
+      "schema_version": 1,
+      "created_at": "2026-11-28T05:17:51Z",
+      "episode_id": "2026-11-26",
+      "stage": "video_render",
+      "wall_s": 14.43,
+      "audio_s": null,
+      "video_s": 12.0,
+      "provider": null,
+      "model": null,
+      "cost_usd": null,
+      "peak_memory_mb": null,
+      "energy_wh": null,
+      "energy_method": "not measured: CodeCarbon's Apple Silicon backend is a TDP model, and powermetrics requires root. Record wall time and cost instead; do not present modeled energy as measured.",
+      "measured": true,
+      "notes": "288 frames at 1280x720, 24fps, captions=True",
+      "extra": {
+        "file": "preview.mp4",
+        "bytes": 733111
+      }
+    },
+    {
+      "schema_version": 1,
+      "created_at": "2026-11-28T05:19:30Z",
+      "episode_id": "2026-11-26",
+      "stage": "video_render",
+      "wall_s": 79.992,
+      "audio_s": null,
+      "video_s": 87.729,
+      "provider": null,
+      "model": null,
+      "cost_usd": null,
+      "peak_memory_mb": null,
+      "energy_wh": null,
+      "energy_method": "not measured: CodeCarbon's Apple Silicon backend is a TDP model, and powermetrics requires root. Record wall time and cost instead; do not present modeled energy as measured.",
+      "measured": true,
+      "notes": "2106 frames at 1280x720, 24fps, captions=True",
+      "extra": {
+        "file": "preview.mp4",
+        "bytes": 5631123
+      }
+    },
+    {
+      "schema_version": 1,
+      "created_at": "2026-11-28T05:19:59Z",
+      "episode_id": "2026-11-26",
+      "stage": "speech_synthesis",
+      "wall_s": 0.086,
+      "audio_s": 87.729,
+      "video_s": null,
+      "provider": "kokoro",
+      "model": "mlx-community/Kokoro-82M-4bit",
+      "cost_usd": 0.0,
+      "peak_memory_mb": null,
+      "energy_wh": null,
+      "energy_method": "not measured: CodeCarbon's Apple Silicon backend is a TDP model, and powermetrics requires root. Record wall time and cost instead; do not present modeled energy as measured.",
+      "measured": true,
+      "notes": "19 cache hits, 0 misses",
+      "extra": {
+        "voices": {
+          "devon": "am_michael",
+          "maya": "af_heart"
+        },
+        "timing_source": "estimated"
+      }
+    },
+    {
+      "schema_version": 1,
+      "created_at": "2026-11-28T05:19:59Z",
+      "episode_id": "2026-11-26",
+      "stage": "audio_mastering",
+      "wall_s": 3.996,
+      "audio_s": 87.729,
+      "video_s": null,
+      "provider": null,
+      "model": null,
+      "cost_usd": null,
+      "peak_memory_mb": null,
+      "energy_wh": null,
+      "energy_method": "not measured: CodeCarbon's Apple Silicon backend is a TDP model, and powermetrics requires root. Record wall time and cost instead; do not present modeled energy as measured.",
+      "measured": true,
+      "notes": "loudnorm -16.9 LUFS",
+      "extra": {}
+    },
+    {
+      "schema_version": 1,
+      "created_at": "2026-11-28T05:20:15Z",
+      "episode_id": "2026-11-26",
+      "stage": "speech_synthesis",
+      "wall_s": 0.058,
+      "audio_s": 87.729,
+      "video_s": null,
+      "provider": "kokoro",
+      "model": "mlx-community/Kokoro-82M-4bit",
+      "cost_usd": 0.0,
+      "peak_memory_mb": null,
+      "energy_wh": null,
+      "energy_method": "not measured: CodeCarbon's Apple Silicon backend is a TDP model, and powermetrics requires root. Record wall time and cost instead; do not present modeled energy as measured.",
+      "measured": true,
+      "notes": "19 cache hits, 0 misses",
+      "extra": {
+        "voices": {
+          "devon": "am_michael",
+          "maya": "af_heart"
+        },
+        "timing_source": "estimated"
+      }
+    },
+    {
+      "schema_version": 1,
+      "created_at": "2026-11-28T05:20:15Z",
+      "episode_id": "2026-11-26",
+      "stage": "audio_mastering",
+      "wall_s": 4.49,
+      "audio_s": 87.729,
+      "video_s": null,
+      "provider": null,
+      "model": null,
+      "cost_usd": null,
+      "peak_memory_mb": null,
+      "energy_wh": null,
+      "energy_method": "not measured: CodeCarbon's Apple Silicon backend is a TDP model, and powermetrics requires root. Record wall time and cost instead; do not present modeled energy as measured.",
+      "measured": true,
+      "notes": "loudnorm -16.9 LUFS",
+      "extra": {}
+    },
+    {
+      "schema_version": 1,
+      "created_at": "2026-11-28T05:21:38Z",
+      "episode_id": "2026-11-26",
+      "stage": "video_render",
+      "wall_s": 79.397,
+      "audio_s": null,
+      "video_s": 87.729,
+      "provider": null,
+      "model": null,
+      "cost_usd": null,
+      "peak_memory_mb": null,
+      "energy_wh": null,
+      "energy_method": "not measured: CodeCarbon's Apple Silicon backend is a TDP model, and powermetrics requires root. Record wall time and cost instead; do not present modeled energy as measured.",
+      "measured": true,
+      "notes": "2106 frames at 1280x720, 24fps, captions=True",
+      "extra": {
+        "file": "preview.mp4",
+        "bytes": 5662048
+      }
+    },
+    {
+      "schema_version": 1,
+      "created_at": "2026-11-28T05:27:51Z",
+      "episode_id": "2026-11-26",
+      "stage": "video_render",
+      "wall_s": 111.472,
+      "audio_s": null,
+      "video_s": 87.729,
+      "provider": null,
+      "model": null,
+      "cost_usd": null,
+      "peak_memory_mb": null,
+      "energy_wh": null,
+      "energy_method": "not measured: CodeCarbon's Apple Silicon backend is a TDP model, and powermetrics requires root. Record wall time and cost instead; do not present modeled energy as measured.",
+      "measured": true,
+      "notes": "2106 frames at 1920x1080, 24fps, captions=True",
+      "extra": {
+        "file": "episode-captioned.mp4",
+        "bytes": 8179649
+      }
+    },
+    {
+      "schema_version": 1,
+      "created_at": "2026-11-28T05:29:42Z",
+      "episode_id": "2026-11-26",
+      "stage": "video_render",
+      "wall_s": 109.971,
+      "audio_s": null,
+      "video_s": 87.729,
+      "provider": null,
+      "model": null,
+      "cost_usd": null,
+      "peak_memory_mb": null,
+      "energy_wh": null,
+      "energy_method": "not measured: CodeCarbon's Apple Silicon backend is a TDP model, and powermetrics requires root. Record wall time and cost instead; do not present modeled energy as measured.",
+      "measured": true,
+      "notes": "2106 frames at 1920x1080, 24fps, captions=False",
+      "extra": {
+        "file": "episode-1080p.mp4",
+        "bytes": 7997030
+      }
+    }
+  ]
+}

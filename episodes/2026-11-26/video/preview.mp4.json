@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-11-28T05:21:38Z",
+  "file": "preview.mp4",
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "frames": 2106,
+  "duration_s": 87.729,
+  "captions": true,
+  "reduced_motion": false,
+  "render_wall_s": 79.4,
+  "bytes": 5662048,
+  "sha256": "ba3f335d4112b1d542a059b8fa37abec961665809127663ff639e9bc880045c2",
+  "encoder": "libx264 veryfast crf20 + aac 192k",
+  "renderer": "html-svg-playwright-ffmpeg"
+}

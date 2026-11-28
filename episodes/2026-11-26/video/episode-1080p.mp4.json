@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-11-28T05:29:41Z",
+  "file": "episode-1080p.mp4",
+  "width": 1920,
+  "height": 1080,
+  "fps": 24,
+  "frames": 2106,
+  "duration_s": 87.729,
+  "captions": false,
+  "reduced_motion": false,
+  "render_wall_s": 109.97,
+  "bytes": 7997030,
+  "sha256": "f1be224891fca383a1be0429c41c17740e451c2677154582820c785cddc16d92",
+  "encoder": "libx264 veryfast crf20 + aac 192k",
+  "renderer": "html-svg-playwright-ffmpeg",
+  "poster": "episode-1080p-poster.jpg"
+}

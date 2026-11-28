@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-11-28T05:27:51Z",
+  "file": "episode-captioned.mp4",
+  "width": 1920,
+  "height": 1080,
+  "fps": 24,
+  "frames": 2106,
+  "duration_s": 87.729,
+  "captions": true,
+  "reduced_motion": false,
+  "render_wall_s": 111.47,
+  "bytes": 8179649,
+  "sha256": "ed6f816b1a8336f8bf86c623c8d55d7050bf61149ec6fff769ef969c0e9b0693",
+  "encoder": "libx264 veryfast crf20 + aac 192k",
+  "renderer": "html-svg-playwright-ffmpeg",
+  "poster": "episode-captioned-poster.jpg"
+}

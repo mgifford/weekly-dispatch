@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-11-28T05:20:15Z",
+  "source": "episodes/2026-11-26/audio/dialogue-raw.wav",
+  "source_sha256_note": "Hash source separately with dispatch provenance.",
+  "master_wav": "episodes/2026-11-26/audio/master.wav",
+  "mp3": "episodes/2026-11-26/audio/dialogue.mp3",
+  "loudness": {
+    "integrated_lufs": -16.9,
+    "true_peak_dbtp": -4.5,
+    "lra_lu": 2.5,
+    "threshold_lufs": null,
+    "measured": true,
+    "method": "ffmpeg loudnorm/ebur128"
+  },
+  "clipping": {
+    "measured": true,
+    "clipped_samples": 0,
+    "fraction": 0.0,
+    "max_abs": 0.59559,
+    "method": "ffmpeg f32le decode; |sample| >= 0.9995"
+  },
+  "duration_s": 87.729,
+  "sample_rate": 48000,
+  "channels": 2,
+  "settings": {
+    "target_lufs": -16.0,
+    "true_peak_dbtp": -1.5,
+    "loudness_range": 11.0,
+    "sample_rate": 48000,
+    "mp3_bitrate": "192k"
+  },
+  "music": null,
+  "warnings": []
+}

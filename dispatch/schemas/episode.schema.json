@@ -1,0 +1,136 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://weekly-dispatch.local/schemas/episode.schema.json",
+  "title": "The Weekly Dispatch episode",
+  "type": "object",
+  "required": [
+    "schema_version", "id", "series_id", "reporting_period", "source",
+    "editorial", "hosts", "dialogue", "claims", "pronunciation",
+    "audio", "scenes", "captions", "review", "resources", "publication", "provenance"
+  ],
+  "properties": {
+    "schema_version": {"const": 1},
+    "id": {"type": "string", "pattern": "^[a-z0-9-]+$"},
+    "series_id": {"const": "weekly-dispatch"},
+    "created_at": {"type": "string"},
+    "reporting_period": {
+      "type": "object",
+      "required": ["start", "end", "requested_days", "available_days"],
+      "properties": {
+        "start": {"type": "string", "format": "date"},
+        "end": {"type": "string", "format": "date"},
+        "requested_days": {"type": "integer", "minimum": 1},
+        "available_days": {"type": "integer", "minimum": 1},
+        "missing_dates": {"type": "array", "items": {"type": "string"}},
+        "latest_date": {"type": "string"}
+      }
+    },
+    "source": {
+      "type": "object",
+      "required": ["adapter", "read_only"],
+      "properties": {
+        "adapter": {"type": "string"},
+        "read_only": {"const": true},
+        "base_url": {"type": "string"},
+        "project_url": {"type": "string"},
+        "content_hash": {"type": "string"}
+      }
+    },
+    "evidence": {"type": "object"},
+    "editorial": {
+      "type": "object",
+      "required": ["theme", "focus_story_id", "focus_title", "confidence", "limitations"],
+      "properties": {
+        "theme": {"type": "string"},
+        "focus_story_id": {"type": "string"},
+        "focus_title": {"type": "string"},
+        "confidence": {"enum": ["high", "medium", "low"]},
+        "limitations": {"type": "array", "items": {"type": "string"}},
+        "bright_spot": {"type": ["object", "null"]},
+        "selection_method": {"type": "string"},
+        "alternates": {"type": "array"}
+      }
+    },
+    "hosts": {"type": "array", "minItems": 2, "items": {"type": "object"}},
+    "dialogue": {
+      "type": "object",
+      "required": ["generator", "turns", "word_count"],
+      "properties": {
+        "generator": {"type": "string"},
+        "turns": {
+          "type": "array",
+          "minItems": 4,
+          "items": {
+            "type": "object",
+            "required": ["id", "speaker", "text", "beat"],
+            "properties": {
+              "id": {"type": "string"},
+              "speaker": {"enum": ["maya", "devon"]},
+              "text": {"type": "string", "minLength": 1},
+              "beat": {"enum": ["opening", "public_impact", "technical", "bright_spot"]},
+              "claim_ids": {"type": "array", "items": {"type": "string"}},
+              "hypothetical": {"type": "boolean"}
+            }
+          }
+        },
+        "word_count": {"type": "integer", "minimum": 1},
+        "target_duration_s": {"type": "number"}
+      }
+    },
+    "claims": {
+      "type": "object",
+      "required": ["path", "count", "verified", "failed"],
+      "properties": {
+        "path": {"type": "string"},
+        "count": {"type": "integer"},
+        "verified": {"type": "integer"},
+        "review_required": {"type": "integer"},
+        "failed": {"type": "integer"},
+        "sha256": {"type": "string"}
+      }
+    },
+    "pronunciation": {"type": "object"},
+    "audio": {
+      "type": "object",
+      "required": ["status"],
+      "properties": {
+        "status": {"enum": ["pending", "generated", "approved"]},
+        "provider": {"type": ["string", "null"]},
+        "model": {"type": ["string", "null"]},
+        "voices": {"type": "object"},
+        "duration_s": {"type": ["number", "null"]},
+        "sample_rate": {"type": ["integer", "null"]},
+        "loudness": {"type": ["object", "null"]},
+        "paths": {"type": "object"},
+        "hashes": {"type": "object"},
+        "timing_source": {"type": "string"}
+      }
+    },
+    "scenes": {"type": "array"},
+    "captions": {"type": "object"},
+    "review": {
+      "type": "object",
+      "required": ["status"],
+      "properties": {
+        "status": {"enum": ["draft", "audio_ready", "audio_approved", "preview_ready", "visual_ready", "published", "blocked"]},
+        "approvals": {"type": "array"},
+        "overrides": {"type": "array"},
+        "notes": {"type": "array"}
+      }
+    },
+    "resources": {"type": "object"},
+    "publication": {
+      "type": "object",
+      "required": ["title", "disclosure", "published"],
+      "properties": {
+        "title": {"type": "string"},
+        "description": {"type": "string"},
+        "disclosure": {"type": "string"},
+        "license": {"type": "string"},
+        "published": {"type": "boolean"}
+      }
+    },
+    "provenance": {"type": "object"}
+  },
+  "additionalProperties": true
+}

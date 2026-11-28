@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-11-28T05:30:32Z",
+  "timing_source": "estimated",
+  "count": 22,
+  "cues": [
+    {
+      "index": 1,
+      "start_s": 0.04,
+      "end_s": 6.95,
+      "speaker": "Devon",
+      "text": "8 of the 99 most-visited government pages produced no usable scan results this week.",
+      "turn_id": "t01",
+      "timing_source": "estimated"
+    },
+    {
+      "index": 2,
+      "start_s": 7.214,
+      "end_s": 8.668,
+      "speaker": "Maya",
+      "text": "Blank, as in broken?",
+      "turn_id": "t02",
+      "timing_source": "estimated"
+    },
+    {
+      "index": 3,
+      "start_s": 8.986,
+      "end_s": 15.136,
+      "speaker": "Devon",
+      "text": "Blank as in unmeasured. The scanner didn't get a result, so we don't get to call it a pass or a fail.",
+      "turn_id": "t03",
+      "timing_source": "estimated"
+    },
+    {
+      "index": 4,
+      "start_s": 15.492,
+      "end_s": 17.057,
+      "speaker": "Maya",
+      "text": "Fair. Which page?",
+      "turn_id": "t04",
+      "timing_source": "estimated"
+    },
+    {
+      "index": 5,
+      "start_s": 17.278,
+      "end_s": 19.456,
+      "speaker": "Devon",
+      "text": "tools dot U S P S dot com.",
+      "turn_id": "t05",
+      "timing_source": "estimated"
+    },
+    {
+      "index": 6,
+      "start_s": 19.496,
+      "end_s": 23.636,
+      "speaker": "Devon",
+      "text": "About 11 million page loads, and it failed all 7 days.",
+      "turn_id": "t05",
+      "timing_source": "estimated"
+    },
+    {
+      "index": 7,
+      "start_s": 23.999,
+      "end_s": 29.819,
+      "speaker": "Maya",
+      "text": "Imagine you're at a bus stop, trying to find out when your benefits arrive, and the signal is barely there.",
+      "turn_id": "t06",
+      "timing_source": "estimated"
+    },
+    {
+      "index": 8,
+      "start_s": 30.105,
+      "end_s": 32.918,
+      "speaker": "Devon",
+      "text": "And the public report has nothing for that page.",
+      "turn_id": "t07",
+      "timing_source": "estimated"
+    },
+    {
+      "index": 9,
+      "start_s": 32.958,
+      "end_s": 35.464,
+      "speaker": "Devon",
+      "text": "Not a pass, not a fail. A blank.",
+      "turn_id": "t07",
+      "timing_source": "estimated"
+    },
+    {
+      "index": 10,
+      "start_s": 35.748,
+      "end_s": 40.658,
+      "speaker": "Maya",
+      "text": "That's what bothers me. Silence looks a lot like good news if you're not reading closely.",
+      "turn_id": "t08",
+      "timing_source": "estimated"
+    },
+    {
+      "index": 11,
+      "start_s": 40.951,
+      "end_s": 47.731,
+      "speaker": "Devon",
+      "text": "About 21.4 percent of the page loads listed in the report were on pages that failed to scan.",
+      "turn_id": "t09",
+      "timing_source": "estimated"
+    },
+    {
+      "index": 12,
+      "start_s": 47.994,
+      "end_s": 49.262,
+      "speaker": "Maya",
+      "text": "Why would a scan fail?",
+      "turn_id": "t10",
+      "timing_source": "estimated"
+    },
+    {
+      "index": 13,
+      "start_s": 49.551,
+      "end_s": 52.751,
+      "speaker": "Devon",
+      "text": "Blocking, a rendering timeout, or a scanner problem.",
+      "turn_id": "t11",
+      "timing_source": "estimated"
+    },
+    {
+      "index": 14,
+      "start_s": 52.791,
+      "end_s": 58.801,
+      "speaker": "Devon",
+      "text": "The same empty result day after day usually points at blocking or the scanner itself.",
+      "turn_id": "t11",
+      "timing_source": "estimated"
+    },
+    {
+      "index": 15,
+      "start_s": 59.083,
+      "end_s": 61.213,
+      "speaker": "Maya",
+      "text": "And from outside, you can't tell which.",
+      "turn_id": "t12",
+      "timing_source": "estimated"
+    },
+    {
+      "index": 16,
+      "start_s": 61.488,
+      "end_s": 67.49,
+      "speaker": "Devon",
+      "text": "Not from this evidence. So the honest label is unverified, not failing. So what now?",
+      "turn_id": "t13",
+      "timing_source": "estimated"
+    },
+    {
+      "index": 17,
+      "start_s": 67.777,
+      "end_s": 71.54,
+      "speaker": "Devon",
+      "text": "Check it by hand. Fix the scanner before blaming the page.",
+      "turn_id": "t15",
+      "timing_source": "estimated"
+    },
+    {
+      "index": 18,
+      "start_s": 71.796,
+      "end_s": 73.328,
+      "speaker": "Maya",
+      "text": "Give me something that works.",
+      "turn_id": "t16",
+      "timing_source": "estimated"
+    },
+    {
+      "index": 19,
+      "start_s": 73.632,
+      "end_s": 78.468,
+      "speaker": "Devon",
+      "text": "52 of 91 domains had every required link we checked.",
+      "turn_id": "t17",
+      "timing_source": "estimated"
+    },
+    {
+      "index": 20,
+      "start_s": 78.508,
+      "end_s": 81.426,
+      "speaker": "Devon",
+      "text": "Privacy, contact, and freedom of information.",
+      "turn_id": "t17",
+      "timing_source": "estimated"
+    },
+    {
+      "index": 21,
+      "start_s": 81.731,
+      "end_s": 83.224,
+      "speaker": "Maya",
+      "text": "The basics are achievable.",
+      "turn_id": "t18",
+      "timing_source": "estimated"
+    },
+    {
+      "index": 22,
+      "start_s": 83.449,
+      "end_s": 87.599,
+      "speaker": "Devon",
+      "text": "Full evidence is linked, including every page we couldn't measure.",
+      "turn_id": "t19",
+      "timing_source": "estimated"
+    }
+  ]
+}

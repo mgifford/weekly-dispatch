@@ -1,0 +1,43 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Local state, caches and secrets
+.env
+.cache/
+var/
+data/cache/
+auditions/**/*.wav
+auditions/**/*.mp3
+auditions/**/*.m4a
+auditions/**/*.mp4
+auditions/**/*.jsonl
+node_modules/
+
+# Generated media (large, reproducible; keep JSON/Markdown in git)
+episodes/**/audio/*.wav
+episodes/**/audio/*.mp3
+episodes/**/audio/*.m4a
+episodes/**/video/*.mp4
+episodes/**/video/*.webm
+episodes/**/video/frames/
+episodes/**/scenes/*.png
+
+# Scratch
+build/
+dist/
+.DS_Store
+
+# Local audition artefacts (A/B audio and review state stay on this machine)
+auditions/*
+!auditions/.gitkeep
+
+# Playwright MCP scratch
+.playwright-mcp/
+episodes/**/video/*.jpg
+episodes/**/audio/**/*.wav
+episodes/**/audio/**/*.mp3
+episodes/**/video/ffmpeg.log

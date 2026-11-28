@@ -1,0 +1,33 @@
+[project]
+name = "weekly-dispatch"
+version = "0.1.0"
+description = "Audio-first, evidence-backed animated news production system"
+requires-python = ">=3.12"
+license = { text = "AGPL-3.0-or-later" }
+dependencies = ["imageio-ffmpeg>=0.6", "numpy>=1.26"]
+
+[project.optional-dependencies]
+# Local neural speech on Apple Silicon.
+kokoro = ["mlx-audio", "misaki[en]", "soundfile"]
+compare = ["edge-tts"]
+# Cloud speech adapters are all optional; none is required by the architecture.
+cloud = []
+dev = ["pytest", "jsonschema", "playwright"]
+
+[project.scripts]
+dispatch = "dispatch.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["dispatch*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q -m 'not browser and not integration'"
+markers = [
+  "integration: opt-in tests that need network, credentials or models",
+  "browser: tests that launch Playwright/Chromium",
+]

@@ -1,0 +1,101 @@
+1
+00:00:00,040 --> 00:00:06,950
+DEVON: 8 of the 99 most-visited government pages produced
+no usable scan results this week.
+
+2
+00:00:07,214 --> 00:00:08,668
+MAYA: Blank, as in broken?
+
+3
+00:00:08,986 --> 00:00:15,136
+DEVON: Blank as in unmeasured. The scanner didn't get a
+result, so we don't get to call it a pass or a
+fail.
+
+4
+00:00:15,492 --> 00:00:17,057
+MAYA: Fair. Which page?
+
+5
+00:00:17,278 --> 00:00:19,456
+DEVON: tools dot U S P S dot com.
+
+6
+00:00:19,496 --> 00:00:23,636
+DEVON: About 11 million page loads, and it failed all 7
+days.
+
+7
+00:00:23,999 --> 00:00:29,819
+MAYA: Imagine you're at a bus stop, trying to find out
+when your benefits arrive, and the signal is
+barely there.
+
+8
+00:00:30,105 --> 00:00:32,918
+DEVON: And the public report has nothing for that page.
+
+9
+00:00:32,958 --> 00:00:35,464
+DEVON: Not a pass, not a fail. A blank.
+
+10
+00:00:35,748 --> 00:00:40,658
+MAYA: That's what bothers me. Silence looks a lot like
+good news if you're not reading closely.
+
+11
+00:00:40,951 --> 00:00:47,731
+DEVON: About 21.4 percent of the page loads listed in the
+report were on pages that failed to scan.
+
+12
+00:00:47,994 --> 00:00:49,262
+MAYA: Why would a scan fail?
+
+13
+00:00:49,551 --> 00:00:52,751
+DEVON: Blocking, a rendering timeout, or a scanner
+problem.
+
+14
+00:00:52,791 --> 00:00:58,801
+DEVON: The same empty result day after day usually points
+at blocking or the scanner itself.
+
+15
+00:00:59,083 --> 00:01:01,213
+MAYA: And from outside, you can't tell which.
+
+16
+00:01:01,488 --> 00:01:07,490
+DEVON: Not from this evidence. So the honest label is
+unverified, not failing. So what now?
+
+17
+00:01:07,777 --> 00:01:11,540
+DEVON: Check it by hand. Fix the scanner before blaming
+the page.
+
+18
+00:01:11,796 --> 00:01:13,328
+MAYA: Give me something that works.
+
+19
+00:01:13,632 --> 00:01:18,468
+DEVON: 52 of 91 domains had every required link we
+checked.
+
+20
+00:01:18,508 --> 00:01:21,426
+DEVON: Privacy, contact, and freedom of information.
+
+21
+00:01:21,731 --> 00:01:23,224
+MAYA: The basics are achievable.
+
+22
+00:01:23,449 --> 00:01:27,599
+DEVON: Full evidence is linked, including every page we
+couldn't measure.

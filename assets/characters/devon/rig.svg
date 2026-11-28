@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 620" class="rig rig-devon" role="img" aria-labelledby="devon-title devon-desc">
+  <title id="devon-title">Devon, co-host of The Weekly Dispatch</title>
+  <desc id="devon-desc">Stylised editorial illustration of Devon: a man with short dark hair, a beard, glasses and a blue shirt, seated at the newsroom desk.</desc>
+
+  <g class="character" data-character="devon">
+    <g class="shadow" aria-hidden="true">
+      <ellipse cx="210" cy="590" rx="150" ry="22" fill="#000000" opacity="0.18"/>
+    </g>
+
+    <g class="torso">
+      <path d="M150 276 C118 292 96 316 88 352 C82 384 76 470 72 620 L348 620 C344 470 338 384 332 352 C324 316 302 292 270 276 Z" fill="#1d4ed8"/>
+      <path d="M170 276 L210 352 L250 276 C236 268 184 268 170 276 Z" fill="#f5f3ee"/>
+      <path d="M170 276 C182 302 196 328 210 352 C224 328 238 302 250 276 L236 270 C226 298 218 316 210 330 C202 316 194 298 184 270 Z" fill="#173a9e"/>
+      <path d="M190 380 L186 620" stroke="#173a9e" stroke-width="3" opacity="0.6"/>
+      <path d="M230 380 L234 620" stroke="#173a9e" stroke-width="3" opacity="0.6"/>
+      <path d="M196 400 C208 410 232 410 244 400" fill="none" stroke="#f2b705" stroke-width="3" opacity="0.9"/>
+      <path d="M96 372 C120 388 132 414 136 448" fill="none" stroke="#173a9e" stroke-width="4" opacity="0.6"/>
+      <path d="M324 372 C300 388 288 414 284 448" fill="none" stroke="#173a9e" stroke-width="4" opacity="0.6"/>
+    </g>
+
+    <g class="arms" aria-hidden="true">
+      <g class="arm-left">
+        <path d="M118 336 C84 352 72 414 78 470 L124 482 C118 430 126 382 150 356 Z" fill="#1e40af"/>
+        <g class="forearm-left">
+          <path d="M78 468 C80 506 96 532 126 540 L148 512 C128 500 118 480 120 462 Z" fill="#2453c9"/>
+          <g class="hand-left">
+            <path d="M124 536 C118 552 130 566 148 568 C166 570 180 560 180 546 C180 532 166 524 150 524 C140 524 130 528 124 536 Z" fill="#c68642"/>
+            <path d="M136 536 C142 530 154 530 160 536" fill="none" stroke="#9a632c" stroke-width="3" stroke-linecap="round"/>
+          </g>
+        </g>
+      </g>
+
+      <g class="arm-right">
+        <path d="M302 336 C336 352 348 414 342 470 L296 482 C302 430 294 382 270 356 Z" fill="#1e40af"/>
+        <g class="forearm-right">
+          <path d="M342 468 C340 506 324 532 294 540 L272 512 C292 500 302 480 300 462 Z" fill="#2453c9"/>
+          <g class="hand-right">
+            <path d="M296 536 C302 552 290 566 272 568 C254 570 240 560 240 546 C240 532 254 524 270 524 C280 524 290 528 296 536 Z" fill="#c68642"/>
+            <path d="M284 536 C278 530 266 530 260 536" fill="none" stroke="#9a632c" stroke-width="3" stroke-linecap="round"/>
+          </g>
+        </g>
+      </g>
+    </g>
+
+    <g class="head">
+      <g class="hair-back" aria-hidden="true">
+        <path d="M210 74 C152 74 118 116 120 176 C120 206 116 226 112 246 L308 246 C304 226 300 206 300 176 C302 116 268 74 210 74 Z" fill="#3b2a20"/>
+      </g>
+
+      <path class="neck" d="M186 246 L234 246 L238 292 C226 306 194 306 182 292 Z" fill="#9a632c"/>
+      <ellipse class="face" cx="210" cy="178" rx="74" ry="86" fill="#c68642"/>
+      <ellipse class="face-shadow" cx="210" cy="212" rx="54" ry="46" fill="#9a632c" opacity="0.28"/>
+
+      <g class="ears" aria-hidden="true">
+        <ellipse cx="138" cy="190" rx="13" ry="20" fill="#c68642"/>
+        <ellipse cx="282" cy="190" rx="13" ry="20" fill="#c68642"/>
+      </g>
+
+      <g class="beard" aria-hidden="true">
+        <path d="M150 200 C148 240 166 268 210 274 C254 268 272 240 270 200 C262 238 240 252 210 254 C180 252 158 238 150 200 Z" fill="#3b2a20"/>
+        <path d="M186 232 C196 238 224 238 234 232 C232 244 220 250 210 250 C200 250 188 244 186 232 Z" fill="#3b2a20"/>
+      </g>
+
+      <g class="eyes">
+        <g class="eye-left">
+          <ellipse cx="180" cy="172" rx="18" ry="12" fill="#fffdf8"/>
+          <g class="pupil-left">
+            <circle cx="181" cy="173" r="7.5" fill="#1d2a33"/>
+            <circle cx="184" cy="170" r="2.2" fill="#ffffff"/>
+          </g>
+          <path d="M163 166 C172 158 190 158 197 166" fill="none" stroke="#2a1d17" stroke-width="3.5" stroke-linecap="round"/>
+        </g>
+        <g class="eye-right">
+          <ellipse cx="240" cy="172" rx="18" ry="12" fill="#fffdf8"/>
+          <g class="pupil-right">
+            <circle cx="239" cy="173" r="7.5" fill="#1d2a33"/>
+            <circle cx="242" cy="170" r="2.2" fill="#ffffff"/>
+          </g>
+          <path d="M223 166 C230 158 248 158 257 166" fill="none" stroke="#2a1d17" stroke-width="3.5" stroke-linecap="round"/>
+        </g>
+      </g>
+
+      <g class="brows">
+        <path class="brow-left" d="M160 144 C172 134 192 134 201 142" fill="none" stroke="#2a1d17" stroke-width="6" stroke-linecap="round"/>
+        <path class="brow-right" d="M219 142 C228 134 248 134 260 144" fill="none" stroke="#2a1d17" stroke-width="6" stroke-linecap="round"/>
+      </g>
+
+      <g class="glasses" aria-hidden="true">
+        <rect x="152" y="156" width="56" height="34" rx="12" fill="none" stroke="#17242e" stroke-width="4"/>
+        <rect x="212" y="156" width="56" height="34" rx="12" fill="none" stroke="#17242e" stroke-width="4"/>
+        <path d="M208 170 L212 170" stroke="#17242e" stroke-width="4"/>
+        <path d="M152 168 L140 166" stroke="#17242e" stroke-width="4"/>
+        <path d="M268 168 L280 166" stroke="#17242e" stroke-width="4"/>
+      </g>
+
+      <path class="nose" d="M208 184 C204 196 202 204 210 206 C216 207 220 202 220 198" fill="none" stroke="#9a632c" stroke-width="3" stroke-linecap="round"/>
+
+      <g class="mouth">
+        <path class="mouth-shape" d="M192 224 Q210 232 228 224 Q210 228 192 224 Z" fill="#5b2a1c"/>
+      </g>
+
+      <g class="hair-front" aria-hidden="true">
+        <path d="M136 150 C132 108 160 80 210 78 C260 80 288 108 284 150 C270 122 246 108 210 108 C174 108 150 122 136 150 Z" fill="#3b2a20"/>
+        <path d="M284 150 C288 166 286 184 280 196 C284 176 280 160 272 152 Z" fill="#3b2a20"/>
+      </g>
+    </g>
+  </g>
+</svg>

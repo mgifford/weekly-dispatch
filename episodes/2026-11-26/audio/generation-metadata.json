@@ -1,0 +1,667 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-11-28T05:20:11Z",
+  "provider": "kokoro",
+  "model": "mlx-community/Kokoro-82M-4bit",
+  "generation_s": 0.058,
+  "cache_hits": 19,
+  "cache_misses": 0,
+  "cost_usd": 0.0,
+  "audio_duration_s": 87.729,
+  "publishable": true,
+  "turns": [
+    {
+      "id": "t01",
+      "speaker": "devon",
+      "voice": "am_michael",
+      "text": "8 of the 99 most-visited government pages produced no usable scan results this week.",
+      "start_s": 0.02,
+      "end_s": 6.83,
+      "gap_before_s": 0.0,
+      "cached": true,
+      "provider": "kokoro",
+      "model": "mlx-community/Kokoro-82M-4bit",
+      "timing_source": "estimated",
+      "parameters": {
+        "speed": 1.0,
+        "pronunciations": {
+          "508": "five oh eight",
+          "WCAG 2.2": "W C A G two point two",
+          "Section 508": "Section five oh eight",
+          "USWDS": "U S W D S",
+          "CSM": "C S M",
+          "DAP": "Dap",
+          "FOIA": "Foyuh"
+        },
+        "pronunciation_mode": "respell",
+        "sentence_chunking": true,
+        "sentence_gap_s": 0.12,
+        "voice_grade": "C+"
+      }
+    },
+    {
+      "id": "t02",
+      "speaker": "maya",
+      "voice": "af_heart",
+      "text": "Blank, as in broken?",
+      "start_s": 7.214,
+      "end_s": 8.514,
+      "gap_before_s": 0.384,
+      "cached": true,
+      "provider": "kokoro",
+      "model": "mlx-community/Kokoro-82M-4bit",
+      "timing_source": "estimated",
+      "parameters": {
+        "speed": 1.0,
+        "pronunciations": {
+          "508": "five oh eight",
+          "WCAG 2.2": "W C A G two point two",
+          "Section 508": "Section five oh eight",
+          "USWDS": "U S W D S",
+          "CSM": "C S M",
+          "DAP": "Dap",
+          "FOIA": "Foyuh"
+        },
+        "pronunciation_mode": "respell",
+        "sentence_chunking": true,
+        "sentence_gap_s": 0.12,
+        "voice_grade": "A"
+      }
+    },
+    {
+      "id": "t03",
+      "speaker": "devon",
+      "voice": "am_michael",
+      "text": "Blank as in unmeasured. The scanner didn't get a result, so we don't get to call it a pass or a fail.",
+      "start_s": 8.986,
+      "end_s": 15.016,
+      "gap_before_s": 0.472,
+      "cached": true,
+      "provider": "kokoro",
+      "model": "mlx-community/Kokoro-82M-4bit",
+      "timing_source": "estimated",
+      "parameters": {
+        "speed": 1.0,
+        "pronunciations": {
+          "508": "five oh eight",
+          "WCAG 2.2": "W C A G two point two",
+          "Section 508": "Section five oh eight",
+          "USWDS": "U S W D S",
+          "CSM": "C S M",
+          "DAP": "Dap",
+          "FOIA": "Foyuh"
+        },
+        "pronunciation_mode": "respell",
+        "sentence_chunking": true,
+        "sentence_gap_s": 0.12,
+        "voice_grade": "C+"
+      }
+    },
+    {
+      "id": "t04",
+      "speaker": "maya",
+      "voice": "af_heart",
+      "text": "Fair. Which page?",
+      "start_s": 15.492,
+      "end_s": 16.892,
+      "gap_before_s": 0.476,
+      "cached": true,
+      "provider": "kokoro",
+      "model": "mlx-community/Kokoro-82M-4bit",
+      "timing_source": "estimated",
+      "parameters": {
+        "speed": 1.0,
+        "pronunciations": {
+          "508": "five oh eight",
+          "WCAG 2.2": "W C A G two point two",
+          "Section 508": "Section five oh eight",
+          "USWDS": "U S W D S",
+          "CSM": "C S M",
+          "DAP": "Dap",
+          "FOIA": "Foyuh"
+        },
+        "pronunciation_mode": "respell",
+        "sentence_chunking": true,
+        "sentence_gap_s": 0.12,
+        "voice_grade": "A"
+      }
+    },
+    {
+      "id": "t05",
+      "speaker": "devon",
+      "voice": "am_michael",
+      "text": "tools dot U S P S dot com. About 11 million page loads, and it failed all 7 days.",
+      "start_s": 17.276,
+      "end_s": 23.516,
+      "gap_before_s": 0.384,
+      "cached": true,
+      "provider": "kokoro",
+      "model": "mlx-community/Kokoro-82M-4bit",
+      "timing_source": "estimated",
+      "parameters": {
+        "speed": 1.0,
+        "pronunciations": {
+          "508": "five oh eight",
+          "WCAG 2.2": "W C A G two point two",
+          "Section 508": "Section five oh eight",
+          "USWDS": "U S W D S",
+          "CSM": "C S M",
+          "DAP": "Dap",
+          "FOIA": "Foyuh"
+        },
+        "pronunciation_mode": "respell",
+        "sentence_chunking": true,
+        "sentence_gap_s": 0.12,
+        "voice_grade": "C+"
+      }
+    },
+    {
+      "id": "t06",
+      "speaker": "maya",
+      "voice": "af_heart",
+      "text": "Imagine you're at a bus stop, trying to find out when your benefits arrive, and the signal is barely there.",
+      "start_s": 23.979,
+      "end_s": 29.699,
+      "gap_before_s": 0.463,
+      "cached": true,
+      "provider": "kokoro",
+      "model": "mlx-community/Kokoro-82M-4bit",
+      "timing_source": "estimated",
+      "parameters": {
+        "speed": 1.0,
+        "pronunciations": {
+          "508": "five oh eight",
+          "WCAG 2.2": "W C A G two point two",
+          "Section 508": "Section five oh eight",
+          "USWDS": "U S W D S",
+          "CSM": "C S M",
+          "DAP": "Dap",
+          "FOIA": "Foyuh"
+        },
+        "pronunciation_mode": "respell",
+        "sentence_chunking": true,
+        "sentence_gap_s": 0.12,
+        "voice_grade": "A"
+      }
+    },
+    {
+      "id": "t07",
+      "speaker": "devon",
+      "voice": "am_michael",
+      "text": "And the public report has nothing for that page. Not a pass, not a fail. A blank.",
+      "start_s": 30.09,
+      "end_s": 35.3,
+      "gap_before_s": 0.391,
+      "cached": true,
+      "provider": "kokoro",
+      "model": "mlx-community/Kokoro-82M-4bit",
+      "timing_source": "estimated",
+      "parameters": {
+        "speed": 1.0,
+        "pronunciations": {
+          "508": "five oh eight",
+          "WCAG 2.2": "W C A G two point two",
+          "Section 508": "Section five oh eight",
+          "USWDS": "U S W D S",
+          "CSM": "C S M",
+          "DAP": "Dap",
+          "FOIA": "Foyuh"
+        },
+        "pronunciation_mode": "respell",
+        "sentence_chunking": true,
+        "sentence_gap_s": 0.12,
+        "voice_grade": "C+"
+      }
+    },
+    {
+      "id": "t08",
+      "speaker": "maya",
+      "voice": "af_heart",
+      "text": "That's what bothers me. Silence looks a lot like good news if you're not reading closely.",
+      "start_s": 35.748,
+      "end_s": 40.538,
+      "gap_before_s": 0.448,
+      "cached": true,
+      "provider": "kokoro",
+      "model": "mlx-community/Kokoro-82M-4bit",
+      "timing_source": "estimated",
+      "parameters": {
+        "speed": 1.0,
+        "pronunciations": {
+          "508": "five oh eight",
+          "WCAG 2.2": "W C A G two point two",
+          "Section 508": "Section five oh eight",
+          "USWDS": "U S W D S",
+          "CSM": "C S M",
+          "DAP": "Dap",
+          "FOIA": "Foyuh"
+        },
+        "pronunciation_mode": "respell",
+        "sentence_chunking": true,
+        "sentence_gap_s": 0.12,
+        "voice_grade": "A"
+      }
+    },
+    {
+      "id": "t09",
+      "speaker": "devon",
+      "voice": "am_michael",
+      "text": "About 21.4 percent of the page loads listed in the report were on pages that failed to scan.",
+      "start_s": 40.931,
+      "end_s": 47.611,
+      "gap_before_s": 0.393,
+      "cached": true,
+      "provider": "kokoro",
+      "model": "mlx-community/Kokoro-82M-4bit",
+      "timing_source": "estimated",
+      "parameters": {
+        "speed": 1.0,
+        "pronunciations": {
+          "508": "five oh eight",
+          "WCAG 2.2": "W C A G two point two",
+          "Section 508": "Section five oh eight",
+          "USWDS": "U S W D S",
+          "CSM": "C S M",
+          "DAP": "Dap",
+          "FOIA": "Foyuh"
+        },
+        "pronunciation_mode": "respell",
+        "sentence_chunking": true,
+        "sentence_gap_s": 0.12,
+        "voice_grade": "C+"
+      }
+    },
+    {
+      "id": "t10",
+      "speaker": "maya",
+      "voice": "af_heart",
+      "text": "Why would a scan fail?",
+      "start_s": 47.994,
+      "end_s": 49.104,
+      "gap_before_s": 0.383,
+      "cached": true,
+      "provider": "kokoro",
+      "model": "mlx-community/Kokoro-82M-4bit",
+      "timing_source": "estimated",
+      "parameters": {
+        "speed": 1.0,
+        "pronunciations": {
+          "508": "five oh eight",
+          "WCAG 2.2": "W C A G two point two",
+          "Section 508": "Section five oh eight",
+          "USWDS": "U S W D S",
+          "CSM": "C S M",
+          "DAP": "Dap",
+          "FOIA": "Foyuh"
+        },
+        "pronunciation_mode": "respell",
+        "sentence_chunking": true,
+        "sentence_gap_s": 0.12,
+        "voice_grade": "A"
+      }
+    },
+    {
+      "id": "t11",
+      "speaker": "devon",
+      "voice": "am_michael",
+      "text": "Blocking, a rendering timeout, or a scanner problem. The same empty result day after day usually points at blocking or the scanner itself.",
+      "start_s": 49.531,
+      "end_s": 58.681,
+      "gap_before_s": 0.427,
+      "cached": true,
+      "provider": "kokoro",
+      "model": "mlx-community/Kokoro-82M-4bit",
+      "timing_source": "estimated",
+      "parameters": {
+        "speed": 1.0,
+        "pronunciations": {
+          "508": "five oh eight",
+          "WCAG 2.2": "W C A G two point two",
+          "Section 508": "Section five oh eight",
+          "USWDS": "U S W D S",
+          "CSM": "C S M",
+          "DAP": "Dap",
+          "FOIA": "Foyuh"
+        },
+        "pronunciation_mode": "respell",
+        "sentence_chunking": true,
+        "sentence_gap_s": 0.12,
+        "voice_grade": "C+"
+      }
+    },
+    {
+      "id": "t12",
+      "speaker": "maya",
+      "voice": "af_heart",
+      "text": "And from outside, you can't tell which.",
+      "start_s": 59.083,
+      "end_s": 61.073,
+      "gap_before_s": 0.402,
+      "cached": true,
+      "provider": "kokoro",
+      "model": "mlx-community/Kokoro-82M-4bit",
+      "timing_source": "estimated",
+      "parameters": {
+        "speed": 1.0,
+        "pronunciations": {
+          "508": "five oh eight",
+          "WCAG 2.2": "W C A G two point two",
+          "Section 508": "Section five oh eight",
+          "USWDS": "U S W D S",
+          "CSM": "C S M",
+          "DAP": "Dap",
+          "FOIA": "Foyuh"
+        },
+        "pronunciation_mode": "respell",
+        "sentence_chunking": true,
+        "sentence_gap_s": 0.12,
+        "voice_grade": "A"
+      }
+    },
+    {
+      "id": "t13",
+      "speaker": "devon",
+      "voice": "am_michael",
+      "text": "Not from this evidence. So the honest label is unverified, not failing.",
+      "start_s": 61.488,
+      "end_s": 66.078,
+      "gap_before_s": 0.415,
+      "cached": true,
+      "provider": "kokoro",
+      "model": "mlx-community/Kokoro-82M-4bit",
+      "timing_source": "estimated",
+      "parameters": {
+        "speed": 1.0,
+        "pronunciations": {
+          "508": "five oh eight",
+          "WCAG 2.2": "W C A G two point two",
+          "Section 508": "Section five oh eight",
+          "USWDS": "U S W D S",
+          "CSM": "C S M",
+          "DAP": "Dap",
+          "FOIA": "Foyuh"
+        },
+        "pronunciation_mode": "respell",
+        "sentence_chunking": true,
+        "sentence_gap_s": 0.12,
+        "voice_grade": "C+"
+      }
+    },
+    {
+      "id": "t14",
+      "speaker": "maya",
+      "voice": "af_heart",
+      "text": "So what now?",
+      "start_s": 66.536,
+      "end_s": 67.326,
+      "gap_before_s": 0.458,
+      "cached": true,
+      "provider": "kokoro",
+      "model": "mlx-community/Kokoro-82M-4bit",
+      "timing_source": "estimated",
+      "parameters": {
+        "speed": 1.0,
+        "pronunciations": {
+          "508": "five oh eight",
+          "WCAG 2.2": "W C A G two point two",
+          "Section 508": "Section five oh eight",
+          "USWDS": "U S W D S",
+          "CSM": "C S M",
+          "DAP": "Dap",
+          "FOIA": "Foyuh"
+        },
+        "pronunciation_mode": "respell",
+        "sentence_chunking": true,
+        "sentence_gap_s": 0.12,
+        "voice_grade": "A"
+      }
+    },
+    {
+      "id": "t15",
+      "speaker": "devon",
+      "voice": "am_michael",
+      "text": "Check it by hand. Fix the scanner before blaming the page.",
+      "start_s": 67.777,
+      "end_s": 71.407,
+      "gap_before_s": 0.451,
+      "cached": true,
+      "provider": "kokoro",
+      "model": "mlx-community/Kokoro-82M-4bit",
+      "timing_source": "estimated",
+      "parameters": {
+        "speed": 1.0,
+        "pronunciations": {
+          "508": "five oh eight",
+          "WCAG 2.2": "W C A G two point two",
+          "Section 508": "Section five oh eight",
+          "USWDS": "U S W D S",
+          "CSM": "C S M",
+          "DAP": "Dap",
+          "FOIA": "Foyuh"
+        },
+        "pronunciation_mode": "respell",
+        "sentence_chunking": true,
+        "sentence_gap_s": 0.12,
+        "voice_grade": "C+"
+      }
+    },
+    {
+      "id": "t16",
+      "speaker": "maya",
+      "voice": "af_heart",
+      "text": "Give me something that works.",
+      "start_s": 71.796,
+      "end_s": 73.176,
+      "gap_before_s": 0.389,
+      "cached": true,
+      "provider": "kokoro",
+      "model": "mlx-community/Kokoro-82M-4bit",
+      "timing_source": "estimated",
+      "parameters": {
+        "speed": 1.0,
+        "pronunciations": {
+          "508": "five oh eight",
+          "WCAG 2.2": "W C A G two point two",
+          "Section 508": "Section five oh eight",
+          "USWDS": "U S W D S",
+          "CSM": "C S M",
+          "DAP": "Dap",
+          "FOIA": "Foyuh"
+        },
+        "pronunciation_mode": "respell",
+        "sentence_chunking": true,
+        "sentence_gap_s": 0.12,
+        "voice_grade": "A"
+      }
+    },
+    {
+      "id": "t17",
+      "speaker": "devon",
+      "voice": "am_michael",
+      "text": "52 of 91 domains had every required link we checked. Privacy, contact, and freedom of information.",
+      "start_s": 73.612,
+      "end_s": 81.302,
+      "gap_before_s": 0.436,
+      "cached": true,
+      "provider": "kokoro",
+      "model": "mlx-community/Kokoro-82M-4bit",
+      "timing_source": "estimated",
+      "parameters": {
+        "speed": 1.0,
+        "pronunciations": {
+          "508": "five oh eight",
+          "WCAG 2.2": "W C A G two point two",
+          "Section 508": "Section five oh eight",
+          "USWDS": "U S W D S",
+          "CSM": "C S M",
+          "DAP": "Dap",
+          "FOIA": "Foyuh"
+        },
+        "pronunciation_mode": "respell",
+        "sentence_chunking": true,
+        "sentence_gap_s": 0.12,
+        "voice_grade": "C+"
+      }
+    },
+    {
+      "id": "t18",
+      "speaker": "maya",
+      "voice": "af_heart",
+      "text": "The basics are achievable.",
+      "start_s": 81.731,
+      "end_s": 83.071,
+      "gap_before_s": 0.429,
+      "cached": true,
+      "provider": "kokoro",
+      "model": "mlx-community/Kokoro-82M-4bit",
+      "timing_source": "estimated",
+      "parameters": {
+        "speed": 1.0,
+        "pronunciations": {
+          "508": "five oh eight",
+          "WCAG 2.2": "W C A G two point two",
+          "Section 508": "Section five oh eight",
+          "USWDS": "U S W D S",
+          "CSM": "C S M",
+          "DAP": "Dap",
+          "FOIA": "Foyuh"
+        },
+        "pronunciation_mode": "respell",
+        "sentence_chunking": true,
+        "sentence_gap_s": 0.12,
+        "voice_grade": "A"
+      }
+    },
+    {
+      "id": "t19",
+      "speaker": "devon",
+      "voice": "am_michael",
+      "text": "Full evidence is linked, including every page we couldn't measure.",
+      "start_s": 83.429,
+      "end_s": 87.479,
+      "gap_before_s": 0.358,
+      "cached": true,
+      "provider": "kokoro",
+      "model": "mlx-community/Kokoro-82M-4bit",
+      "timing_source": "estimated",
+      "parameters": {
+        "speed": 1.0,
+        "pronunciations": {
+          "508": "five oh eight",
+          "WCAG 2.2": "W C A G two point two",
+          "Section 508": "Section five oh eight",
+          "USWDS": "U S W D S",
+          "CSM": "C S M",
+          "DAP": "Dap",
+          "FOIA": "Foyuh"
+        },
+        "pronunciation_mode": "respell",
+        "sentence_chunking": true,
+        "sentence_gap_s": 0.12,
+        "voice_grade": "C+"
+      }
+    }
+  ],
+  "resources": [
+    {
+      "wall_s": 0.0,
+      "measured": true,
+      "cache_hit": true
+    },
+    {
+      "wall_s": 0.0,
+      "measured": true,
+      "cache_hit": true
+    },
+    {
+      "wall_s": 0.0,
+      "measured": true,
+      "cache_hit": true
+    },
+    {
+      "wall_s": 0.0,
+      "measured": true,
+      "cache_hit": true
+    },
+    {
+      "wall_s": 0.0,
+      "measured": true,
+      "cache_hit": true
+    },
+    {
+      "wall_s": 0.0,
+      "measured": true,
+      "cache_hit": true
+    },
+    {
+      "wall_s": 0.0,
+      "measured": true,
+      "cache_hit": true
+    },
+    {
+      "wall_s": 0.0,
+      "measured": true,
+      "cache_hit": true
+    },
+    {
+      "wall_s": 0.0,
+      "measured": true,
+      "cache_hit": true
+    },
+    {
+      "wall_s": 0.0,
+      "measured": true,
+      "cache_hit": true
+    },
+    {
+      "wall_s": 0.0,
+      "measured": true,
+      "cache_hit": true
+    },
+    {
+      "wall_s": 0.0,
+      "measured": true,
+      "cache_hit": true
+    },
+    {
+      "wall_s": 0.0,
+      "measured": true,
+      "cache_hit": true
+    },
+    {
+      "wall_s": 0.0,
+      "measured": true,
+      "cache_hit": true
+    },
+    {
+      "wall_s": 0.0,
+      "measured": true,
+      "cache_hit": true
+    },
+    {
+      "wall_s": 0.0,
+      "measured": true,
+      "cache_hit": true
+    },
+    {
+      "wall_s": 0.0,
+      "measured": true,
+      "cache_hit": true
+    },
+    {
+      "wall_s": 0.0,
+      "measured": true,
+      "cache_hit": true
+    },
+    {
+      "wall_s": 0.0,
+      "measured": true,
+      "cache_hit": true
+    }
+  ],
+  "warnings": [
+    "Word timings are estimated from sentence boundaries, not aligned."
+  ],
+  "deterministic": true,
+  "episode_id": "weekly-dispatch-2026-11-26"
+}

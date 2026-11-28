@@ -1,0 +1,31 @@
+{
+  "id": "full-90s",
+  "title": "Complete 90-second audition episode",
+  "description": "Demonstration dialogue using realistic but clearly labelled demonstration data. Used to judge pacing and listening fatigue across a full episode.",
+  "demo": true,
+  "target_duration_s": 90,
+  "tags": ["full-episode", "pacing", "conversation"],
+  "turns": [
+    {"id": "t01", "speaker": "maya", "text": "This week, the most popular government website in the country couldn't be measured at all."},
+    {"id": "t02", "speaker": "devon", "text": "Not the page itself. Our scan. It timed out."},
+    {"id": "t03", "speaker": "maya", "text": "Which is a very different sentence."},
+    {"id": "t04", "speaker": "devon", "text": "It is. And it matters, because eight of the ninety-nine pages in this week's report produced no usable results."},
+    {"id": "t05", "speaker": "maya", "text": "So what do we actually know?"},
+    {"id": "t06", "speaker": "devon", "text": "We know ninety-one pages were measured. We know those pages produced one hundred and ninety-seven automated accessibility findings."},
+    {"id": "t07", "speaker": "maya", "text": "And we know an automated finding is not the same as a person being blocked."},
+    {"id": "t08", "speaker": "devon", "text": "Correct. It's a signal. It tells you where to look, not what a person experienced."},
+    {"id": "t09", "speaker": "maya", "text": "Imagine you're at a bus stop, trying to find out when your benefits arrive. You have one bar of signal."},
+    {"id": "t10", "speaker": "devon", "text": "And the page asks you to download two megabytes before it shows you a phone number."},
+    {"id": "t11", "speaker": "maya", "text": "That's the part I care about. The answer exists. It's just buried."},
+    {"id": "t12", "speaker": "devon", "text": "The report's median is around two point one megabytes. Their benchmark is one point six."},
+    {"id": "t13", "speaker": "maya", "text": "So it's not catastrophic. It's just heavier than it needs to be."},
+    {"id": "t14", "speaker": "devon", "text": "And that weight is paid by people with the worst connections and the oldest devices."},
+    {"id": "t15", "speaker": "maya", "text": "What would actually help?"},
+    {"id": "t16", "speaker": "devon", "text": "Fewer scripts on the critical path. Compress images. Don't ship a framework to render a phone number."},
+    {"id": "t17", "speaker": "maya", "text": "And a bright spot?"},
+    {"id": "t18", "speaker": "devon", "text": "Fifty-two of the ninety-one domains had every required link we checked. That's fifty-seven percent."},
+    {"id": "t19", "speaker": "maya", "text": "Not perfect. But a reminder that the basics are achievable."},
+    {"id": "t20", "speaker": "devon", "text": "The full evidence is linked below. Including the pages we couldn't measure."}
+  ],
+  "disclosure": "Demonstration script. Any numeric example is illustrative unless traceable to evidence.json for a real reporting window."
+}

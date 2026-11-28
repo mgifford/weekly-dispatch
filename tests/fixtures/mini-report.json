@@ -1,0 +1,84 @@
+{
+  "run_date": "2026-11-26",
+  "run_id": "run-test",
+  "scan_mode": "live",
+  "url_limit": 3,
+  "report_status": "partial",
+  "url_counts": {"processed": 3, "succeeded": 2, "failed": 1, "excluded": 0},
+  "aggregate_scores": {"performance": 50.0, "accessibility": 90.0, "best_practices": 80.0, "seo": 85.0, "pwa": 0},
+  "fpc_exclusion": {"total_page_loads": 900000},
+  "performance_impact": {
+    "benchmark_lcp_ms": 2500, "benchmark_page_weight_bytes": 1600000,
+    "url_count_with_timing": 2, "url_count_with_weight": 2,
+    "total_extra_gigabytes": 12.5, "total_extra_bytes": 12500000000
+  },
+  "top_urls": [
+    {
+      "url": "https://example.gov/benefits",
+      "page_load_count": 700000,
+      "scan_status": "success",
+      "failure_reason": null,
+      "findings_count": 2,
+      "severe_findings_count": 1,
+      "lighthouse_scores": {"performance": 40, "accessibility": 88, "best_practices": 80, "seo": 90, "pwa": 0},
+      "axe_findings": [
+        {"id": "target-size", "title": "Target size", "impact": "serious", "items": [
+          {"selector": "button", "snippet": "<button>", "node_label": "Apply", "explanation": "too small"}
+        ]},
+        {"id": "link-name", "title": "Links must have discernible text", "impact": "serious", "items": [
+          {"selector": "a", "snippet": "<a>", "node_label": "", "explanation": "no text"}
+        ]}
+      ],
+      "readability_metrics": {"word_count": 120, "char_count": 900, "words_per_mb": 60},
+      "webpagetest_metrics": {"total_bytes": null}
+    },
+    {
+      "url": "https://example.gov/health",
+      "page_load_count": 200000,
+      "scan_status": "success",
+      "failure_reason": null,
+      "findings_count": 1,
+      "severe_findings_count": 0,
+      "lighthouse_scores": {"performance": 70, "accessibility": 95, "best_practices": 90, "seo": 95, "pwa": 0},
+      "axe_findings": [
+        {"id": "target-size", "title": "Target size", "impact": "serious", "items": [
+          {"selector": "button", "snippet": "<button>", "node_label": "Go", "explanation": "too small"},
+          {"selector": "a", "snippet": "<a>", "node_label": "More", "explanation": "too small"}
+        ]}
+      ],
+      "readability_metrics": {"word_count": 300, "char_count": 2000, "words_per_mb": 250},
+      "webpagetest_metrics": {"total_bytes": null}
+    },
+    {
+      "url": "https://example.gov/top",
+      "page_load_count": 1000000,
+      "scan_status": "failed",
+      "failure_reason": "all_scores_zero",
+      "findings_count": 0,
+      "severe_findings_count": 0,
+      "lighthouse_scores": null,
+      "axe_findings": [],
+      "readability_metrics": null,
+      "webpagetest_metrics": {"total_bytes": null}
+    }
+  ],
+  "tech_summary": {
+    "uswds_count": 2,
+    "total_scanned": 2,
+    "cms_counts": {},
+    "required_links_summary": {
+      "domains_checked": 2,
+      "fully_compliant_domains": 1,
+      "fully_compliant_rate_percent": 50,
+      "by_type": {"privacy": {"domains_with_link": 1, "rate_percent": 50}}
+    },
+    "accessibility_statement_summary": {
+      "domains_checked": 2, "domains_with_statement": 1, "statement_rate_percent": 50
+    }
+  },
+  "readability_summary": {
+    "url_count_with_metrics": 2, "url_count_low_density": 1,
+    "mean_word_count": 210, "mean_words_per_mb": 155
+  },
+  "scanner_notes": []
+}

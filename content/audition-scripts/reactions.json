@@ -1,0 +1,19 @@
+{
+  "id": "reactions",
+  "title": "Questions, reactions and interruptions",
+  "description": "Short conversational turns with reactions, challenges and overlapping energy, without a rigid alternation pattern.",
+  "demo": true,
+  "target_duration_s": 30,
+  "tags": ["conversation", "questions", "reactions"],
+  "turns": [
+    {"id": "t01", "speaker": "maya", "text": "Hang on. If the scan failed, do we know the page is bad?"},
+    {"id": "t02", "speaker": "devon", "text": "No. We know we couldn't measure it. That's different."},
+    {"id": "t03", "speaker": "maya", "text": "Good. Because I've seen reports where a timeout turns into a headline."},
+    {"id": "t04", "speaker": "devon", "text": "That's exactly the trap."},
+    {"id": "t05", "speaker": "maya", "text": "So what can we say?"},
+    {"id": "t06", "speaker": "devon", "text": "We can say eight pages produced no usable results. We can't say those pages are inaccessible."},
+    {"id": "t07", "speaker": "maya", "text": "Okay. That's a much more honest sentence."},
+    {"id": "t08", "speaker": "devon", "text": "And less fun. Sorry."},
+    {"id": "t09", "speaker": "maya", "text": "I'll survive."}
+  ]
+}

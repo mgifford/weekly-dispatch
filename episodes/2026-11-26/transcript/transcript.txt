@@ -1,0 +1,44 @@
+The Weekly Dispatch — 2026-11-26
+================================
+
+This week's busiest page failed to scan. The honest story is not that it is broken, but that the public evidence cannot say whether it is.
+
+Disclosure: the presenters in this episode are animated characters. Their voices are synthetic unless stated otherwise.
+
+[00:00:00] Devon: 8 of the 99 most-visited government pages produced no usable scan results this week.
+[00:00:07] Maya: Blank, as in broken?
+[00:00:08] Devon: Blank as in unmeasured. The scanner didn't get a result, so we don't get to call it a pass or a fail.
+[00:00:15] Maya: Fair. Which page?
+[00:00:17] Devon: tools dot U S P S dot com. About 11 million page loads, and it failed all 7 days.
+[00:00:23] Maya: Imagine you're at a bus stop, trying to find out when your benefits arrive, and the signal is barely there.
+[00:00:30] Devon: And the public report has nothing for that page. Not a pass, not a fail. A blank.
+[00:00:35] Maya: That's what bothers me. Silence looks a lot like good news if you're not reading closely.
+[00:00:40] Devon: About 21.4 percent of the page loads listed in the report were on pages that failed to scan.
+[00:00:47] Maya: Why would a scan fail?
+[00:00:49] Devon: Blocking, a rendering timeout, or a scanner problem. The same empty result day after day usually points at blocking or the scanner itself.
+[00:00:59] Maya: And from outside, you can't tell which.
+[00:01:01] Devon: Not from this evidence. So the honest label is unverified, not failing.
+[00:01:06] Maya: So what now?
+[00:01:07] Devon: Check it by hand. Fix the scanner before blaming the page.
+[00:01:11] Maya: Give me something that works.
+[00:01:13] Devon: 52 of 91 domains had every required link we checked. Privacy, contact, and freedom of information.
+[00:01:21] Maya: The basics are achievable.
+[00:01:23] Devon: Full evidence is linked, including every page we couldn't measure.
+
+Sources
+- Daily DAP report 2026-11-20: https://mgifford.github.io/daily-dap/docs/reports/daily/2026-11-20/report.json
+- Daily DAP report 2026-11-21: https://mgifford.github.io/daily-dap/docs/reports/daily/2026-11-21/report.json
+- Daily DAP report 2026-11-22: https://mgifford.github.io/daily-dap/docs/reports/daily/2026-11-22/report.json
+- Daily DAP report 2026-11-23: https://mgifford.github.io/daily-dap/docs/reports/daily/2026-11-23/report.json
+- Daily DAP report 2026-11-24: https://mgifford.github.io/daily-dap/docs/reports/daily/2026-11-24/report.json
+- Daily DAP report 2026-11-25: https://mgifford.github.io/daily-dap/docs/reports/daily/2026-11-25/report.json
+- Daily DAP report 2026-11-26: https://mgifford.github.io/daily-dap/docs/reports/daily/2026-11-26/report.json
+- https://mgifford.github.io/daily-dap/docs/reports/daily/2026-11-26/report.json: https://mgifford.github.io/daily-dap/docs/reports/daily/2026-11-26/report.json
+- Failed scan record: https://usgs.gov: https://usgs.gov
+- Failed scan record: https://fsis.usda.gov: https://fsis.usda.gov
+- Failed scan record: https://tools.usps.com: https://tools.usps.com
+- Failed scan record: https://army.mil: https://army.mil
+- Failed scan record: https://af.mil: https://af.mil
+- Failed scan record: https://earthquake.usgs.gov: https://earthquake.usgs.gov
+- Failed scan record: https://justice.gov: https://justice.gov
+- Failed scan record: https://accessdata.fda.gov: https://accessdata.fda.gov

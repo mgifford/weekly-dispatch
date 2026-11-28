@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "id": "maya",
+  "display_name": "Maya",
+  "pronouns": "she/her",
+  "role": "Public impact and storyline",
+  "bio": "Maya follows the resident, not the rule. She asks what a measurement means for someone trying to use a public service, and she is comfortable pushing back when a technical claim outruns the evidence.",
+  "editorial_focus": [
+    "Residents and service users",
+    "People with disabilities",
+    "Mobile users and people with limited bandwidth",
+    "Public trust and practical consequences",
+    "Why a technical finding matters outside the dashboard"
+  ],
+  "speaking_style": {
+    "register": "warm, clear, conversational",
+    "sentence_length": "mostly short, with occasional longer set-ups",
+    "habits": ["asks the practical question", "names the concrete scenario", "challenges overreach"],
+    "avoid": ["sentimentality", "speaking for disabled people", "false awe", "corporate optimism"]
+  },
+  "voice_mappings": {
+    "kokoro": {"voice": "af_heart", "speed": 1.0, "style": null, "grade": "A"},
+    "edge": {"voice": "en-US-AvaMultilingualNeural", "speed": 1.0, "style": null},
+    "openai": {"voice": "nova", "speed": 1.0, "style": null},
+    "elevenlabs": {"voice": null, "speed": 1.0, "style": null},
+    "azure": {"voice": "en-US-AvaMultilingualNeural", "speed": 1.0, "style": null}
+  },
+  "kokoro_alternates": ["af_bella", "af_nicole", "bf_emma"],
+  "pronunciation_overrides": {},
+  "visual": {
+    "rig": "assets/characters/maya/rig.svg",
+    "palette": {"primary": "#c2410c", "secondary": "#0f766e", "hair": "#2b1b17", "skin": "#8d5524"},
+    "default_pose": "listening",
+    "gestures": ["open_palm_explain", "point_at_chart", "hand_to_chest", "small_shrug"]
+  },
+  "licensing": {
+    "character": "Original artwork for The Weekly Dispatch, CC BY-SA 4.0",
+    "voice_mapping": "Provider-specific; verify each engine's voice licence before publication.",
+    "provenance": "Created for this project. Not modelled on any identifiable person."
+  },
+  "version": "1.0.0",
+  "updated": "2026-11-27"
+}

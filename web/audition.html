@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Speech audition lab — The Weekly Dispatch</title>
+  <meta name="description" content="Generate, compare and rate two-host speech auditions for The Weekly Dispatch. Local-only, accessible review.">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <p class="eyebrow">The Weekly Dispatch</p>
+    <h1>Speech audition lab</h1>
+    <p class="lede">
+      Audio is a release requirement. Generate the same script with different engines and
+      voices, listen blind, and rate what you hear. Automated measurements are shown
+      separately from human judgements.
+    </p>
+    <nav class="primary" aria-label="Sections">
+      <ul>
+        <li><a href="#create-heading">Create an audition</a></li>
+        <li><a href="#auditions-heading">Auditions</a></li>
+        <li><a href="/dashboard">Episode dashboard</a></li>
+        <li><a href="/api/export?format=csv">Export ratings (CSV)</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="panel" aria-labelledby="create-heading">
+      <h2 id="create-heading">Create an audition</h2>
+      <form id="audition-form">
+        <div class="field">
+          <label for="script">Script</label>
+          <select id="script" name="script" required aria-describedby="script-help"></select>
+          <p class="hint" id="script-help">Standard audition scripts live in content/audition-scripts.</p>
+        </div>
+
+        <div class="field">
+          <label for="provider">Speech engine</label>
+          <select id="provider" name="provider" required aria-describedby="provider-help"></select>
+          <p class="hint" id="provider-help">Unavailable engines are disabled and explain why.</p>
+        </div>
+
+        <fieldset class="field" style="border:0;padding:0;">
+          <legend class="label">Voices</legend>
+          <div class="field">
+            <label for="voice-maya">Maya</label>
+            <select id="voice-maya" name="voice-maya"></select>
+          </div>
+          <div class="field">
+            <label for="voice-devon">Devon</label>
+            <select id="voice-devon" name="voice-devon"></select>
+          </div>
+        </fieldset>
+
+        <div class="field">
+          <label for="speed">Speaking rate <output id="speed-out" for="speed">1.00×</output></label>
+          <input type="range" id="speed" name="speed" min="0.8" max="1.2" step="0.01" value="1">
+          <p class="hint">1.00× is the reference. Small changes matter: 0.95× or 1.05× can fix pacing.</p>
+        </div>
+
+        <div class="check">
+          <input type="checkbox" id="blind" name="blind">
+          <label for="blind">Blind comparison
+            <span class="hint">Hide the engine and voice names until after you rate this read.</span>
+          </label>
+        </div>
+
+        <div class="button-row">
+          <button type="submit" id="generate-button">Generate audition</button>
+          <span class="small muted" id="generate-note">Kokoro runs locally. No audio leaves this machine.</span>
+        </div>
+      </form>
+      <p class="status" id="status" role="status" aria-live="polite"></p>
+      <p id="error" role="alert" hidden></p>
+    </section>
+
+    <section aria-labelledby="auditions-heading">
+      <div class="section-head">
+        <h2 id="auditions-heading">Auditions</h2>
+        <p class="muted">
+          Human ratings are stored locally in <span class="mono">auditions/ratings.jsonl</span>.
+          They are never merged with automated metrics.
+        </p>
+      </div>
+      <div id="auditions" class="audition-list" aria-live="polite"></div>
+      <p class="empty" id="empty-state" hidden>
+        No auditions yet. Choose a script and generate one — the first Kokoro run takes a few
+        seconds longer while the model loads.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>
+      The Weekly Dispatch · audition lab · <a href="/api/state">state JSON</a> ·
+      <a href="/api/export?format=json">ratings JSON</a>
+    </p>
+    <p class="small">
+      Synthetic voices are synthetic. Do not describe them as human. Ratings are subjective
+      and are not a substitute for editorial approval.
+    </p>
+  </footer>
+
+  <script src="/static/audition.js" defer></script>
+</body>
+</html>

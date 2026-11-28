@@ -1,0 +1,20 @@
+{
+  "id": "technical",
+  "title": "Technical terminology stress test",
+  "description": "Acronyms, standards names, HTTP, JavaScript and agency names. Used to hear where each engine stumbles.",
+  "demo": true,
+  "target_duration_s": 45,
+  "tags": ["pronunciation", "acronyms", "technical"],
+  "turns": [
+    {"id": "t01", "speaker": "maya", "text": "Quick translation for the people at home. WCAG, Section 508, FOIA, DAP. What are we actually talking about?"},
+    {"id": "t02", "speaker": "devon", "text": "WCAG is the Web Content Accessibility Guidelines. Section 508 is the U.S. federal law that points at them. FOIA is the Freedom of Information Act."},
+    {"id": "t03", "speaker": "maya", "text": "And DAP?"},
+    {"id": "t04", "speaker": "devon", "text": "The Digital Analytics Program. It gives us page-load numbers across federal sites, which is how we know which pages people actually use."},
+    {"id": "t05", "speaker": "maya", "text": "So we're not guessing from search results."},
+    {"id": "t06", "speaker": "devon", "text": "Right. Then Lighthouse measures performance, accessibility, best practices and SEO. It also reports page weight in megabytes."},
+    {"id": "t07", "speaker": "maya", "text": "Which means HTTP requests, JavaScript bundles, images. All of it."},
+    {"id": "t08", "speaker": "devon", "text": "Exactly. A page can score well and still ship four megabytes of JavaScript. Those are different questions."},
+    {"id": "t09", "speaker": "maya", "text": "This week we looked at the Department of Veterans Affairs, the Social Security Administration, and the Centers for Medicare and Medicaid Services."},
+    {"id": "t10", "speaker": "devon", "text": "And remember: an automated scan cannot tell you whether a page actually meets WCAG or Section 508. It can only tell you what the rules caught."}
+  ]
+}

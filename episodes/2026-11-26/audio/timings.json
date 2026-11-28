@@ -1,0 +1,1978 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-11-28T05:20:11Z",
+  "duration_s": 87.729,
+  "sample_rate": 48000,
+  "provider": "kokoro",
+  "model": "mlx-community/Kokoro-82M-4bit",
+  "timing_source": "estimated",
+  "turns": [
+    {
+      "id": "t01",
+      "speaker": "devon",
+      "voice": "am_michael",
+      "text": "8 of the 99 most-visited government pages produced no usable scan results this week.",
+      "start_s": 0.02,
+      "end_s": 6.83,
+      "gap_before_s": 0.0,
+      "cached": true,
+      "provider": "kokoro",
+      "model": "mlx-community/Kokoro-82M-4bit",
+      "timing_source": "estimated",
+      "parameters": {
+        "speed": 1.0,
+        "pronunciations": {
+          "508": "five oh eight",
+          "WCAG 2.2": "W C A G two point two",
+          "Section 508": "Section five oh eight",
+          "USWDS": "U S W D S",
+          "CSM": "C S M",
+          "DAP": "Dap",
+          "FOIA": "Foyuh"
+        },
+        "pronunciation_mode": "respell",
+        "sentence_chunking": true,
+        "sentence_gap_s": 0.12,
+        "voice_grade": "C+"
+      },
+      "words": [
+        {
+          "text": "8",
+          "start_s": 0.08,
+          "end_s": 0.452,
+          "source": "estimated"
+        },
+        {
+          "text": "of",
+          "start_s": 0.452,
+          "end_s": 0.727,
+          "source": "estimated"
+        },
+        {
+          "text": "the",
+          "start_s": 0.727,
+          "end_s": 1.002,
+          "source": "estimated"
+        },
+        {
+          "text": "99",
+          "start_s": 1.002,
+          "end_s": 1.374,
+          "source": "estimated"
+        },
+        {
+          "text": "most-visited",
+          "start_s": 1.374,
+          "end_s": 2.359,
+          "source": "estimated"
+        },
+        {
+          "text": "government",
+          "start_s": 2.359,
+          "end_s": 3.115,
+          "source": "estimated"
+        },
+        {
+          "text": "pages",
+          "start_s": 3.115,
+          "end_s": 3.636,
+          "source": "estimated"
+        },
+        {
+          "text": "produced",
+          "start_s": 3.636,
+          "end_s": 4.392,
+          "source": "estimated"
+        },
+        {
+          "text": "no",
+          "start_s": 4.392,
+          "end_s": 4.667,
+          "source": "estimated"
+        },
+        {
+          "text": "usable",
+          "start_s": 4.667,
+          "end_s": 5.424,
+          "source": "estimated"
+        },
+        {
+          "text": "scan",
+          "start_s": 5.424,
+          "end_s": 5.699,
+          "source": "estimated"
+        },
+        {
+          "text": "results",
+          "start_s": 5.699,
+          "end_s": 6.22,
+          "source": "estimated"
+        },
+        {
+          "text": "this",
+          "start_s": 6.22,
+          "end_s": 6.495,
+          "source": "estimated"
+        },
+        {
+          "text": "week.",
+          "start_s": 6.495,
+          "end_s": 6.77,
+          "source": "estimated"
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "speaker": "maya",
+      "voice": "af_heart",
+      "text": "Blank, as in broken?",
+      "start_s": 7.214,
+      "end_s": 8.514,
+      "gap_before_s": 0.384,
+      "cached": true,
+      "provider": "kokoro",
+      "model": "mlx-community/Kokoro-82M-4bit",
+      "timing_source": "estimated",
+      "parameters": {
+        "speed": 1.0,
+        "pronunciations": {
+          "508": "five oh eight",
+          "WCAG 2.2": "W C A G two point two",
+          "Section 508": "Section five oh eight",
+          "USWDS": "U S W D S",
+          "CSM": "C S M",
+          "DAP": "Dap",
+          "FOIA": "Foyuh"
+        },
+        "pronunciation_mode": "respell",
+        "sentence_chunking": true,
+        "sentence_gap_s": 0.12,
+        "voice_grade": "A"
+      },
+      "words": [
+        {
+          "text": "Blank,",
+          "start_s": 7.24,
+          "end_s": 7.495,
+          "source": "estimated"
+        },
+        {
+          "text": "as",
+          "start_s": 7.495,
+          "end_s": 7.75,
+          "source": "estimated"
+        },
+        {
+          "text": "in",
+          "start_s": 7.75,
+          "end_s": 8.005,
+          "source": "estimated"
+        },
+        {
+          "text": "broken?",
+          "start_s": 8.005,
+          "end_s": 8.488,
+          "source": "estimated"
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "speaker": "devon",
+      "voice": "am_michael",
+      "text": "Blank as in unmeasured. The scanner didn't get a result, so we don't get to call it a pass or a fail.",
+      "start_s": 8.986,
+      "end_s": 15.016,
+      "gap_before_s": 0.472,
+      "cached": true,
+      "provider": "kokoro",
+      "model": "mlx-community/Kokoro-82M-4bit",
+      "timing_source": "estimated",
+      "parameters": {
+        "speed": 1.0,
+        "pronunciations": {
+          "508": "five oh eight",
+          "WCAG 2.2": "W C A G two point two",
+          "Section 508": "Section five oh eight",
+          "USWDS": "U S W D S",
+          "CSM": "C S M",
+          "DAP": "Dap",
+          "FOIA": "Foyuh"
+        },
+        "pronunciation_mode": "respell",
+        "sentence_chunking": true,
+        "sentence_gap_s": 0.12,
+        "voice_grade": "C+"
+      },
+      "words": [
+        {
+          "text": "Blank",
+          "start_s": 9.017,
+          "end_s": 9.246,
+          "source": "estimated"
+        },
+        {
+          "text": "as",
+          "start_s": 9.246,
+          "end_s": 9.476,
+          "source": "estimated"
+        },
+        {
+          "text": "in",
+          "start_s": 9.476,
+          "end_s": 9.705,
+          "source": "estimated"
+        },
+        {
+          "text": "unmeasured.",
+          "start_s": 9.705,
+          "end_s": 10.525,
+          "source": "estimated"
+        },
+        {
+          "text": "The",
+          "start_s": 10.736,
+          "end_s": 10.949,
+          "source": "estimated"
+        },
+        {
+          "text": "scanner",
+          "start_s": 10.949,
+          "end_s": 11.353,
+          "source": "estimated"
+        },
+        {
+          "text": "didn't",
+          "start_s": 11.353,
+          "end_s": 11.566,
+          "source": "estimated"
+        },
+        {
+          "text": "get",
+          "start_s": 11.566,
+          "end_s": 11.779,
+          "source": "estimated"
+        },
+        {
+          "text": "a",
+          "start_s": 11.779,
+          "end_s": 11.993,
+          "source": "estimated"
+        },
+        {
+          "text": "result,",
+          "start_s": 11.993,
+          "end_s": 12.396,
+          "source": "estimated"
+        },
+        {
+          "text": "so",
+          "start_s": 12.396,
+          "end_s": 12.61,
+          "source": "estimated"
+        },
+        {
+          "text": "we",
+          "start_s": 12.61,
+          "end_s": 12.823,
+          "source": "estimated"
+        },
+        {
+          "text": "don't",
+          "start_s": 12.823,
+          "end_s": 13.036,
+          "source": "estimated"
+        },
+        {
+          "text": "get",
+          "start_s": 13.036,
+          "end_s": 13.25,
+          "source": "estimated"
+        },
+        {
+          "text": "to",
+          "start_s": 13.25,
+          "end_s": 13.463,
+          "source": "estimated"
+        },
+        {
+          "text": "call",
+          "start_s": 13.463,
+          "end_s": 13.676,
+          "source": "estimated"
+        },
+        {
+          "text": "it",
+          "start_s": 13.676,
+          "end_s": 13.889,
+          "source": "estimated"
+        },
+        {
+          "text": "a",
+          "start_s": 13.889,
+          "end_s": 14.103,
+          "source": "estimated"
+        },
+        {
+          "text": "pass",
+          "start_s": 14.103,
+          "end_s": 14.316,
+          "source": "estimated"
+        },
+        {
+          "text": "or",
+          "start_s": 14.316,
+          "end_s": 14.529,
+          "source": "estimated"
+        },
+        {
+          "text": "a",
+          "start_s": 14.529,
+          "end_s": 14.743,
+          "source": "estimated"
+        },
+        {
+          "text": "fail.",
+          "start_s": 14.743,
+          "end_s": 14.956,
+          "source": "estimated"
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "speaker": "maya",
+      "voice": "af_heart",
+      "text": "Fair. Which page?",
+      "start_s": 15.492,
+      "end_s": 16.892,
+      "gap_before_s": 0.476,
+      "cached": true,
+      "provider": "kokoro",
+      "model": "mlx-community/Kokoro-82M-4bit",
+      "timing_source": "estimated",
+      "parameters": {
+        "speed": 1.0,
+        "pronunciations": {
+          "508": "five oh eight",
+          "WCAG 2.2": "W C A G two point two",
+          "Section 508": "Section five oh eight",
+          "USWDS": "U S W D S",
+          "CSM": "C S M",
+          "DAP": "Dap",
+          "FOIA": "Foyuh"
+        },
+        "pronunciation_mode": "respell",
+        "sentence_chunking": true,
+        "sentence_gap_s": 0.12,
+        "voice_grade": "A"
+      },
+      "words": [
+        {
+          "text": "Fair.",
+          "start_s": 15.502,
+          "end_s": 15.992,
+          "source": "estimated"
+        },
+        {
+          "text": "Which",
+          "start_s": 16.137,
+          "end_s": 16.393,
+          "source": "estimated"
+        },
+        {
+          "text": "page?",
+          "start_s": 16.393,
+          "end_s": 16.877,
+          "source": "estimated"
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "speaker": "devon",
+      "voice": "am_michael",
+      "text": "tools dot U S P S dot com. About 11 million page loads, and it failed all 7 days.",
+      "start_s": 17.276,
+      "end_s": 23.516,
+      "gap_before_s": 0.384,
+      "cached": true,
+      "provider": "kokoro",
+      "model": "mlx-community/Kokoro-82M-4bit",
+      "timing_source": "estimated",
+      "parameters": {
+        "speed": 1.0,
+        "pronunciations": {
+          "508": "five oh eight",
+          "WCAG 2.2": "W C A G two point two",
+          "Section 508": "Section five oh eight",
+          "USWDS": "U S W D S",
+          "CSM": "C S M",
+          "DAP": "Dap",
+          "FOIA": "Foyuh"
+        },
+        "pronunciation_mode": "respell",
+        "sentence_chunking": true,
+        "sentence_gap_s": 0.12,
+        "voice_grade": "C+"
+      },
+      "words": [
+        {
+          "text": "tools",
+          "start_s": 17.318,
+          "end_s": 17.567,
+          "source": "estimated"
+        },
+        {
+          "text": "dot",
+          "start_s": 17.567,
+          "end_s": 17.817,
+          "source": "estimated"
+        },
+        {
+          "text": "U",
+          "start_s": 17.817,
+          "end_s": 18.066,
+          "source": "estimated"
+        },
+        {
+          "text": "S",
+          "start_s": 18.066,
+          "end_s": 18.316,
+          "source": "estimated"
+        },
+        {
+          "text": "P",
+          "start_s": 18.316,
+          "end_s": 18.566,
+          "source": "estimated"
+        },
+        {
+          "text": "S",
+          "start_s": 18.566,
+          "end_s": 18.815,
+          "source": "estimated"
+        },
+        {
+          "text": "dot",
+          "start_s": 18.815,
+          "end_s": 19.065,
+          "source": "estimated"
+        },
+        {
+          "text": "com.",
+          "start_s": 19.065,
+          "end_s": 19.314,
+          "source": "estimated"
+        },
+        {
+          "text": "About",
+          "start_s": 19.536,
+          "end_s": 20.022,
+          "source": "estimated"
+        },
+        {
+          "text": "11",
+          "start_s": 20.022,
+          "end_s": 20.368,
+          "source": "estimated"
+        },
+        {
+          "text": "million",
+          "start_s": 20.368,
+          "end_s": 20.854,
+          "source": "estimated"
+        },
+        {
+          "text": "page",
+          "start_s": 20.854,
+          "end_s": 21.34,
+          "source": "estimated"
+        },
+        {
+          "text": "loads,",
+          "start_s": 21.34,
+          "end_s": 21.597,
+          "source": "estimated"
+        },
+        {
+          "text": "and",
+          "start_s": 21.597,
+          "end_s": 21.853,
+          "source": "estimated"
+        },
+        {
+          "text": "it",
+          "start_s": 21.853,
+          "end_s": 22.11,
+          "source": "estimated"
+        },
+        {
+          "text": "failed",
+          "start_s": 22.11,
+          "end_s": 22.596,
+          "source": "estimated"
+        },
+        {
+          "text": "all",
+          "start_s": 22.596,
+          "end_s": 22.853,
+          "source": "estimated"
+        },
+        {
+          "text": "7",
+          "start_s": 22.853,
+          "end_s": 23.199,
+          "source": "estimated"
+        },
+        {
+          "text": "days.",
+          "start_s": 23.199,
+          "end_s": 23.456,
+          "source": "estimated"
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "speaker": "maya",
+      "voice": "af_heart",
+      "text": "Imagine you're at a bus stop, trying to find out when your benefits arrive, and the signal is barely there.",
+      "start_s": 23.979,
+      "end_s": 29.699,
+      "gap_before_s": 0.463,
+      "cached": true,
+      "provider": "kokoro",
+      "model": "mlx-community/Kokoro-82M-4bit",
+      "timing_source": "estimated",
+      "parameters": {
+        "speed": 1.0,
+        "pronunciations": {
+          "508": "five oh eight",
+          "WCAG 2.2": "W C A G two point two",
+          "Section 508": "Section five oh eight",
+          "USWDS": "U S W D S",
+          "CSM": "C S M",
+          "DAP": "Dap",
+          "FOIA": "Foyuh"
+        },
+        "pronunciation_mode": "respell",
+        "sentence_chunking": true,
+        "sentence_gap_s": 0.12,
+        "voice_grade": "A"
+      },
+      "words": [
+        {
+          "text": "Imagine",
+          "start_s": 24.039,
+          "end_s": 24.696,
+          "source": "estimated"
+        },
+        {
+          "text": "you're",
+          "start_s": 24.696,
+          "end_s": 25.044,
+          "source": "estimated"
+        },
+        {
+          "text": "at",
+          "start_s": 25.044,
+          "end_s": 25.227,
+          "source": "estimated"
+        },
+        {
+          "text": "a",
+          "start_s": 25.227,
+          "end_s": 25.411,
+          "source": "estimated"
+        },
+        {
+          "text": "bus",
+          "start_s": 25.411,
+          "end_s": 25.595,
+          "source": "estimated"
+        },
+        {
+          "text": "stop,",
+          "start_s": 25.595,
+          "end_s": 25.778,
+          "source": "estimated"
+        },
+        {
+          "text": "trying",
+          "start_s": 25.778,
+          "end_s": 25.962,
+          "source": "estimated"
+        },
+        {
+          "text": "to",
+          "start_s": 25.962,
+          "end_s": 26.145,
+          "source": "estimated"
+        },
+        {
+          "text": "find",
+          "start_s": 26.145,
+          "end_s": 26.329,
+          "source": "estimated"
+        },
+        {
+          "text": "out",
+          "start_s": 26.329,
+          "end_s": 26.513,
+          "source": "estimated"
+        },
+        {
+          "text": "when",
+          "start_s": 26.513,
+          "end_s": 26.696,
+          "source": "estimated"
+        },
+        {
+          "text": "your",
+          "start_s": 26.696,
+          "end_s": 26.88,
+          "source": "estimated"
+        },
+        {
+          "text": "benefits",
+          "start_s": 26.88,
+          "end_s": 27.384,
+          "source": "estimated"
+        },
+        {
+          "text": "arrive,",
+          "start_s": 27.384,
+          "end_s": 27.889,
+          "source": "estimated"
+        },
+        {
+          "text": "and",
+          "start_s": 27.889,
+          "end_s": 28.072,
+          "source": "estimated"
+        },
+        {
+          "text": "the",
+          "start_s": 28.072,
+          "end_s": 28.256,
+          "source": "estimated"
+        },
+        {
+          "text": "signal",
+          "start_s": 28.256,
+          "end_s": 28.603,
+          "source": "estimated"
+        },
+        {
+          "text": "is",
+          "start_s": 28.603,
+          "end_s": 28.787,
+          "source": "estimated"
+        },
+        {
+          "text": "barely",
+          "start_s": 28.787,
+          "end_s": 29.292,
+          "source": "estimated"
+        },
+        {
+          "text": "there.",
+          "start_s": 29.292,
+          "end_s": 29.639,
+          "source": "estimated"
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "speaker": "devon",
+      "voice": "am_michael",
+      "text": "And the public report has nothing for that page. Not a pass, not a fail. A blank.",
+      "start_s": 30.09,
+      "end_s": 35.3,
+      "gap_before_s": 0.391,
+      "cached": true,
+      "provider": "kokoro",
+      "model": "mlx-community/Kokoro-82M-4bit",
+      "timing_source": "estimated",
+      "parameters": {
+        "speed": 1.0,
+        "pronunciations": {
+          "508": "five oh eight",
+          "WCAG 2.2": "W C A G two point two",
+          "Section 508": "Section five oh eight",
+          "USWDS": "U S W D S",
+          "CSM": "C S M",
+          "DAP": "Dap",
+          "FOIA": "Foyuh"
+        },
+        "pronunciation_mode": "respell",
+        "sentence_chunking": true,
+        "sentence_gap_s": 0.12,
+        "voice_grade": "C+"
+      },
+      "words": [
+        {
+          "text": "And",
+          "start_s": 30.145,
+          "end_s": 30.356,
+          "source": "estimated"
+        },
+        {
+          "text": "the",
+          "start_s": 30.356,
+          "end_s": 30.567,
+          "source": "estimated"
+        },
+        {
+          "text": "public",
+          "start_s": 30.567,
+          "end_s": 30.966,
+          "source": "estimated"
+        },
+        {
+          "text": "report",
+          "start_s": 30.966,
+          "end_s": 31.365,
+          "source": "estimated"
+        },
+        {
+          "text": "has",
+          "start_s": 31.365,
+          "end_s": 31.575,
+          "source": "estimated"
+        },
+        {
+          "text": "nothing",
+          "start_s": 31.575,
+          "end_s": 31.974,
+          "source": "estimated"
+        },
+        {
+          "text": "for",
+          "start_s": 31.974,
+          "end_s": 32.185,
+          "source": "estimated"
+        },
+        {
+          "text": "that",
+          "start_s": 32.185,
+          "end_s": 32.396,
+          "source": "estimated"
+        },
+        {
+          "text": "page.",
+          "start_s": 32.396,
+          "end_s": 32.795,
+          "source": "estimated"
+        },
+        {
+          "text": "Not",
+          "start_s": 32.998,
+          "end_s": 33.226,
+          "source": "estimated"
+        },
+        {
+          "text": "a",
+          "start_s": 33.226,
+          "end_s": 33.453,
+          "source": "estimated"
+        },
+        {
+          "text": "pass,",
+          "start_s": 33.453,
+          "end_s": 33.68,
+          "source": "estimated"
+        },
+        {
+          "text": "not",
+          "start_s": 33.68,
+          "end_s": 33.907,
+          "source": "estimated"
+        },
+        {
+          "text": "a",
+          "start_s": 33.907,
+          "end_s": 34.134,
+          "source": "estimated"
+        },
+        {
+          "text": "fail.",
+          "start_s": 34.134,
+          "end_s": 34.362,
+          "source": "estimated"
+        },
+        {
+          "text": "A",
+          "start_s": 34.526,
+          "end_s": 34.905,
+          "source": "estimated"
+        },
+        {
+          "text": "blank.",
+          "start_s": 34.905,
+          "end_s": 35.284,
+          "source": "estimated"
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "speaker": "maya",
+      "voice": "af_heart",
+      "text": "That's what bothers me. Silence looks a lot like good news if you're not reading closely.",
+      "start_s": 35.748,
+      "end_s": 40.538,
+      "gap_before_s": 0.448,
+      "cached": true,
+      "provider": "kokoro",
+      "model": "mlx-community/Kokoro-82M-4bit",
+      "timing_source": "estimated",
+      "parameters": {
+        "speed": 1.0,
+        "pronunciations": {
+          "508": "five oh eight",
+          "WCAG 2.2": "W C A G two point two",
+          "Section 508": "Section five oh eight",
+          "USWDS": "U S W D S",
+          "CSM": "C S M",
+          "DAP": "Dap",
+          "FOIA": "Foyuh"
+        },
+        "pronunciation_mode": "respell",
+        "sentence_chunking": true,
+        "sentence_gap_s": 0.12,
+        "voice_grade": "A"
+      },
+      "words": [
+        {
+          "text": "That's",
+          "start_s": 35.772,
+          "end_s": 36.01,
+          "source": "estimated"
+        },
+        {
+          "text": "what",
+          "start_s": 36.01,
+          "end_s": 36.247,
+          "source": "estimated"
+        },
+        {
+          "text": "bothers",
+          "start_s": 36.247,
+          "end_s": 36.696,
+          "source": "estimated"
+        },
+        {
+          "text": "me.",
+          "start_s": 36.696,
+          "end_s": 36.934,
+          "source": "estimated"
+        },
+        {
+          "text": "Silence",
+          "start_s": 37.138,
+          "end_s": 37.643,
+          "source": "estimated"
+        },
+        {
+          "text": "looks",
+          "start_s": 37.643,
+          "end_s": 37.827,
+          "source": "estimated"
+        },
+        {
+          "text": "a",
+          "start_s": 37.827,
+          "end_s": 38.011,
+          "source": "estimated"
+        },
+        {
+          "text": "lot",
+          "start_s": 38.011,
+          "end_s": 38.194,
+          "source": "estimated"
+        },
+        {
+          "text": "like",
+          "start_s": 38.194,
+          "end_s": 38.542,
+          "source": "estimated"
+        },
+        {
+          "text": "good",
+          "start_s": 38.542,
+          "end_s": 38.726,
+          "source": "estimated"
+        },
+        {
+          "text": "news",
+          "start_s": 38.726,
+          "end_s": 38.91,
+          "source": "estimated"
+        },
+        {
+          "text": "if",
+          "start_s": 38.91,
+          "end_s": 39.094,
+          "source": "estimated"
+        },
+        {
+          "text": "you're",
+          "start_s": 39.094,
+          "end_s": 39.441,
+          "source": "estimated"
+        },
+        {
+          "text": "not",
+          "start_s": 39.441,
+          "end_s": 39.625,
+          "source": "estimated"
+        },
+        {
+          "text": "reading",
+          "start_s": 39.625,
+          "end_s": 39.973,
+          "source": "estimated"
+        },
+        {
+          "text": "closely.",
+          "start_s": 39.973,
+          "end_s": 40.478,
+          "source": "estimated"
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "speaker": "devon",
+      "voice": "am_michael",
+      "text": "About 21.4 percent of the page loads listed in the report were on pages that failed to scan.",
+      "start_s": 40.931,
+      "end_s": 47.611,
+      "gap_before_s": 0.393,
+      "cached": true,
+      "provider": "kokoro",
+      "model": "mlx-community/Kokoro-82M-4bit",
+      "timing_source": "estimated",
+      "parameters": {
+        "speed": 1.0,
+        "pronunciations": {
+          "508": "five oh eight",
+          "WCAG 2.2": "W C A G two point two",
+          "Section 508": "Section five oh eight",
+          "USWDS": "U S W D S",
+          "CSM": "C S M",
+          "DAP": "Dap",
+          "FOIA": "Foyuh"
+        },
+        "pronunciation_mode": "respell",
+        "sentence_chunking": true,
+        "sentence_gap_s": 0.12,
+        "voice_grade": "C+"
+      },
+      "words": [
+        {
+          "text": "About",
+          "start_s": 40.991,
+          "end_s": 41.478,
+          "source": "estimated"
+        },
+        {
+          "text": "21.4",
+          "start_s": 41.478,
+          "end_s": 41.825,
+          "source": "estimated"
+        },
+        {
+          "text": "percent",
+          "start_s": 41.825,
+          "end_s": 42.312,
+          "source": "estimated"
+        },
+        {
+          "text": "of",
+          "start_s": 42.312,
+          "end_s": 42.57,
+          "source": "estimated"
+        },
+        {
+          "text": "the",
+          "start_s": 42.57,
+          "end_s": 42.827,
+          "source": "estimated"
+        },
+        {
+          "text": "page",
+          "start_s": 42.827,
+          "end_s": 43.314,
+          "source": "estimated"
+        },
+        {
+          "text": "loads",
+          "start_s": 43.314,
+          "end_s": 43.572,
+          "source": "estimated"
+        },
+        {
+          "text": "listed",
+          "start_s": 43.572,
+          "end_s": 44.059,
+          "source": "estimated"
+        },
+        {
+          "text": "in",
+          "start_s": 44.059,
+          "end_s": 44.316,
+          "source": "estimated"
+        },
+        {
+          "text": "the",
+          "start_s": 44.316,
+          "end_s": 44.573,
+          "source": "estimated"
+        },
+        {
+          "text": "report",
+          "start_s": 44.573,
+          "end_s": 45.06,
+          "source": "estimated"
+        },
+        {
+          "text": "were",
+          "start_s": 45.06,
+          "end_s": 45.547,
+          "source": "estimated"
+        },
+        {
+          "text": "on",
+          "start_s": 45.547,
+          "end_s": 45.805,
+          "source": "estimated"
+        },
+        {
+          "text": "pages",
+          "start_s": 45.805,
+          "end_s": 46.292,
+          "source": "estimated"
+        },
+        {
+          "text": "that",
+          "start_s": 46.292,
+          "end_s": 46.549,
+          "source": "estimated"
+        },
+        {
+          "text": "failed",
+          "start_s": 46.549,
+          "end_s": 47.036,
+          "source": "estimated"
+        },
+        {
+          "text": "to",
+          "start_s": 47.036,
+          "end_s": 47.294,
+          "source": "estimated"
+        },
+        {
+          "text": "scan.",
+          "start_s": 47.294,
+          "end_s": 47.551,
+          "source": "estimated"
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "speaker": "maya",
+      "voice": "af_heart",
+      "text": "Why would a scan fail?",
+      "start_s": 47.994,
+      "end_s": 49.104,
+      "gap_before_s": 0.383,
+      "cached": true,
+      "provider": "kokoro",
+      "model": "mlx-community/Kokoro-82M-4bit",
+      "timing_source": "estimated",
+      "parameters": {
+        "speed": 1.0,
+        "pronunciations": {
+          "508": "five oh eight",
+          "WCAG 2.2": "W C A G two point two",
+          "Section 508": "Section five oh eight",
+          "USWDS": "U S W D S",
+          "CSM": "C S M",
+          "DAP": "Dap",
+          "FOIA": "Foyuh"
+        },
+        "pronunciation_mode": "respell",
+        "sentence_chunking": true,
+        "sentence_gap_s": 0.12,
+        "voice_grade": "A"
+      },
+      "words": [
+        {
+          "text": "Why",
+          "start_s": 48.016,
+          "end_s": 48.229,
+          "source": "estimated"
+        },
+        {
+          "text": "would",
+          "start_s": 48.229,
+          "end_s": 48.442,
+          "source": "estimated"
+        },
+        {
+          "text": "a",
+          "start_s": 48.442,
+          "end_s": 48.656,
+          "source": "estimated"
+        },
+        {
+          "text": "scan",
+          "start_s": 48.656,
+          "end_s": 48.869,
+          "source": "estimated"
+        },
+        {
+          "text": "fail?",
+          "start_s": 48.869,
+          "end_s": 49.082,
+          "source": "estimated"
+        }
+      ]
+    },
+    {
+      "id": "t11",
+      "speaker": "devon",
+      "voice": "am_michael",
+      "text": "Blocking, a rendering timeout, or a scanner problem. The same empty result day after day usually points at blocking or the scanner itself.",
+      "start_s": 49.531,
+      "end_s": 58.681,
+      "gap_before_s": 0.427,
+      "cached": true,
+      "provider": "kokoro",
+      "model": "mlx-community/Kokoro-82M-4bit",
+      "timing_source": "estimated",
+      "parameters": {
+        "speed": 1.0,
+        "pronunciations": {
+          "508": "five oh eight",
+          "WCAG 2.2": "W C A G two point two",
+          "Section 508": "Section five oh eight",
+          "USWDS": "U S W D S",
+          "CSM": "C S M",
+          "DAP": "Dap",
+          "FOIA": "Foyuh"
+        },
+        "pronunciation_mode": "respell",
+        "sentence_chunking": true,
+        "sentence_gap_s": 0.12,
+        "voice_grade": "C+"
+      },
+      "words": [
+        {
+          "text": "Blocking,",
+          "start_s": 49.591,
+          "end_s": 50.017,
+          "source": "estimated"
+        },
+        {
+          "text": "a",
+          "start_s": 50.017,
+          "end_s": 50.243,
+          "source": "estimated"
+        },
+        {
+          "text": "rendering",
+          "start_s": 50.243,
+          "end_s": 50.862,
+          "source": "estimated"
+        },
+        {
+          "text": "timeout,",
+          "start_s": 50.862,
+          "end_s": 51.288,
+          "source": "estimated"
+        },
+        {
+          "text": "or",
+          "start_s": 51.288,
+          "end_s": 51.513,
+          "source": "estimated"
+        },
+        {
+          "text": "a",
+          "start_s": 51.513,
+          "end_s": 51.738,
+          "source": "estimated"
+        },
+        {
+          "text": "scanner",
+          "start_s": 51.738,
+          "end_s": 52.165,
+          "source": "estimated"
+        },
+        {
+          "text": "problem.",
+          "start_s": 52.165,
+          "end_s": 52.591,
+          "source": "estimated"
+        },
+        {
+          "text": "The",
+          "start_s": 52.831,
+          "end_s": 53.083,
+          "source": "estimated"
+        },
+        {
+          "text": "same",
+          "start_s": 53.083,
+          "end_s": 53.559,
+          "source": "estimated"
+        },
+        {
+          "text": "empty",
+          "start_s": 53.559,
+          "end_s": 54.036,
+          "source": "estimated"
+        },
+        {
+          "text": "result",
+          "start_s": 54.036,
+          "end_s": 54.512,
+          "source": "estimated"
+        },
+        {
+          "text": "day",
+          "start_s": 54.512,
+          "end_s": 54.764,
+          "source": "estimated"
+        },
+        {
+          "text": "after",
+          "start_s": 54.764,
+          "end_s": 55.241,
+          "source": "estimated"
+        },
+        {
+          "text": "day",
+          "start_s": 55.241,
+          "end_s": 55.492,
+          "source": "estimated"
+        },
+        {
+          "text": "usually",
+          "start_s": 55.492,
+          "end_s": 56.184,
+          "source": "estimated"
+        },
+        {
+          "text": "points",
+          "start_s": 56.184,
+          "end_s": 56.436,
+          "source": "estimated"
+        },
+        {
+          "text": "at",
+          "start_s": 56.436,
+          "end_s": 56.688,
+          "source": "estimated"
+        },
+        {
+          "text": "blocking",
+          "start_s": 56.688,
+          "end_s": 57.164,
+          "source": "estimated"
+        },
+        {
+          "text": "or",
+          "start_s": 57.164,
+          "end_s": 57.416,
+          "source": "estimated"
+        },
+        {
+          "text": "the",
+          "start_s": 57.416,
+          "end_s": 57.668,
+          "source": "estimated"
+        },
+        {
+          "text": "scanner",
+          "start_s": 57.668,
+          "end_s": 58.145,
+          "source": "estimated"
+        },
+        {
+          "text": "itself.",
+          "start_s": 58.145,
+          "end_s": 58.621,
+          "source": "estimated"
+        }
+      ]
+    },
+    {
+      "id": "t12",
+      "speaker": "maya",
+      "voice": "af_heart",
+      "text": "And from outside, you can't tell which.",
+      "start_s": 59.083,
+      "end_s": 61.073,
+      "gap_before_s": 0.402,
+      "cached": true,
+      "provider": "kokoro",
+      "model": "mlx-community/Kokoro-82M-4bit",
+      "timing_source": "estimated",
+      "parameters": {
+        "speed": 1.0,
+        "pronunciations": {
+          "508": "five oh eight",
+          "WCAG 2.2": "W C A G two point two",
+          "Section 508": "Section five oh eight",
+          "USWDS": "U S W D S",
+          "CSM": "C S M",
+          "DAP": "Dap",
+          "FOIA": "Foyuh"
+        },
+        "pronunciation_mode": "respell",
+        "sentence_chunking": true,
+        "sentence_gap_s": 0.12,
+        "voice_grade": "A"
+      },
+      "words": [
+        {
+          "text": "And",
+          "start_s": 59.123,
+          "end_s": 59.341,
+          "source": "estimated"
+        },
+        {
+          "text": "from",
+          "start_s": 59.341,
+          "end_s": 59.56,
+          "source": "estimated"
+        },
+        {
+          "text": "outside,",
+          "start_s": 59.56,
+          "end_s": 60.16,
+          "source": "estimated"
+        },
+        {
+          "text": "you",
+          "start_s": 60.16,
+          "end_s": 60.378,
+          "source": "estimated"
+        },
+        {
+          "text": "can't",
+          "start_s": 60.378,
+          "end_s": 60.596,
+          "source": "estimated"
+        },
+        {
+          "text": "tell",
+          "start_s": 60.596,
+          "end_s": 60.815,
+          "source": "estimated"
+        },
+        {
+          "text": "which.",
+          "start_s": 60.815,
+          "end_s": 61.033,
+          "source": "estimated"
+        }
+      ]
+    },
+    {
+      "id": "t13",
+      "speaker": "devon",
+      "voice": "am_michael",
+      "text": "Not from this evidence. So the honest label is unverified, not failing.",
+      "start_s": 61.488,
+      "end_s": 66.078,
+      "gap_before_s": 0.415,
+      "cached": true,
+      "provider": "kokoro",
+      "model": "mlx-community/Kokoro-82M-4bit",
+      "timing_source": "estimated",
+      "parameters": {
+        "speed": 1.0,
+        "pronunciations": {
+          "508": "five oh eight",
+          "WCAG 2.2": "W C A G two point two",
+          "Section 508": "Section five oh eight",
+          "USWDS": "U S W D S",
+          "CSM": "C S M",
+          "DAP": "Dap",
+          "FOIA": "Foyuh"
+        },
+        "pronunciation_mode": "respell",
+        "sentence_chunking": true,
+        "sentence_gap_s": 0.12,
+        "voice_grade": "C+"
+      },
+      "words": [
+        {
+          "text": "Not",
+          "start_s": 61.514,
+          "end_s": 61.707,
+          "source": "estimated"
+        },
+        {
+          "text": "from",
+          "start_s": 61.707,
+          "end_s": 61.9,
+          "source": "estimated"
+        },
+        {
+          "text": "this",
+          "start_s": 61.9,
+          "end_s": 62.092,
+          "source": "estimated"
+        },
+        {
+          "text": "evidence.",
+          "start_s": 62.092,
+          "end_s": 62.782,
+          "source": "estimated"
+        },
+        {
+          "text": "So",
+          "start_s": 62.988,
+          "end_s": 63.217,
+          "source": "estimated"
+        },
+        {
+          "text": "the",
+          "start_s": 63.217,
+          "end_s": 63.445,
+          "source": "estimated"
+        },
+        {
+          "text": "honest",
+          "start_s": 63.445,
+          "end_s": 63.878,
+          "source": "estimated"
+        },
+        {
+          "text": "label",
+          "start_s": 63.878,
+          "end_s": 64.31,
+          "source": "estimated"
+        },
+        {
+          "text": "is",
+          "start_s": 64.31,
+          "end_s": 64.539,
+          "source": "estimated"
+        },
+        {
+          "text": "unverified,",
+          "start_s": 64.539,
+          "end_s": 65.357,
+          "source": "estimated"
+        },
+        {
+          "text": "not",
+          "start_s": 65.357,
+          "end_s": 65.586,
+          "source": "estimated"
+        },
+        {
+          "text": "failing.",
+          "start_s": 65.586,
+          "end_s": 66.018,
+          "source": "estimated"
+        }
+      ]
+    },
+    {
+      "id": "t14",
+      "speaker": "maya",
+      "voice": "af_heart",
+      "text": "So what now?",
+      "start_s": 66.536,
+      "end_s": 67.326,
+      "gap_before_s": 0.458,
+      "cached": true,
+      "provider": "kokoro",
+      "model": "mlx-community/Kokoro-82M-4bit",
+      "timing_source": "estimated",
+      "parameters": {
+        "speed": 1.0,
+        "pronunciations": {
+          "508": "five oh eight",
+          "WCAG 2.2": "W C A G two point two",
+          "Section 508": "Section five oh eight",
+          "USWDS": "U S W D S",
+          "CSM": "C S M",
+          "DAP": "Dap",
+          "FOIA": "Foyuh"
+        },
+        "pronunciation_mode": "respell",
+        "sentence_chunking": true,
+        "sentence_gap_s": 0.12,
+        "voice_grade": "A"
+      },
+      "words": [
+        {
+          "text": "So",
+          "start_s": 66.552,
+          "end_s": 66.805,
+          "source": "estimated"
+        },
+        {
+          "text": "what",
+          "start_s": 66.805,
+          "end_s": 67.057,
+          "source": "estimated"
+        },
+        {
+          "text": "now?",
+          "start_s": 67.057,
+          "end_s": 67.31,
+          "source": "estimated"
+        }
+      ]
+    },
+    {
+      "id": "t15",
+      "speaker": "devon",
+      "voice": "am_michael",
+      "text": "Check it by hand. Fix the scanner before blaming the page.",
+      "start_s": 67.777,
+      "end_s": 71.407,
+      "gap_before_s": 0.451,
+      "cached": true,
+      "provider": "kokoro",
+      "model": "mlx-community/Kokoro-82M-4bit",
+      "timing_source": "estimated",
+      "parameters": {
+        "speed": 1.0,
+        "pronunciations": {
+          "508": "five oh eight",
+          "WCAG 2.2": "W C A G two point two",
+          "Section 508": "Section five oh eight",
+          "USWDS": "U S W D S",
+          "CSM": "C S M",
+          "DAP": "Dap",
+          "FOIA": "Foyuh"
+        },
+        "pronunciation_mode": "respell",
+        "sentence_chunking": true,
+        "sentence_gap_s": 0.12,
+        "voice_grade": "C+"
+      },
+      "words": [
+        {
+          "text": "Check",
+          "start_s": 67.8,
+          "end_s": 68.079,
+          "source": "estimated"
+        },
+        {
+          "text": "it",
+          "start_s": 68.079,
+          "end_s": 68.357,
+          "source": "estimated"
+        },
+        {
+          "text": "by",
+          "start_s": 68.357,
+          "end_s": 68.635,
+          "source": "estimated"
+        },
+        {
+          "text": "hand.",
+          "start_s": 68.635,
+          "end_s": 68.914,
+          "source": "estimated"
+        },
+        {
+          "text": "Fix",
+          "start_s": 69.104,
+          "end_s": 69.301,
+          "source": "estimated"
+        },
+        {
+          "text": "the",
+          "start_s": 69.301,
+          "end_s": 69.499,
+          "source": "estimated"
+        },
+        {
+          "text": "scanner",
+          "start_s": 69.499,
+          "end_s": 69.873,
+          "source": "estimated"
+        },
+        {
+          "text": "before",
+          "start_s": 69.873,
+          "end_s": 70.415,
+          "source": "estimated"
+        },
+        {
+          "text": "blaming",
+          "start_s": 70.415,
+          "end_s": 70.789,
+          "source": "estimated"
+        },
+        {
+          "text": "the",
+          "start_s": 70.789,
+          "end_s": 70.986,
+          "source": "estimated"
+        },
+        {
+          "text": "page.",
+          "start_s": 70.986,
+          "end_s": 71.36,
+          "source": "estimated"
+        }
+      ]
+    },
+    {
+      "id": "t16",
+      "speaker": "maya",
+      "voice": "af_heart",
+      "text": "Give me something that works.",
+      "start_s": 71.796,
+      "end_s": 73.176,
+      "gap_before_s": 0.389,
+      "cached": true,
+      "provider": "kokoro",
+      "model": "mlx-community/Kokoro-82M-4bit",
+      "timing_source": "estimated",
+      "parameters": {
+        "speed": 1.0,
+        "pronunciations": {
+          "508": "five oh eight",
+          "WCAG 2.2": "W C A G two point two",
+          "Section 508": "Section five oh eight",
+          "USWDS": "U S W D S",
+          "CSM": "C S M",
+          "DAP": "Dap",
+          "FOIA": "Foyuh"
+        },
+        "pronunciation_mode": "respell",
+        "sentence_chunking": true,
+        "sentence_gap_s": 0.12,
+        "voice_grade": "A"
+      },
+      "words": [
+        {
+          "text": "Give",
+          "start_s": 71.824,
+          "end_s": 72.152,
+          "source": "estimated"
+        },
+        {
+          "text": "me",
+          "start_s": 72.152,
+          "end_s": 72.325,
+          "source": "estimated"
+        },
+        {
+          "text": "something",
+          "start_s": 72.325,
+          "end_s": 72.802,
+          "source": "estimated"
+        },
+        {
+          "text": "that",
+          "start_s": 72.802,
+          "end_s": 72.975,
+          "source": "estimated"
+        },
+        {
+          "text": "works.",
+          "start_s": 72.975,
+          "end_s": 73.148,
+          "source": "estimated"
+        }
+      ]
+    },
+    {
+      "id": "t17",
+      "speaker": "devon",
+      "voice": "am_michael",
+      "text": "52 of 91 domains had every required link we checked. Privacy, contact, and freedom of information.",
+      "start_s": 73.612,
+      "end_s": 81.302,
+      "gap_before_s": 0.436,
+      "cached": true,
+      "provider": "kokoro",
+      "model": "mlx-community/Kokoro-82M-4bit",
+      "timing_source": "estimated",
+      "parameters": {
+        "speed": 1.0,
+        "pronunciations": {
+          "508": "five oh eight",
+          "WCAG 2.2": "W C A G two point two",
+          "Section 508": "Section five oh eight",
+          "USWDS": "U S W D S",
+          "CSM": "C S M",
+          "DAP": "Dap",
+          "FOIA": "Foyuh"
+        },
+        "pronunciation_mode": "respell",
+        "sentence_chunking": true,
+        "sentence_gap_s": 0.12,
+        "voice_grade": "C+"
+      },
+      "words": [
+        {
+          "text": "52",
+          "start_s": 73.672,
+          "end_s": 74.064,
+          "source": "estimated"
+        },
+        {
+          "text": "of",
+          "start_s": 74.064,
+          "end_s": 74.354,
+          "source": "estimated"
+        },
+        {
+          "text": "91",
+          "start_s": 74.354,
+          "end_s": 74.746,
+          "source": "estimated"
+        },
+        {
+          "text": "domains",
+          "start_s": 74.746,
+          "end_s": 75.296,
+          "source": "estimated"
+        },
+        {
+          "text": "had",
+          "start_s": 75.296,
+          "end_s": 75.586,
+          "source": "estimated"
+        },
+        {
+          "text": "every",
+          "start_s": 75.586,
+          "end_s": 76.384,
+          "source": "estimated"
+        },
+        {
+          "text": "required",
+          "start_s": 76.384,
+          "end_s": 77.182,
+          "source": "estimated"
+        },
+        {
+          "text": "link",
+          "start_s": 77.182,
+          "end_s": 77.472,
+          "source": "estimated"
+        },
+        {
+          "text": "we",
+          "start_s": 77.472,
+          "end_s": 77.763,
+          "source": "estimated"
+        },
+        {
+          "text": "checked.",
+          "start_s": 77.763,
+          "end_s": 78.312,
+          "source": "estimated"
+        },
+        {
+          "text": "Privacy,",
+          "start_s": 78.548,
+          "end_s": 79.16,
+          "source": "estimated"
+        },
+        {
+          "text": "contact,",
+          "start_s": 79.16,
+          "end_s": 79.582,
+          "source": "estimated"
+        },
+        {
+          "text": "and",
+          "start_s": 79.582,
+          "end_s": 79.804,
+          "source": "estimated"
+        },
+        {
+          "text": "freedom",
+          "start_s": 79.804,
+          "end_s": 80.226,
+          "source": "estimated"
+        },
+        {
+          "text": "of",
+          "start_s": 80.226,
+          "end_s": 80.448,
+          "source": "estimated"
+        },
+        {
+          "text": "information.",
+          "start_s": 80.448,
+          "end_s": 81.246,
+          "source": "estimated"
+        }
+      ]
+    },
+    {
+      "id": "t18",
+      "speaker": "maya",
+      "voice": "af_heart",
+      "text": "The basics are achievable.",
+      "start_s": 81.731,
+      "end_s": 83.071,
+      "gap_before_s": 0.429,
+      "cached": true,
+      "provider": "kokoro",
+      "model": "mlx-community/Kokoro-82M-4bit",
+      "timing_source": "estimated",
+      "parameters": {
+        "speed": 1.0,
+        "pronunciations": {
+          "508": "five oh eight",
+          "WCAG 2.2": "W C A G two point two",
+          "Section 508": "Section five oh eight",
+          "USWDS": "U S W D S",
+          "CSM": "C S M",
+          "DAP": "Dap",
+          "FOIA": "Foyuh"
+        },
+        "pronunciation_mode": "respell",
+        "sentence_chunking": true,
+        "sentence_gap_s": 0.12,
+        "voice_grade": "A"
+      },
+      "words": [
+        {
+          "text": "The",
+          "start_s": 81.758,
+          "end_s": 81.912,
+          "source": "estimated"
+        },
+        {
+          "text": "basics",
+          "start_s": 81.912,
+          "end_s": 82.203,
+          "source": "estimated"
+        },
+        {
+          "text": "are",
+          "start_s": 82.203,
+          "end_s": 82.494,
+          "source": "estimated"
+        },
+        {
+          "text": "achievable.",
+          "start_s": 82.494,
+          "end_s": 83.044,
+          "source": "estimated"
+        }
+      ]
+    },
+    {
+      "id": "t19",
+      "speaker": "devon",
+      "voice": "am_michael",
+      "text": "Full evidence is linked, including every page we couldn't measure.",
+      "start_s": 83.429,
+      "end_s": 87.479,
+      "gap_before_s": 0.358,
+      "cached": true,
+      "provider": "kokoro",
+      "model": "mlx-community/Kokoro-82M-4bit",
+      "timing_source": "estimated",
+      "parameters": {
+        "speed": 1.0,
+        "pronunciations": {
+          "508": "five oh eight",
+          "WCAG 2.2": "W C A G two point two",
+          "Section 508": "Section five oh eight",
+          "USWDS": "U S W D S",
+          "CSM": "C S M",
+          "DAP": "Dap",
+          "FOIA": "Foyuh"
+        },
+        "pronunciation_mode": "respell",
+        "sentence_chunking": true,
+        "sentence_gap_s": 0.12,
+        "voice_grade": "C+"
+      },
+      "words": [
+        {
+          "text": "Full",
+          "start_s": 83.489,
+          "end_s": 83.689,
+          "source": "estimated"
+        },
+        {
+          "text": "evidence",
+          "start_s": 83.689,
+          "end_s": 84.407,
+          "source": "estimated"
+        },
+        {
+          "text": "is",
+          "start_s": 84.407,
+          "end_s": 84.607,
+          "source": "estimated"
+        },
+        {
+          "text": "linked,",
+          "start_s": 84.607,
+          "end_s": 84.987,
+          "source": "estimated"
+        },
+        {
+          "text": "including",
+          "start_s": 84.987,
+          "end_s": 85.537,
+          "source": "estimated"
+        },
+        {
+          "text": "every",
+          "start_s": 85.537,
+          "end_s": 86.088,
+          "source": "estimated"
+        },
+        {
+          "text": "page",
+          "start_s": 86.088,
+          "end_s": 86.467,
+          "source": "estimated"
+        },
+        {
+          "text": "we",
+          "start_s": 86.467,
+          "end_s": 86.668,
+          "source": "estimated"
+        },
+        {
+          "text": "couldn't",
+          "start_s": 86.668,
+          "end_s": 86.868,
+          "source": "estimated"
+        },
+        {
+          "text": "measure.",
+          "start_s": 86.868,
+          "end_s": 87.419,
+          "source": "estimated"
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "Word timings are estimated from sentence boundaries, not aligned."
+  ],
+  "episode_id": "weekly-dispatch-2026-11-26"
+}
