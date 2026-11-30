@@ -1,6 +1,7 @@
 # Handoff
 
-Snapshot: **2026-12-01**, code commit `2b1a825` plus this handoff update.
+Snapshot: **2026-12-01**, code commit `5ac2b7d` (base `2b1a825`), clean synced tree.
+Exact-media archive: <https://github.com/mgifford/weekly-dispatch/releases/tag/archive-2026-12-01>.
 This is the state a successor inherits. The short version: the pilot is
 technically complete as a **preview**, and the audio has **not** been approved by
 a human. The next action is a listening review, not another render, and not
@@ -173,6 +174,7 @@ these flags unless the human actually did the review.
 
 ## Known gaps and discrepancies
 
+- **Post-handoff fixes:** `1ddf0ee` makes `bootstrap.sh` find `uv` when Homebrew is not on `PATH`; `5ac2b7d` accepts `providers install kokoro --allow-download`. Both were found by a full restore rehearsal and are included in the release archive.
 - **Human audio approval is absent.** `review.json` has no approvals; the episode
   is `preview_ready`, not `audio_approved`. This is the next action, not a bug.
 - **Four interpretation claims are pending.** `claims.json` contains seven
@@ -252,7 +254,7 @@ Read HANDOFF.md, README.md, AGENTS.md, AUDIO-QUALITY.md and
 EDITORIAL-GUIDELINES.md before doing anything. Do not change code until you have
 inspected the current tree and run the verification commands.
 
-Current facts: commit 2b1a825 (or later), pilot at episodes/2026-11-26,
+Current facts: commit 5ac2b7d (or later), pilot at episodes/2026-11-26,
 review status preview_ready with zero approvals, 7 measured claims verified and
 4 interpretation claims (c08–c11) pending, audio generated but not approved,
 18 scenes, 1080p captioned and clean renders present, tests passing, local
@@ -284,7 +286,7 @@ cd /Users/mgifford/weekly-dispatch
 
 | Item | State |
 | --- | --- |
-| Working tree | clean at the handoff commit; base code `2b1a825` |
+| Working tree | clean and synced at `5ac2b7d`; base code `2b1a825` |
 | Python | 3.12.13 in `.venv` |
 | Tests | 33 unit + 8 browser, all passing; browser tests were last run on this host |
 | Model cache | Kokoro 4-bit, 283 MB, present under `.cache/hf/` |
@@ -292,6 +294,7 @@ cd /Users/mgifford/weekly-dispatch
 | Auditions | 4 local auditions with audio under `auditions/` |
 | Disk | ~11 GiB free at audit time |
 | Review server | stopped; restart with `./bin/dispatch audition serve` |
+| Media archive | [release `archive-2026-12-01`](https://github.com/mgifford/weekly-dispatch/releases/tag/archive-2026-12-01), 97.86 MiB |
 | Paid API spend | $0; no credentials configured |
 | Energy | not measured; do not add a figure |
 
