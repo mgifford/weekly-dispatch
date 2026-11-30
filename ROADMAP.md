@@ -4,6 +4,9 @@ This is a working prototype, not a release train. The list separates what is
 implemented, what is deliberately experimental, and what is planned. A feature
 moves up only when it has a test, an artifact and an honest measurement.
 
+Phase-by-phase status against the original brief, the acceptance-criteria
+scorecard and the reflection are in [HANDOFF.md](HANDOFF.md).
+
 ## Implemented
 
 | Capability | Evidence |
