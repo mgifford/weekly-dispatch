@@ -719,6 +719,9 @@ def build_parser() -> argparse.ArgumentParser:
     p_inspect.set_defaults(func=cmd_providers_inspect)
     p_install = providers_sub.add_parser("install")
     p_install.add_argument("provider")
+    # Also accept the documented form `dispatch providers install kokoro
+    # --allow-download`, not only the global flag before the subcommand.
+    p_install.add_argument("--allow-download", action="store_true", default=argparse.SUPPRESS)
     p_install.set_defaults(func=cmd_providers_install)
 
     voices = sub.add_parser("voices", help="list voices")
