@@ -14,28 +14,15 @@ AXE = Path("tests/vendor/axe.min.js")
 
 @pytest.fixture(scope="module")
 def server_url():
+    # Listing windows would otherwise fetch from the network.
+    patch = pytest.MonkeyPatch()
+    patch.setattr("dispatch.server._windows", lambda limit=14: [])
     httpd = ThreadingHTTPServer(("127.0.0.1", 0), Handler)
     thread = threading.Thread(target=httpd.serve_forever, daemon=True)
     thread.start()
     yield f"http://127.0.0.1:{httpd.server_address[1]}"
     httpd.shutdown()
-
-
-@pytest.fixture(scope="module")
-def browser():
-    pytest.importorskip("playwright")
-    from playwright.sync_api import sync_playwright
-
-    with sync_playwright() as pw:
-        try:
-            instance = pw.chromium.launch(channel="chrome", headless=True)
-        except Exception:
-            try:
-                instance = pw.chromium.launch(headless=True)
-            except Exception as exc:
-                pytest.skip(f"No Chromium available: {exc}")
-        yield instance
-        instance.close()
+    patch.undo()
 
 
 def _axe(page):

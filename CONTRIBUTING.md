@@ -39,7 +39,9 @@ a cost estimate.
 ```
 
 `pytest` is configured to exclude `browser` and `integration` markers. Browser
-tests need Chrome or Chromium; they skip if neither is available. They assert
+tests need Chrome or Chromium; they skip if neither is available, except in CI,
+where that is a failure. `.github/workflows/tests.yml` runs both suites and
+validates the pilot on pull requests that change more than documentation. They assert
 zero axe violations on the audition page and dashboard (including dashboard dark
 mode), that the skip link is the first Tab target, that the audition page has no
 horizontal overflow at 320 px with forced colours, and that the stage keeps its
