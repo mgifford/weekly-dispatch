@@ -26,23 +26,6 @@ def _data():
     }
 
 
-@pytest.fixture(scope="module")
-def browser():
-    pytest.importorskip("playwright")
-    from playwright.sync_api import sync_playwright
-
-    with sync_playwright() as pw:
-        try:
-            instance = pw.chromium.launch(channel="chrome", headless=True)
-        except Exception:
-            try:
-                instance = pw.chromium.launch(headless=True)
-            except Exception as exc:
-                pytest.skip(f"No Chromium: {exc}")
-        yield instance
-        instance.close()
-
-
 def test_stage_has_both_hosts_and_animated_mouths(browser):
     data = _data()
     html = build_stage_html(**data, captions=True)

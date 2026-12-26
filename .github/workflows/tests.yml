@@ -1,0 +1,56 @@
+name: Tests
+
+on:
+  pull_request:
+    paths-ignore: &docs-only
+      - '*.md'
+      - 'docs/**'
+  push:
+    branches: [main]
+    paths-ignore: *docs-only
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# A newer push makes an unfinished run for the same branch pointless.
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  tests:
+    name: Unit and browser tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: pyproject.toml
+
+      # No speech models, voices or cloud engines: the tests do not need them.
+      - name: Install the package and test tools
+        run: python -m pip install -e ".[dev]"
+
+      - name: Unit tests
+        run: python -m pytest
+
+      # Uses the Google Chrome already on the runner, so nothing is downloaded.
+      - name: Browser and accessibility tests
+        if: ${{ !cancelled() }}
+        run: python -m pytest -m browser
+
+      - name: Validate the pilot episode
+        if: ${{ !cancelled() }}
+        run: python -m dispatch episode validate episodes/2026-11-26
+
+      # Only a person may record a review, so a test must never write one.
+      - name: Check that no tracked file changed
+        if: ${{ !cancelled() }}
+        run: git diff --exit-code

@@ -1,4 +1,5 @@
 import json
+import os
 import shutil
 import sys
 import threading
@@ -30,6 +31,28 @@ def mini_report_prev(mini_report):
     report["top_urls"][2]["failure_reason"] = None
     report["top_urls"][2]["axe_findings"] = []
     return report
+
+
+@pytest.fixture(scope="module")
+def browser():
+    """Chrome or Chromium. Missing browsers skip locally but fail in CI, where a
+    skipped accessibility test would look like a pass."""
+    unavailable = pytest.fail if os.environ.get("CI") else pytest.skip
+    try:
+        from playwright.sync_api import sync_playwright
+    except ImportError as exc:
+        unavailable(f"Playwright is not installed: {exc}")
+
+    with sync_playwright() as pw:
+        try:
+            instance = pw.chromium.launch(channel="chrome", headless=True)
+        except Exception:
+            try:
+                instance = pw.chromium.launch(headless=True)
+            except Exception as exc:
+                unavailable(f"No Chromium available: {exc}")
+        yield instance
+        instance.close()
 
 
 @pytest.fixture
