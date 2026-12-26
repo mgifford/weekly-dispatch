@@ -8,9 +8,12 @@ some things and silent about many others; this page separates the two.
 
 `tests/test_ui.py` runs axe-core 4.10.3 against the audition page and the
 dashboard (light, plus dashboard dark), restricted to the WCAG 2.0/2.1/2.2 A and
-AA tags. All three axe runs return **zero violations** as tested. Further tests
+AA tags. All axe runs return **zero violations** as tested. Further tests
 press Tab once (skip link is the first focus target), load the audition page at
-320 px with forced colours, and check for horizontal overflow.
+320 px with forced colours, and check for horizontal overflow. The dashboard is
+also checked at 320 px (light and dark) after an error and after a decision, for
+where focus lands, for Enter in a text field not recording an approval, and with
+JavaScript disabled.
 `tests/test_render_stage.py` adds behavioural checks: both hosts render, mouth
 shapes change, the coverage grid has 99 tiles with 8 failed, and reduced motion
 keeps the camera still and hides captions when disabled.
@@ -35,8 +38,13 @@ That is still a narrow harness: two pages, one browser, no screen reader, no
 | Media | Native `<audio controls>` with a download fallback; captions and transcript alongside |
 
 The HTML transcript is self-contained and readable without JavaScript. The local
-review server serves static pages; the dashboard and audition lab require
-JavaScript to fetch state, but the published transcript does not.
+review server renders the dashboard as HTML, so reading it and recording
+decisions work without JavaScript; HTMX only replaces the parts that changed. The
+audition lab still requires JavaScript to fetch state.
+
+After a dashboard decision, focus moves to the recorded result. After an error it
+moves to the field that needs attention, which is described by the message. This
+has been tested in Chromium only, not with a screen reader.
 
 ## Time-based media
 

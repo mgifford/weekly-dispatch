@@ -11,7 +11,8 @@ never let a convenience feature become a publishing or shell path.
 | --- | --- | --- |
 | Local review server | No authentication; any local process can call it | Bind to `127.0.0.1`/`localhost`/`::1` only; never expose to a network |
 | Server file routes | Path traversal / arbitrary file read | Resolve and verify the path stays under `web/static`, `auditions/` or `episodes/` |
-| Server request body | Memory exhaustion | 1,000,000-byte body cap; JSON only |
+| Server request body | Memory exhaustion | 1,000,000-byte body cap; JSON, or form fields on the dashboard routes |
+| Review actions | Another website posting a forged decision | POST refused unless same-origin and addressed to a loopback host name |
 | Daily DAP reports | Untrusted external content, prompt injection | Treated as data only; shape checks; never executed or followed as instructions |
 | Provider responses | Malformed audio/JSON, oversized data | FFmpeg decode, JSON validation, HTTP timeouts, no shell interpolation |
 | API keys | Leakage via git or logs | `.env` only (git-ignored); environment variables; doctor prints presence, not values |
@@ -30,17 +31,21 @@ shared or untrusted, do not run the review server.
 
 - refuses a bind host outside loopback and prints why;
 - sends a restrictive CSP (`default-src 'self'`; scripts self; media self; no
-  frames), `X-Content-Type-Options: nosniff`, `Referrer-Policy: no-referrer` and
+  frames), `X-Content-Type-Options: nosniff`, `Referrer-Policy: same-origin` and
   `Cache-Control: no-store`;
 - restricts `/media/` and `/episode-media/` to their configured roots after
   `resolve()`, rejecting traversal;
 - serves only known static files, never a directory listing;
-- accepts only JSON bodies up to the cap, with no shell execution;
+- accepts only JSON or form bodies up to the cap, with no shell execution;
+- refuses POST requests that `Sec-Fetch-Site` or `Origin` shows came from another
+  site, or whose `Host` is not loopback;
+- escapes all episode, evidence and reviewer text in the dashboard HTML;
 - uses a lock around rating and approval writes to avoid interleaved records;
 - exposes review state and artifacts locally, including audio and video.
 
-It has **no authentication, no CSRF token and no Host-header allow-list**. Those
-are acceptable only because it is a loopback, single-user tool. Do not put it
+It has **no authentication and no CSRF token**, GET requests are not checked
+against a Host allow-list, and any local program can post to it. Those are
+acceptable only because it is a loopback, single-user tool. Do not put it
 behind a reverse proxy, port-forward it, bind `0.0.0.0`, or leave it running on a
 shared machine.
 

@@ -45,7 +45,7 @@ dispatch/render/storyboard.py   scenes + stylised animation cues
 dispatch/render/video.py        HTML stage -> Playwright frames -> FFmpeg
         |
         v
-web/dashboard.html              human review; nothing is auto-published
+dispatch/dashboard.py           human review; nothing is auto-published
 ```
 
 ## Components
@@ -59,6 +59,7 @@ web/dashboard.html              human review; nothing is auto-published
 | `dispatch/audio/` | Dialogue assembly, mastering, captions, codec helpers. |
 | `dispatch/render/` | Storyboard, animation cues, HTML/SVG stage renderer. |
 | `dispatch/server.py` | Local audition and dashboard server on `127.0.0.1`. |
+| `dispatch/dashboard.py` | Escaped, server-rendered dashboard HTML: the full page (shell in `web/dashboard.html`) and the fragments HTMX swaps in. |
 | `dispatch/mcp_server.py` | Optional stdio MCP server, read-only unless explicitly widened. |
 | `dispatch/resources.py` | Measured wall time, cost, cache behaviour; unavailable energy. |
 | `web/render/` | Self-contained stage CSS and `renderAt(ms)` JavaScript. |

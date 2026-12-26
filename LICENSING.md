@@ -19,6 +19,7 @@ redistribution. This page is a practical inventory, not legal advice.
 | mlx-audio | MIT | Runtime dependency |
 | Edge TTS client | LGPL-3.0 (client) | Experimental; endpoint is undocumented Microsoft service |
 | Cloud providers | Proprietary service terms | Plan-dependent; verify media rights |
+| htmx 2.0.11 (`web/static/vendor/`) | 0BSD | Vendored unmodified for the dashboard; licence alongside |
 | FFmpeg / libx264 | Build-dependent (GPL/LGPL) | Invoked as a subprocess, not linked |
 
 The AGPL and CC BY-SA texts/notices should ship together. The AGPL text is now

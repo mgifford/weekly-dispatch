@@ -79,6 +79,9 @@ CPU/GPU work. Do not run it to check a CSS tweak; render 10–15 seconds
 - Captions/transcripts: `dispatch/audio/captions.py`
 - Characters and stage: `assets/characters/`, `web/render/`
 - Rendering: `dispatch/render/video.py`
+- Dashboard HTML: `dispatch/dashboard.py`. Escape every value with `h()`; keep
+  actions working without JavaScript; test decisions with `review_server` only,
+  never against `episodes/`.
 - UI: `web/audition.html`, `web/dashboard.html`, `web/static/`
 - Tests: `tests/`
 

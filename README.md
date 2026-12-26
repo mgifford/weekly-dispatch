@@ -176,6 +176,7 @@ dispatch/            Python package and CLI
   audio/             dialogue stitching, mastering, captions, codec helpers
   render/            storyboard, animation cues, HTML/SVG stage, video renderer
   server.py          local audition + dashboard server
+  dashboard.py       server-rendered dashboard HTML (HTMX fragments)
   mcp_server.py      optional read-only MCP server
 content/             audition scripts, host profiles, pronunciation policy
 assets/characters/   layered SVG rigs

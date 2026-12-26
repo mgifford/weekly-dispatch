@@ -192,6 +192,9 @@ these flags unless the human actually did the review.
   time are not implemented. See [ROADMAP.md](ROADMAP.md).
 - **Energy is not measured.** Do not add kWh or CO₂e. See
   [SUSTAINABILITY.md](SUSTAINABILITY.md).
+- **The dashboard is server-rendered with HTMX.** `dispatch/dashboard.py` replaced
+  the JavaScript renderer. The audition lab still uses JavaScript and JSON. The
+  `/api/dashboard` and `/api/episode/*` JSON routes remain for other clients.
 - **Accessibility testing is still narrow.** Axe returned 0 on the audition page
   (light) and the dashboard (light and dark); there is a skip-link test, a
   320 px forced-colours reflow check and behavioural stage tests. No
@@ -288,7 +291,7 @@ cd /Users/mgifford/weekly-dispatch
 | --- | --- |
 | Working tree | clean and synced at `5ac2b7d`; base code `2b1a825` |
 | Python | 3.12.13 in `.venv` |
-| Tests | 33 unit + 8 browser, all passing; browser tests were last run on this host |
+| Tests | At handoff: 33 unit + 8 browser, all passing. After the HTMX dashboard change: 64 unit + 15 browser, passing on Linux with Chromium |
 | Model cache | Kokoro 4-bit, 283 MB, present under `.cache/hf/` |
 | Data cache | 13 Daily DAP days cached for 2026-11-13→26 (2026-11-16 missing upstream) |
 | Auditions | 4 local auditions with audio under `auditions/` |
