@@ -95,3 +95,102 @@ def test_forced_colors_and_reflow(browser, server_url):
     page.keyboard.press("Tab")
     assert "Skip to main content" in page.evaluate("() => document.activeElement.textContent")
     context.close()
+
+
+def _dashboard(browser, server, **options):
+    context = browser.new_context(**{"viewport": {"width": 1280, "height": 900}, **options})
+    page = context.new_page()
+    problems = []
+    page.on("console", lambda message: problems.append(message.text) if "Content Security" in message.text else None)
+    page.on("pageerror", lambda error: problems.append(str(error)))
+    page.goto(server.url + "/dashboard", wait_until="networkidle")
+    return context, page, problems
+
+
+def test_claim_review_updates_in_place(browser, review_server):
+    context, page, problems = _dashboard(browser, review_server)
+    assert page.locator("#windows-list table").count() == 1
+    page.evaluate("() => { document.querySelector('audio').dataset.kept = 'yes'; }")
+    page.fill("#reviewer", "Test Reviewer")
+
+    page.click("button[aria-label='Reject claim c08']")
+    page.wait_for_selector("#claim-message-c08")
+    page.wait_for_function("() => document.activeElement.name === 'note-c08'")
+    assert page.get_attribute("[name='note-c08']", "aria-invalid") == "true"
+
+    page.fill("[name='note-c08']", "Overstated")
+    page.focus("button[aria-label='Reject claim c08']")
+    page.keyboard.press("Enter")
+    page.wait_for_function("() => document.activeElement.id === 'claim-review-c08'")
+    assert "human review: rejected (Test Reviewer)" in page.inner_text("#claim-review-c08")
+    assert "3 need review" in page.inner_text("#episode-status")
+    assert page.input_value("#reviewer") == "Test Reviewer"
+    # The players are not replaced, so a review never interrupts playback.
+    assert page.evaluate("() => document.querySelector('audio').dataset.kept") == "yes"
+    assert problems == []
+    context.close()
+
+
+def test_episode_review_reports_errors_and_result(browser, review_server):
+    context, page, problems = _dashboard(browser, review_server)
+    page.click("text=Approve audio")
+    page.wait_for_function("() => document.activeElement.id === 'confirm_audio'")
+    assert "Confirm" in page.inner_text("#review-message")
+    page.fill("#review-note", "Test block")
+    page.click("text=Block production")
+    page.wait_for_function("() => document.activeElement.id === 'review-message'")
+    assert "Recorded: blocked" in page.inner_text("#review-message")
+    assert "blocked" in page.inner_text("#summary")
+    assert problems == []
+    context.close()
+
+
+def test_enter_in_a_text_field_never_records_a_decision(browser, review_server):
+    context, page, _ = _dashboard(browser, review_server)
+    before = (review_server.episode / "episode.json").read_bytes()
+    page.check("#confirm_audio")
+    for selector in ("#reviewer", "[name='note-c08']"):
+        page.focus(selector)
+        page.keyboard.press("Enter")
+    page.wait_for_timeout(300)
+    assert page.url.endswith("/dashboard")
+    assert (review_server.episode / "episode.json").read_bytes() == before
+    context.close()
+
+
+def test_unreachable_server_is_announced(browser, review_server):
+    context, page, _ = _dashboard(browser, review_server)
+    context.set_offline(True)
+    page.click("button[aria-label='Approve claim c08']")
+    page.wait_for_function("() => document.querySelector('#dash-error').textContent.includes('Could not reach')")
+    assert page.get_attribute("#dash-error", "role") == "alert"
+    context.close()
+
+
+def test_dashboard_works_without_javascript(browser, review_server):
+    context, page, _ = _dashboard(browser, review_server, java_script_enabled=False)
+    page.fill("#reviewer", "Test Reviewer")
+    page.click("button[aria-label='Reject claim c08']")
+    assert page.title().startswith("Error: ")
+    page.fill("[name='note-c08']", "Overstated")
+    page.click("button[aria-label='Reject claim c08']")
+    assert "human review: rejected (Test Reviewer)" in page.inner_text("#claim-review-c08")
+    page.click("text=Load reporting windows")
+    assert "run-1" in page.inner_text("#windows-list")
+    context.close()
+
+
+@pytest.mark.parametrize("scheme", ["light", "dark"])
+def test_dashboard_states_have_no_axe_violations_or_overflow(browser, review_server, scheme):
+    context, page, _ = _dashboard(
+        browser, review_server, viewport={"width": 320, "height": 720}, color_scheme=scheme, bypass_csp=True
+    )
+    page.click("text=Block production")
+    page.wait_for_selector("#review-note[aria-invalid]")
+    page.click("button[aria-label='Approve claim c08']")
+    page.wait_for_function("() => document.activeElement.id === 'claim-review-c08'")
+    result = _axe(page)
+    assert result["violations"] == [], [v["id"] for v in result["violations"]]
+    overflow = page.evaluate("() => document.documentElement.scrollWidth - window.innerWidth")
+    assert overflow <= 1, f"horizontal overflow at 320px: {overflow}px"
+    context.close()

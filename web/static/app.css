@@ -40,6 +40,7 @@
 }
 
 * { box-sizing: border-box; }
+[hidden] { display: none !important; }
 
 html { background: var(--bg); color: var(--ink); }
 
@@ -191,7 +192,7 @@ button.small { min-height: 40px; padding: 0.35rem 0.7rem; font-size: 0.9rem; }
   border-radius: 4px;
 }
 .status:empty { display: none; }
-[role="alert"] {
+[role="alert"], .error-message {
   border-left: 4px solid var(--bad);
   background: var(--surface-2);
   padding: 0.6rem 0.75rem;

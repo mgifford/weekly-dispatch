@@ -14,7 +14,7 @@ import webbrowser
 from http import HTTPStatus
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
-from urllib.parse import parse_qs, unquote, urlparse
+from urllib.parse import parse_qs, quote, unquote, urlencode, urlparse, urlsplit
 
 from .audition import (
     APPROVALS_PATH,
@@ -34,6 +34,7 @@ from .audition import (
     reveal,
     export_ratings,
 )
+from . import dashboard
 from .config import AUDITIONS_DIR, EPISODES_DIR, SETTINGS, WEB_DIR
 from .data.dailydap import DailyDAPAdapter
 from .editorial.episode import load_episode, review_claim, review_episode
@@ -43,6 +44,15 @@ from .util import DispatchError, iso, read_json
 
 MAX_BODY = 1_000_000
 _RATING_WRITE_LOCK = threading.Lock()
+_EPISODE_WRITE_LOCK = threading.Lock()
+# Sends nothing to other sites, but keeps Origin usable on our own form posts.
+REFERRER_POLICY = "same-origin"
+LOOPBACK_HOSTS = {"127.0.0.1", "localhost", "::1"}
+CSP = (
+    "default-src 'self'; media-src 'self'; img-src 'self' data:; "
+    "style-src 'self' 'unsafe-inline'; script-src 'self'; form-action 'self'; "
+    "base-uri 'none'; frame-ancestors 'none'"
+)
 
 
 def _provider_state() -> list[dict]:
@@ -137,30 +147,45 @@ def _windows(limit: int = 14) -> list[dict]:
         return []
 
 
+def _latest_detail(episodes: list[dict]) -> dict | None:
+    if not episodes:
+        return None
+    latest = episodes[0]
+    base = EPISODES_DIR / latest["directory"]
+    return {
+        "episode": load_episode(base),
+        "claims": read_json(base / "claims.json", {}),
+        "evidence": read_json(base / "evidence.json", {}),
+        "storyboard": read_json(base / "scenes" / "storyboard.json", {}),
+        "resources": read_json(base / "resources.json", {}),
+        "has_preview": any(v["name"] == "preview.mp4" for v in latest["videos"]),
+    }
+
+
 def _dashboard_state() -> dict:
     episodes = _episode_summaries()
-    resources = resource_report()
-    latest = episodes[0] if episodes else None
-    detail = None
-    if latest:
-        base = EPISODES_DIR / latest["directory"]
-        detail = {
-            "episode": load_episode(base),
-            "claims": read_json(base / "claims.json", {}),
-            "evidence": read_json(base / "evidence.json", {}),
-            "storyboard": read_json(base / "scenes" / "storyboard.json", {}),
-            "resources": read_json(base / "resources.json", {}),
-            "has_preview": any(v["name"] == "preview.mp4" for v in latest["videos"]),
-        }
     return {
         "generated_at": iso(),
         "windows": _windows(),
         "episodes": episodes,
-        "latest": detail,
-        "resources": resources,
+        "latest": _latest_detail(episodes),
+        "resources": resource_report(),
         "providers": _provider_state(),
         "settings": {"target_lufs": SETTINGS.target_lufs, "true_peak_dbtp": SETTINGS.true_peak_dbtp},
     }
+
+
+def _dashboard_page(**options) -> str:
+    episodes = _episode_summaries()
+    return dashboard.render_page(
+        episodes=episodes, detail=_latest_detail(episodes), resources=resource_report(), **options
+    )
+
+
+def _episode_directory(episode_id: str) -> Path | None:
+    """Resolve an episode id, or None when it points outside EPISODES_DIR."""
+    directory = (EPISODES_DIR / episode_id).resolve()
+    return directory if EPISODES_DIR.resolve() in directory.parents else None
 
 
 def _state() -> dict:
@@ -198,12 +223,8 @@ class Handler(BaseHTTPRequestHandler):
         self.send_header("Content-Length", str(len(body)))
         self.send_header("Cache-Control", "no-store")
         self.send_header("X-Content-Type-Options", "nosniff")
-        self.send_header("Referrer-Policy", "no-referrer")
-        self.send_header(
-            "Content-Security-Policy",
-            "default-src 'self'; media-src 'self'; img-src 'self' data:; "
-            "style-src 'self' 'unsafe-inline'; script-src 'self'; frame-ancestors 'none'",
-        )
+        self.send_header("Referrer-Policy", REFERRER_POLICY)
+        self.send_header("Content-Security-Policy", CSP)
         for key, value in (extra or {}).items():
             self.send_header(key, value)
         self.end_headers()
@@ -219,14 +240,44 @@ class Handler(BaseHTTPRequestHandler):
     def _error(self, message: str, status: int = 400) -> None:
         self._json({"error": message}, status)
 
-    def _body(self) -> dict:
+    def _html(self, markup: str, status: int = 200) -> None:
+        self._send(status, markup.encode("utf-8"), "text/html; charset=utf-8")
+
+    def _same_origin(self) -> bool:
+        """Refuse writes that another website asked the browser to send.
+
+        Plain HTML forms can post across origins without a CORS preflight, so
+        the loopback bind alone does not protect the review actions. Clients
+        that are not browsers send neither header and are allowed.
+        """
+        host = self.headers.get("Host") or ""
+        try:
+            if urlsplit(f"//{host}").hostname not in LOOPBACK_HOSTS:
+                return False  # DNS rebinding: a foreign name resolving to loopback
+        except ValueError:
+            return False
+        site = self.headers.get("Sec-Fetch-Site")
+        if site:
+            return site == "same-origin"
+        origin = self.headers.get("Origin")
+        return origin is None or origin == f"http://{host}"
+
+    def _raw_body(self) -> bytes:
         length = int(self.headers.get("Content-Length") or 0)
-        if length <= 0:
-            return {}
         if length > MAX_BODY:
             raise DispatchError("Request body too large.")
+        return self.rfile.read(length) if length > 0 else b""
+
+    def _form(self) -> dict[str, str]:
+        raw = self._raw_body().decode("utf-8", errors="replace")
+        return {key: values[0] for key, values in parse_qs(raw, keep_blank_values=True).items()}
+
+    def _body(self) -> dict:
+        raw = self._raw_body()
+        if not raw:
+            return {}
         try:
-            return json.loads(self.rfile.read(length).decode("utf-8"))
+            return json.loads(raw.decode("utf-8"))
         except json.JSONDecodeError as exc:
             raise DispatchError(f"Invalid JSON body: {exc}") from exc
 
@@ -264,13 +315,9 @@ class Handler(BaseHTTPRequestHandler):
         self.send_header("Accept-Ranges", "bytes")
         self.send_header("Cache-Control", "no-store")
         self.send_header("X-Content-Type-Options", "nosniff")
-        self.send_header("Referrer-Policy", "no-referrer")
+        self.send_header("Referrer-Policy", REFERRER_POLICY)
         if ctype.startswith("text/html"):
-            self.send_header(
-                "Content-Security-Policy",
-                "default-src 'self'; media-src 'self'; img-src 'self' data:; "
-                "style-src 'self' 'unsafe-inline'; script-src 'self'; frame-ancestors 'none'",
-            )
+            self.send_header("Content-Security-Policy", CSP)
         self.end_headers()
         self.wfile.write(path.read_bytes())
 
@@ -283,7 +330,17 @@ class Handler(BaseHTTPRequestHandler):
             if path == "/":
                 return self._serve_file(WEB_DIR / "audition.html")
             if path == "/dashboard":
-                return self._serve_file(WEB_DIR / "dashboard.html")
+                return self._html(
+                    _dashboard_page(
+                        windows=_windows() if "windows" in query else None,
+                        form={"reviewer": (query.get("reviewer") or [""])[0]},
+                        saved="saved" in query,
+                    )
+                )
+            if path in {"/dashboard/review", "/dashboard/claim"}:  # reloading after a form error
+                return self._see_dashboard("main")
+            if path == "/dashboard/windows":
+                return self._html(dashboard.render_windows(_windows()))
             if path.startswith("/static/"):
                 rel = path[len("/static/") :]
                 target = (WEB_DIR / "static" / rel).resolve()
@@ -347,7 +404,14 @@ class Handler(BaseHTTPRequestHandler):
     # -- POST ----------------------------------------------------------
     def do_POST(self) -> None:  # noqa: N802
         parsed = urlparse(self.path)
+        if not self._same_origin():
+            self.close_connection = True
+            return self._error("Cross-origin request refused.", 403)
         try:
+            if parsed.path == "/dashboard/review":
+                return self._dashboard_review(self._form())
+            if parsed.path == "/dashboard/claim":
+                return self._dashboard_claim(self._form())
             body = self._body()
             if parsed.path == "/api/audition":
                 return self._generate(body)
@@ -423,37 +487,119 @@ class Handler(BaseHTTPRequestHandler):
         self._json({"ok": True, **reveal(body.get("audition_id") or "")})
 
     def _review_claim(self, body: dict) -> None:
-        directory = (EPISODES_DIR / str(body.get("episode_id") or "")).resolve()
-        if EPISODES_DIR.resolve() not in directory.parents:
+        directory = _episode_directory(str(body.get("episode_id") or ""))
+        if directory is None:
             return self._error("Forbidden", 403)
-        result = review_claim(
-            directory,
-            claim_id=str(body.get("claim_id") or ""),
-            decision=str(body.get("decision") or ""),
-            reviewer=str(body.get("reviewer") or "local"),
-            note=str(body.get("note") or ""),
-        )
+        with _EPISODE_WRITE_LOCK:
+            result = review_claim(
+                directory,
+                claim_id=str(body.get("claim_id") or ""),
+                decision=str(body.get("decision") or ""),
+                reviewer=str(body.get("reviewer") or "local"),
+                note=str(body.get("note") or ""),
+            )
         self._json(result)
 
     def _review_episode(self, body: dict) -> None:
-        episode_id = str(body.get("episode_id") or "")
-        directory = (EPISODES_DIR / episode_id).resolve()
-        if EPISODES_DIR.resolve() not in directory.parents:
+        directory = _episode_directory(str(body.get("episode_id") or ""))
+        if directory is None:
             return self._error("Forbidden", 403)
-        result = review_episode(
-            directory,
-            status=str(body.get("status") or ""),
-            reviewer=str(body.get("reviewer") or "local"),
-            note=str(body.get("note") or ""),
-            confirm_audio=bool(body.get("confirm_audio")),
-            confirm_visuals=bool(body.get("confirm_visuals")),
-            confirm_publication=bool(body.get("confirm_publication")),
-        )
+        with _EPISODE_WRITE_LOCK:
+            result = review_episode(
+                directory,
+                status=str(body.get("status") or ""),
+                reviewer=str(body.get("reviewer") or "local"),
+                note=str(body.get("note") or ""),
+                confirm_audio=bool(body.get("confirm_audio")),
+                confirm_visuals=bool(body.get("confirm_visuals")),
+                confirm_publication=bool(body.get("confirm_publication")),
+            )
         self._json(result)
+
+    # -- dashboard forms -----------------------------------------------
+    # HTMX requests get the changed fragments. Plain form posts get a redirect
+    # on success and the whole page, with what was typed, on a problem.
+    def _is_htmx(self) -> bool:
+        return self.headers.get("HX-Request") == "true"
+
+    def _see_dashboard(self, fragment: str, **query: str) -> None:
+        self._send(303, b"", "text/html; charset=utf-8", {"Location": f"/dashboard?{urlencode(query)}#{quote(fragment)}"})
+
+    def _dashboard_review(self, form: dict[str, str]) -> None:
+        directory = _episode_directory(form.get("episode_id", ""))
+        if directory is None:
+            return self._error("Forbidden", 403)
+        status = form.get("status", "")
+        reviewer = form.get("reviewer", "").strip() or "local"
+        try:
+            if status not in dashboard.DECISIONS:
+                raise dashboard.FieldError("Choose one of the review decisions.")
+            _, confirm, confirm_label, _ = dashboard.DECISIONS[status]
+            if confirm and not form.get(confirm):
+                raise dashboard.FieldError(f"Confirm “{confirm_label}” before recording this decision.", confirm)
+            if status == "blocked" and not form.get("note", "").strip():
+                raise dashboard.FieldError("Add a note explaining why production is blocked.", "note")
+            try:
+                with _EPISODE_WRITE_LOCK:
+                    review_episode(
+                        directory,
+                        status=status,
+                        reviewer=reviewer,
+                        note=form.get("note", ""),
+                        **({confirm: True} if confirm else {}),
+                    )
+            except DispatchError as exc:
+                raise dashboard.FieldError(str(exc)) from exc
+        except dashboard.FieldError as error:
+            if self._is_htmx():
+                return self._html(dashboard.render_review(load_episode(directory), form=form, error=error), 422)
+            return self._html(_dashboard_page(form=form, error=error), 422)
+        if not self._is_htmx():
+            return self._see_dashboard("review-message", saved="1", reviewer=reviewer)
+        self._html(
+            dashboard.render_review(load_episode(directory), form={"reviewer": reviewer}, saved=True)
+            + self._status_fragments(directory)
+        )
+
+    def _dashboard_claim(self, form: dict[str, str]) -> None:
+        directory = _episode_directory(form.get("episode_id", ""))
+        if directory is None:
+            return self._error("Forbidden", 403)
+        decision, _, claim_id = form.get("decision", "").partition(":")
+        reviewer = form.get("reviewer", "").strip() or "local"
+        field = f"note-{claim_id}"
+        note = form.get(field, "")
+        claims = (read_json(directory / "claims.json", {}) or {}).get("claims", [])
+        claim = next((c for c in claims if c.get("id") == claim_id), None)
+        if claim is None or claim.get("type") == "measured":
+            return self._error("No such claim to review.", 404)
+        try:
+            if decision == "rejected" and not note.strip():
+                raise dashboard.FieldError("Add a note explaining why the claim is rejected.", field)
+            try:
+                with _EPISODE_WRITE_LOCK:
+                    result = review_claim(
+                        directory, claim_id=claim_id, decision=decision, reviewer=reviewer, note=note
+                    )
+            except DispatchError as exc:
+                raise dashboard.FieldError(str(exc)) from exc
+        except dashboard.FieldError as error:
+            if self._is_htmx():
+                return self._html(dashboard.render_claim_review(claim, form=form, error=error), 422)
+            return self._html(_dashboard_page(form=form, error=error, error_claim=claim_id), 422)
+        if not self._is_htmx():
+            return self._see_dashboard(f"claim-review-{claim_id}", reviewer=reviewer)
+        self._html(dashboard.render_claim_review(result["claim"], focus=True) + self._status_fragments(directory))
+
+    def _status_fragments(self, directory: Path) -> str:
+        """Out-of-band updates. The audio and video players are left alone."""
+        episode = load_episode(directory)
+        detail = {"episode": episode, "evidence": read_json(directory / "evidence.json", {})}
+        return dashboard.render_summary(detail, oob=True) + dashboard.render_status_line(episode, oob=True)
 
 
 def serve(*, port: int = 8765, host: str = "127.0.0.1", open_browser: bool = True) -> int:
-    if host not in {"127.0.0.1", "localhost", "::1"}:
+    if host not in LOOPBACK_HOSTS:
         print(
             "Refusing to bind outside localhost: this server has no authentication "
             "and exposes review actions.",
